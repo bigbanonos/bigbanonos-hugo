@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'D'
 artist_slug: 'daine'
-track_count: 1
+track_count: 2
 genre:
   - 'hyperpop'
   - 'electroclash'
@@ -16,6 +16,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### Love Love (Love Love)
+<span class='tune-date'>2026-07-15</span>
+
+<iframe src="https://open.spotify.com/embed/track/4gm8rReH16d2OHgIqMMdAX" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### PQC
 <span class='tune-date'>2026-06-16</span>

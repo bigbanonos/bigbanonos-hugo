@@ -1,19 +1,29 @@
 ---
 title: 'Tory Lanez — 2026'
 slug: 'tory-lanez'
-date: 2026-04-03
+date: 2026-07-17
 layout: tune
 section: tunes
 year: '2026'
 letter: 'T'
 artist_slug: 'tory-lanez'
-track_count: 5
+track_count: 7
 explicit: true
 tags:
   - '@tory-lanez'
   - '#tune'
   - '#2026'
 ---
+### Heartbreak From Cell 210
+<span class='tune-date'>2026-07-17</span>
+
+<iframe src="https://open.spotify.com/embed/track/5JJWJLtzR8cKh2Zr9b4JoX" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Gyal Gimmie
+<span class='tune-date'>2026-07-17</span>
+
+<iframe src="https://open.spotify.com/embed/track/4SIQIPGjdmJLJRrnquuvwW" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### S.L.I.D.E
 <span class='tune-date'>2026-01-30</span>

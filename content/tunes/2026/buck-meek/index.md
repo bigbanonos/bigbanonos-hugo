@@ -1,18 +1,23 @@
 ---
 title: 'Buck Meek — 2026'
 slug: 'buck-meek'
-date: 2026-02-24
+date: 2026-12-01
 layout: tune
 section: tunes
 year: '2026'
 letter: 'B'
 artist_slug: 'buck-meek'
-track_count: 4
+track_count: 5
 tags:
   - '@buck-meek'
   - '#tune'
   - '#2026'
 ---
+### Under The Bridge
+<span class='tune-date'>2026-12-01</span>
+
+<iframe src="https://open.spotify.com/embed/track/6iRPgeFUVtNFlICT0ysW3M" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Gasoline
 <span class='tune-date'>2026-01-07</span>

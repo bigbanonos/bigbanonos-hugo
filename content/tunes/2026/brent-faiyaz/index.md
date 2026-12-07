@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'B'
 artist_slug: 'brent-faiyaz'
-track_count: 3
+track_count: 4
 genre:
   - 'r&b'
   - 'dark r&b'
@@ -16,6 +16,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### full moon. (fall in tokyo) [bonus track]
+<span class='tune-date'>2026-02-16</span>
+
+<iframe src="https://open.spotify.com/embed/track/6fACn9e0wdMIWZa9CZJym8" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### other side.
 <span class='tune-date'>2026-02-13</span>

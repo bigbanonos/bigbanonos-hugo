@@ -1,13 +1,13 @@
 ---
 title: 'Feng — 2026'
 slug: 'feng'
-date: 2026-02-13
+date: 2026-11-20
 layout: tune
 section: tunes
 year: '2026'
 letter: 'F'
 artist_slug: 'feng'
-track_count: 4
+track_count: 7
 genre:
   - 'cloud rap'
 explicit: true
@@ -16,6 +16,21 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### Pardon My French
+<span class='tune-date'>2026-11-20</span>
+
+<iframe src="https://open.spotify.com/embed/track/2MCb6Q5SJMt5eeIlwjOZd1" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Coachella
+<span class='tune-date'>2026-08-21</span>
+
+<iframe src="https://open.spotify.com/embed/track/6wpNwhUGwP7eT8s7wjcJrZ" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Smile Through The Pain
+<span class='tune-date'>2026-08-21</span>
+
+<iframe src="https://open.spotify.com/embed/track/7C1wqJ5KGgPmVcwgV3G4tg" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Cali Crazy
 <span class='tune-date'>2026-01-09</span>

@@ -1,13 +1,13 @@
 ---
 title: 'Ravyn Lenae — 2026'
 slug: 'ravyn-lenae'
-date: 2026-06-26
+date: 2026-08-07
 layout: tune
 section: tunes
 year: '2026'
 letter: 'R'
 artist_slug: 'ravyn-lenae'
-track_count: 1
+track_count: 2
 genre:
   - 'alternative r&b'
   - 'indie soul'
@@ -16,6 +16,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### Potential
+<span class='tune-date'>2026-08-07</span>
+
+<iframe src="https://open.spotify.com/embed/track/5rcgexKMuDQeb8SSbR2y12" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Saturday Night
 <span class='tune-date'>2026-06-26</span>

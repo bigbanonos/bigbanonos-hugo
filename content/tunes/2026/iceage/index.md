@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'I'
 artist_slug: 'iceage'
-track_count: 2
+track_count: 3
 genre:
   - 'post-punk'
   - 'noise rock'
@@ -16,6 +16,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### No Fear
+<span class='tune-date'>2026-05-29</span>
+
+<iframe src="https://open.spotify.com/embed/track/2LQhEn8usQ8va0aPdLRnWX" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### The Weak
 <span class='tune-date'>2026-05-06</span>

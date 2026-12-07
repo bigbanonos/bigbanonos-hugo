@@ -1,13 +1,13 @@
 ---
 title: 'cityboymoe — 2026'
 slug: 'cityboymoe'
-date: 2026-11-19
+date: 2026-11-26
 layout: tune
 section: tunes
 year: '2026'
 letter: 'C'
 artist_slug: 'cityboymoe'
-track_count: 2
+track_count: 3
 genre:
   - 'uk r&b'
 explicit: true
@@ -16,6 +16,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### self sabotage
+<span class='tune-date'>2026-11-26</span>
+
+<iframe src="https://open.spotify.com/embed/track/6uydjToCz9zFzswO92Ywmd" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### damaged
 <span class='tune-date'>2026-05-06</span>

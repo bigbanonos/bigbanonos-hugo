@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'H'
 artist_slug: 'hyd'
-track_count: 3
+track_count: 4
 genre:
   - 'hyperpop'
   - 'art pop'
@@ -16,6 +16,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### Watch You Cry
+<span class='tune-date'>2026-04-08</span>
+
+<iframe src="https://open.spotify.com/embed/track/58V9jnfzBFl02vdET97snL" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Angel
 <span class='tune-date'>2026-05-22</span>

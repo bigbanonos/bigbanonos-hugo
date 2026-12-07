@@ -1,13 +1,13 @@
 ---
 title: 'Teejay — 2026'
 slug: 'teejay'
-date: 2026-06-05
+date: 2026-10-02
 layout: tune
 section: tunes
 year: '2026'
 letter: 'T'
 artist_slug: 'teejay'
-track_count: 2
+track_count: 4
 genre:
   - 'dancehall'
   - 'soca'
@@ -16,6 +16,16 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### Go Dung - Sped-Up
+<span class='tune-date'>2026-10-02</span>
+
+<iframe src="https://open.spotify.com/embed/track/1DJJm3kHauwNQzYazmKAH5" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Change
+<span class='tune-date'>2026-02-16</span>
+
+<iframe src="https://open.spotify.com/embed/track/5j2FMko0jG5ZeVNXDsC0wF" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Special
 <span class='tune-date'>2026-02-13</span>

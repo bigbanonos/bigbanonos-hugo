@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'T'
 artist_slug: 'tsubi-club'
-track_count: 1
+track_count: 2
 genre:
   - 'hyperpop'
 tags:
@@ -15,6 +15,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### all-time chump
+<span class='tune-date'>2026-04-08</span>
+
+<iframe src="https://open.spotify.com/embed/track/1cWfBrjFUatCmVyWqsbtrQ" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### ( ╥﹏╥ )
 <span class='tune-date'>2026-04-08</span>

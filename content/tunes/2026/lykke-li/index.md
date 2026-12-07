@@ -7,12 +7,17 @@ section: tunes
 year: '2026'
 letter: 'L'
 artist_slug: 'lykke-li'
-track_count: 1
+track_count: 2
 tags:
   - '@lykke-li'
   - '#tune'
   - '#2026'
 ---
+### Sick Of Love
+<span class='tune-date'>2026-04-08</span>
+
+<iframe src="https://open.spotify.com/embed/track/6aPG5Atb3L3l8pZYzLrpEi" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Euphoria
 <span class='tune-date'>2026-05-08</span>

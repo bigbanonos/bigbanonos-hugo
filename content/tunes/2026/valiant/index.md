@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'V'
 artist_slug: 'valiant'
-track_count: 1
+track_count: 2
 genre:
   - 'dancehall'
   - 'soca'
@@ -19,6 +19,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### Mad at Night
+<span class='tune-date'>2026-03-16</span>
+
+<iframe src="https://open.spotify.com/embed/track/7bufZsCye7pLZq0oe4ENoL" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Woii
 <span class='tune-date'>2026-04-28</span>

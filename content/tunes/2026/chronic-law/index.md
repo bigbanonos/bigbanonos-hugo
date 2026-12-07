@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'C'
 artist_slug: 'chronic-law'
-track_count: 2
+track_count: 10
 genre:
   - 'dancehall'
   - 'soca'
@@ -18,6 +18,46 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### Far Away
+<span class='tune-date'>2026-07-17</span>
+
+<iframe src="https://open.spotify.com/embed/track/0RgiAhx9Dr990DzbTW0piP" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Only One Life
+<span class='tune-date'>2026-06-12</span>
+
+<iframe src="https://open.spotify.com/embed/track/16232U1Ekr3GW5Gh9n6EcW" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Trust Issues
+<span class='tune-date'>2026-03-27</span>
+
+<iframe src="https://open.spotify.com/embed/track/1iDI75OUWSBnIBauvayd22" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### God Bless
+<span class='tune-date'>2026-02-20</span>
+
+<iframe src="https://open.spotify.com/embed/track/1Gb9KIDpeKBQhDfarosclt" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Rifle Shot
+<span class='tune-date'>2026-02-06</span>
+
+<iframe src="https://open.spotify.com/embed/track/1VuFvDxontCYPQKckOXDjt" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### From The Mud
+<span class='tune-date'>2026-01-16</span>
+
+<iframe src="https://open.spotify.com/embed/track/5uYKovI4McqgIRSU6fQxhS" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Troubles
+<span class='tune-date'>2026-01-08</span>
+
+<iframe src="https://open.spotify.com/embed/track/7qf28VMcGIoflhepp0wpfn" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Bloody Hell
+<span class='tune-date'>2026-01-07</span>
+
+<iframe src="https://open.spotify.com/embed/track/6JW5C51MeOq2OSz8WqBL33" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Like Samson
 <span class='tune-date'>2026-04-17</span>

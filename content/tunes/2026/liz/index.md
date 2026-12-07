@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'L'
 artist_slug: 'liz'
-track_count: 2
+track_count: 3
 genre:
   - 'hyperpop'
   - 'art pop'
@@ -17,6 +17,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### L in Lover
+<span class='tune-date'>2026-04-03</span>
+
+<iframe src="https://open.spotify.com/embed/track/7lUCBfmcbFPygIUCrr0e8J" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Becuz I
 <span class='tune-date'>2026-06-12</span>

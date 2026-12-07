@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'A'
 artist_slug: 'avalanches'
-track_count: 1
+track_count: 4
 genre:
   - 'plunderphonics'
   - 'breakbeat'
@@ -20,6 +20,21 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### Can't Get Over Losing You (feat. Portraits Of Tracy)
+<span class='tune-date'>2026-10-16</span>
+
+<iframe src="https://open.spotify.com/embed/track/32oEEIjEsjx4oB2bMnNYYs" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Every Single Weekend (feat. Jamie xx)
+<span class='tune-date'>2026-06-01</span>
+
+<iframe src="https://open.spotify.com/embed/track/0nac7FVmtrYm0O3Iu27ijo" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Together (feat. Nikki Nair, Jessy Lanza & Prentiss)
+<span class='tune-date'>2026-06-01</span>
+
+<iframe src="https://open.spotify.com/embed/track/1JAciU8coTzkGVHtYPuiTC" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Together (feat. Nikki Nair, Jessy Lanza & Prentiss)
 <span class='tune-date'>2026-05-14</span>

@@ -7,7 +7,7 @@ section: tunes
 year: '2026'
 letter: 'S'
 artist_slug: 'sunday-service-choir'
-track_count: 1
+track_count: 2
 genre:
   - 'gospel'
   - 'christian r&b'
@@ -17,6 +17,11 @@ tags:
   - '#tune'
   - '#2026'
 ---
+### He is Wonderful - Remix
+<span class='tune-date'>2026-02-23</span>
+
+<iframe src="https://open.spotify.com/embed/track/2XC7PQTVQIqZ18xyg8bpkY" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
 
 ### Balm in Gilead
 <span class='tune-date'>2026-04-11</span>
