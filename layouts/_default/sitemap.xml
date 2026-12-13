@@ -11,4 +11,5 @@
     {{- end }}
   {{- end }}
   <url><loc>{{ "hoops/" | absURL }}</loc></url>
+  <url><loc>{{ "hoops/free-throws.html" | absURL }}</loc></url>
 </urlset>
