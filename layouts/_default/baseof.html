@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ if .Title }}{{ .Title }} — {{ end }}BigBanonos</title>
+<title>{{ with .Params.seo_title }}{{ . }}{{ else }}{{ if .Title }}{{ .Title }} — {{ end }}BigBanonos{{ end }}</title>
+{{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
 {{ partial "extend_head.html" . }}</head>
 <body>
 {{ block "main" . }}{{ end }}
