@@ -74,6 +74,15 @@
     font-size:clamp(14px,1.8vw,18px);letter-spacing:.02em;margin-bottom:4px;
   }
 
+  /* ── ARTICLE MODE (watch guides): normal bold, real tables ── */
+  .bb-post-content.article p strong:first-child{display:inline;font-family:inherit;font-size:inherit;letter-spacing:0;margin:0;}
+  .bb-post-content.article table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:clamp(13px,1.4vw,15px);border:3px solid var(--ink);}
+  .bb-post-content.article th{background:var(--ink);color:var(--paper);text-align:left;padding:8px 10px;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;}
+  .bb-post-content.article td{padding:9px 10px;border-top:1px solid rgba(0,0,0,.15);vertical-align:top;}
+  .bb-post-content.article tr:nth-child(even) td{background:rgba(0,0,0,.04);}
+  .bb-post-content.article td:first-child{white-space:nowrap;font-weight:700;}
+  .bb-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+
   /* ── IFRAMES ── */
   .bb-post-content iframe{
     display:block;width:100%;border-radius:8px;border:3px solid var(--ink);
@@ -145,7 +154,7 @@
   <hr class="bb-rule">
 
   <!-- CONTENT -->
-  <div class="bb-post-content">
+  <div class="bb-post-content{{ if eq .Section "watch" }} article{{ end }}">
     {{ .Content }}
   </div>
 
