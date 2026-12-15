@@ -46,6 +46,7 @@
     font-size:clamp(42px,8vw,112px);line-height:.88;letter-spacing:-.04em;
     text-transform:uppercase;margin:0 0 12px;word-break:break-word;
   }
+  .bb-post-title.is-article{font-size:clamp(28px,4.2vw,52px);line-height:1.02;letter-spacing:-.02em;text-transform:none;}
   .bb-post-meta{
     font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.14em;
     text-transform:uppercase;opacity:.55;margin:0 0 32px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;
@@ -117,7 +118,7 @@
   {{ $letter := "" }}
   {{ with .Params.tags }}{{ range . }}{{ if not (hasPrefix . "@") }}{{ $letter = . }}{{ end }}{{ end }}{{ end }}
   {{ $firstLetter := upper (substr .Title 0 1) }}
-  <a class="nav-letter" href="/?letter={{ $firstLetter }}">← all {{ $firstLetter }}</a>
+  {{ if eq .Section "watch" }}<a class="nav-letter" href="/watch/">← all where-to-watch guides</a>{{ else }}<a class="nav-letter" href="/?letter={{ $firstLetter }}">← all {{ $firstLetter }}</a>{{ end }}
   <div class="nav-tags-wrap">
     {{ range .Params.tags }}
     {{ if hasPrefix . "@" }}
@@ -132,11 +133,11 @@
 <div class="bb-post">
 
   <!-- TITLE -->
-  <h1 class="bb-post-title">{{ .Title }}</h1>
+  <h1 class="bb-post-title{{ if or (eq .Section "watch") (gt (len .Title) 40) }} is-article{{ end }}">{{ .Title }}</h1>
 
   <!-- META -->
   <div class="bb-post-meta">
-    <span>{{ .Date.Format "2006" }}</span>
+    <span>{{ if eq .Section "watch" }}{{ .Date.Format "Mon., Jan. 2, 2006" }}{{ else }}{{ .Date.Format "2006" }}{{ end }}</span>
     {{ with .Params.category }}<span class="tag-pill">{{ . }}</span>{{ end }}
     {{ range .Params.tags }}{{ if not (hasPrefix . "@") }}<span>{{ . }}</span>{{ end }}{{ end }}
   </div>
