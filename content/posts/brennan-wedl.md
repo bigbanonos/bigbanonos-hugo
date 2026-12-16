@@ -10,6 +10,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/brennan-wedl/"]
 ---
 
 **Six OClock News** feat. Waxahatchee — (2026)

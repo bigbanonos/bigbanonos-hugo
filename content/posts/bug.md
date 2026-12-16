@@ -14,6 +14,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bug/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1k8BVGDmk6fejDGI1rFfB2" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

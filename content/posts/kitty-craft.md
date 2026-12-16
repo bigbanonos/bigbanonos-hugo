@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/kitty-craft/"]
 ---
 
 **Par 5** — *Beats and Breaks from the Flower Patch* (1998)

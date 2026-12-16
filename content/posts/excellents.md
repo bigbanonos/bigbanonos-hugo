@@ -13,6 +13,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/excellents/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2A8A8qNw93eSFuvm7UJXlg" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

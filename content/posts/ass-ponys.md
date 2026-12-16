@@ -11,6 +11,7 @@ last_release: '1994-11-22'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/ass-ponys/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

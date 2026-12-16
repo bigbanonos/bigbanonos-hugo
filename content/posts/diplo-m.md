@@ -22,6 +22,7 @@ last_release: ''
 track_count: 9
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/diplo-m/"]
 ---
 
 ## Diplo;MØ

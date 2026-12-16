@@ -11,6 +11,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/abra-1-song-fka-mess/"]
 ---
 
 <!--ABRA-->

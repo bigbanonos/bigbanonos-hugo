@@ -11,6 +11,7 @@ last_release: '2026-11-13'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/8ball/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

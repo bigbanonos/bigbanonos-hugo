@@ -11,6 +11,7 @@ last_release: '1990-10-02'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/prefab-sprout/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0MYOG171DxrbiArjhhhqOS" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

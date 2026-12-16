@@ -15,6 +15,7 @@ last_release: '2003-10-21'
 track_count: 12
 active: false
 bucket: 'THE_VAULT'
+aliases: ["/posts/shins/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1tJEdsmqcWGSRDM9uU4a67" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

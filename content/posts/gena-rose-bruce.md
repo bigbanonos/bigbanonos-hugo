@@ -14,6 +14,7 @@ last_release: '2023-01-12'
 track_count: 6
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/gena-rose-bruce/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2jIkCYLQpH2cibzoDqh9CH" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -12,6 +12,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/tove-lo/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6aIAuKNU8JlVaTmoCYYN6U" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

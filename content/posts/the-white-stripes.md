@@ -15,6 +15,7 @@ last_release: ''
 track_count: 54
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-white-stripes/"]
 ---
 
 ## The White Stripes

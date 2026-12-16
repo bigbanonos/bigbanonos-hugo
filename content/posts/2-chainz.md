@@ -11,6 +11,7 @@ last_release: '2026-09-04'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/2-chainz/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

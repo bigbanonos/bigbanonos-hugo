@@ -11,6 +11,7 @@ last_release: '1966-01-01'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bobby-moore-and-the-rhythm-aces/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

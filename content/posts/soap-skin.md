@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/soap-skin/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3JpjICC3qbaUWra0nQPWLg" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

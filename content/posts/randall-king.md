@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/randall-king/"]
 ---
 
 **You In A Honky Tonk** — *Shot Glass* (2022)

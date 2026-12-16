@@ -13,6 +13,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bonnie-raitt/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/69uJi5QsBtqlYkGURTBli8" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

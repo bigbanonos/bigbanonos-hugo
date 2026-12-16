@@ -10,6 +10,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/peter-moren/"]
 ---
 
 <!-- Title of the Post -->

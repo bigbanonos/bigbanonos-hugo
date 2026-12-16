@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/dan-auerbach/"]
 ---
 
 <!-- Title of the Post -->

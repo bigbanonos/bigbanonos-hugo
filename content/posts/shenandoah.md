@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/shenandoah/"]
 ---
 
 **Two Dozen Roses** — *The Road Not Taken* (1989)

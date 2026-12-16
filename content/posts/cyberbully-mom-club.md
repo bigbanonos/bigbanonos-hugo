@@ -11,6 +11,7 @@ last_release: '2015-01-21'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/cyberbully-mom-club/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

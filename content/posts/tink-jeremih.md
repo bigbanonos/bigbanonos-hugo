@@ -16,6 +16,7 @@ last_release: ''
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/tink-jeremih/"]
 ---
 
 ## Tink;Jeremih

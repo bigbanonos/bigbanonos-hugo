@@ -24,6 +24,7 @@ last_release: ''
 track_count: 30
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/beyonc/"]
 ---
 
 ## Beyoncé

@@ -13,6 +13,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lyriii-chuck-starr/"]
 ---
 
 ## Lyriii;Chuck Starr

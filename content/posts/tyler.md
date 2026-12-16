@@ -21,6 +21,7 @@ last_release: ''
 track_count: 10
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/tyler/"]
 ---
 
 ## Tyler

@@ -17,6 +17,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/big-pun/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5PG3h38oiQLEJlOuOvIs80" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

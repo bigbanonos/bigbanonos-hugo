@@ -19,6 +19,7 @@ last_release: '2023-05-19'
 track_count: 34
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/lana-del-rey/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6GGtHZgBycCgGBUhZo81xe" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

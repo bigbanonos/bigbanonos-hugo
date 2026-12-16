@@ -14,6 +14,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/andre-3000/"]
 ---
 
 <!-- BigBanonos voice goes here.

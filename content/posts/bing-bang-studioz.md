@@ -11,6 +11,7 @@ last_release: '2025-05-04'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/bing-bang-studioz/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

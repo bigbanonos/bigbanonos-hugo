@@ -8,6 +8,7 @@ last_release: ''
 track_count: 34
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/songs-t-2020s/"]
 ---
 
 34 tracks.

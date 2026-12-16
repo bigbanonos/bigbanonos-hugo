@@ -15,6 +15,7 @@ track_count: 4
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/bush/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7KgVUnGCMEXBwY2EeqGlaI" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -10,6 +10,7 @@ last_release: '2025-04-29'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/chavigrande/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

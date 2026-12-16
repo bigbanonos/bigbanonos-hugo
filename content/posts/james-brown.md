@@ -17,6 +17,7 @@ last_release: '2018-09-07'
 track_count: 20
 active: false
 bucket: 'THE_VAULT'
+aliases: ["/posts/james-brown/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2sFTUAZiq4LdOybFi75Slw" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

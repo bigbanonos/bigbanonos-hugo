@@ -12,6 +12,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/meet-me-the-altar/"]
 ---
 
 ## Meet Me @ The Altar

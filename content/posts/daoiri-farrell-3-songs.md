@@ -10,6 +10,7 @@ track_count: 1
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/daoiri-farrell/"]
 ---
 
 <h3><em>BigBanonos</em> Top 3 Irish Songs by DaoirÃƒÆ’Ã‚­ Farrell:</h3> <p>Updated on June 26, 2020 with the standout track "When the Breakers Go Back on Fulltime" from the album "The Lockdown." BigBanonos favorite DaoirÃƒÆ’Ã‚­ Farrell songs capture the soul of Irish folk, showcasing storytelling and melodies that resonate with tradition.</p> <!--Image-->

@@ -14,6 +14,7 @@ last_release: ''
 track_count: 5
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/creedence-clearwater-revival/"]
 ---
 
 ## Creedence Clearwater Revival

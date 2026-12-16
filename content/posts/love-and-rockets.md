@@ -22,6 +22,7 @@ last_release: '1989-09-04'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/love-and-rockets/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6amZm52SfS7d6oCEu9NDMl" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

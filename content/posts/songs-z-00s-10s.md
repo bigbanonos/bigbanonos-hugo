@@ -8,6 +8,7 @@ last_release: ''
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/songs-z-00s-10s/"]
 ---
 
 4 tracks.

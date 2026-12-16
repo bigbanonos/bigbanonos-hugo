@@ -12,6 +12,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/adi-oasis/"]
 ---
 
 <p>Ãƒâ€šÃ‚ </p>

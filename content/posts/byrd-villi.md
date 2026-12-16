@@ -11,6 +11,7 @@ last_release: '2019-04-19'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/byrd-villi/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/mark-lux/"]
 ---
 
 **best. (feat. Kalan.FrFr & CUZZOS)** — *opened gates* (2025)

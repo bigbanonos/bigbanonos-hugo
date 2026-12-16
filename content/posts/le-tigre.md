@@ -18,6 +18,7 @@ last_release: '2014-04-19'
 track_count: 19
 active: false
 bucket: 'THE_VAULT'
+aliases: ["/posts/le-tigre/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5Yn9kHwevPDXHgl7RquhMg" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

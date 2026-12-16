@@ -12,6 +12,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/big-krit-highlights-from-king/"]
 ---
 
 <h1>BigBanonos 8 Favorite Songs by Big K.R.I.T.</h1>

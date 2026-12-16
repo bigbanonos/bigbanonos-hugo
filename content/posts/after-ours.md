@@ -12,6 +12,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/after-ours/"]
 ---
 
 Indie folk from 2023.

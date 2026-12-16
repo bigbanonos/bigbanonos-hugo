@@ -11,6 +11,7 @@ last_release: '2026-07-07'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/david-jackson/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

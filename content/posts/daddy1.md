@@ -9,6 +9,7 @@ last_release: '2019-05-24'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/daddy1/"]
 ---
 
 <!-- Title of the Post -->

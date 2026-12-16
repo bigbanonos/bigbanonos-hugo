@@ -24,6 +24,7 @@ last_release: '2021-06-04'
 track_count: 10
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/los-campesinos/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6eItAcsUHBIQ6J466dzGPY" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

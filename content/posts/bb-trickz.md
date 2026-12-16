@@ -10,6 +10,7 @@ last_release: '2026-05-29'
 track_count: 3
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/bb-trickz/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

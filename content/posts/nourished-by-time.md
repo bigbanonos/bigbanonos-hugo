@@ -13,6 +13,7 @@ last_release: ''
 track_count: 10
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/nourished-by-time/"]
 ---
 
 ## Nourished by Time

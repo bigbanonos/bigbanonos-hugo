@@ -17,6 +17,7 @@ last_release: '2011-04-12'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/quintron/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4Odm92x9d8IaUkWxAMzV5R" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

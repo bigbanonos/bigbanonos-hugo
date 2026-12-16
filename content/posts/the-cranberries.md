@@ -10,6 +10,7 @@ track_count: 1
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/the-cranberries/"]
 ---
 
 <!-- Title of the Post -->

@@ -11,6 +11,7 @@ last_release: '2008-03-18'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/big-dipper/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

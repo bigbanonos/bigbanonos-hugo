@@ -14,6 +14,7 @@ track_count: 3
 active: true
 bucket: 'NEW_LEAK'
 lastmod: 2026-11-26
+aliases: ["/posts/byron-messia/"]
 ---
 
 ## Byron Messia

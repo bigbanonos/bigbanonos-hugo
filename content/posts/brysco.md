@@ -11,6 +11,7 @@ last_release: '2022-03-21'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/brysco/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

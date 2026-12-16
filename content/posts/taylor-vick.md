@@ -14,6 +14,7 @@ last_release: '2021-07-27'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/taylor-vick/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/41EWCCqujOEoyQreiu9pt2" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

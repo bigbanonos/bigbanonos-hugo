@@ -9,6 +9,7 @@ last_release: '2026-02-13'
 track_count: 8
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/teejay/"]
 ---
 
 **Change** — *The Team Riddim Remastered 2026* (2026)

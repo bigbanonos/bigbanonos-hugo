@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/tobias-jesso-jr-just-dream/"]
 ---
 
 <img src="https://i.ytimg.com/vi/S8rEY2Gt8SI/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AG-AoAC8AGKAgwIABABGGUgRihDMA8=&rs=AOn4CLB_2mNMqkFIvqk1U55fWTQ-U9qEzg" width="100%" /> <h2>BigBanonos Favorite Songs by Tobias Jesso Jr.</h2> <p>Check out the 2013 track "Just A Dream.":</p> {{< youtube "S8rEY2Gt8SI" >}}

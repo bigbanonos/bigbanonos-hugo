@@ -19,6 +19,7 @@ last_release: '2022-10-20'
 track_count: 16
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/libertines/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2wu7QSBjAl5by3gYhwLPIl" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

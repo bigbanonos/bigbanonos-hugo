@@ -10,6 +10,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-postal-service/"]
 ---
 
 ## The Postal Service

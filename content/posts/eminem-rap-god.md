@@ -16,6 +16,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/eminem-rap-god/"]
 ---
 
 <p>Ãƒâ€šÃ‚ </p>

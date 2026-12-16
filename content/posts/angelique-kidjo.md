@@ -11,6 +11,7 @@ last_release: '2026-08-28'
 track_count: 4
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/angelique-kidjo/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

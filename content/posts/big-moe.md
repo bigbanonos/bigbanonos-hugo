@@ -12,6 +12,7 @@ last_release: ''
 track_count: 6
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/big-moe/"]
 ---
 
 ## Big Moe

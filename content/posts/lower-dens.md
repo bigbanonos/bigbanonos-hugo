@@ -13,6 +13,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lower-dens/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4UOY3rfKce1S2N2DJBGDyF" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -11,6 +11,7 @@ last_release: '2026-11-06'
 track_count: 4
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/daine/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

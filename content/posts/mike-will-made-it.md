@@ -11,6 +11,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/mike-will-made-it/"]
 ---
 
 *R3SET* (2026) — two very different moods. CeeLo back again on "ALL I KNOW."

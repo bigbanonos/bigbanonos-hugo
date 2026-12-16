@@ -10,6 +10,7 @@ last_release: '1996-08-20'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/diamonds/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

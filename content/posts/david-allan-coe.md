@@ -9,6 +9,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/david-allan-coe/"]
 ---
 
 The outlaw who meant it. Two certified classics — one about being drunk, one about being a longhaired redneck.

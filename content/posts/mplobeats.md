@@ -10,6 +10,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/mplobeats/"]
 ---
 
 **He is Wonderful — Remix** feat. Sunday Service Choir (2026)

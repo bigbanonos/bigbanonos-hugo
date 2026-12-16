@@ -27,6 +27,7 @@ last_release: '2003-09-09'
 track_count: 6
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/big-tymers/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3z6WOgxwEcfF9mn4crIQaK" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

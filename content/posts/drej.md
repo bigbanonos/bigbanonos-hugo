@@ -11,6 +11,7 @@ last_release: '2026-05-22'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/drej/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

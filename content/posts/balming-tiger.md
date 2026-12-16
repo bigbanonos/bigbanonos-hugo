@@ -12,6 +12,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/balming-tiger/"]
 ---
 
 Seoul-based multinational alt-K-pop collective. This one with Yaeji is the move.

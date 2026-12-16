@@ -13,6 +13,7 @@ last_release: ''
 track_count: 11
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-rolling-stones/"]
 ---
 
 ## The Rolling Stones

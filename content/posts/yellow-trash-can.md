@@ -11,6 +11,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/yellow-trash-can/"]
 ---
 
 **IS IT TRUE?** feat. KEY!, ILOVEMAKONNEN — *KINDA SOBER, Vol. 1* (2026)

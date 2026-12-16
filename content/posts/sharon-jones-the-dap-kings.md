@@ -13,6 +13,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/sharon-jones-the-dap-kings/"]
 ---
 
 ## Sharon Jones & The Dap-Kings

@@ -19,6 +19,7 @@ last_release: '2004-01-01'
 track_count: 7
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/tracy-the-plastics/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3jxV4eK6uYSmYttscgXkqC" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

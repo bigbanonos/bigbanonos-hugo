@@ -16,6 +16,7 @@ last_release: '2021-10-22'
 track_count: 9
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/i-octane/"]
 ---
 
 ## I-Octane

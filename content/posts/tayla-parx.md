@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/tayla-parx/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4D7pbam7MHhJ4XcDw1D9yD" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

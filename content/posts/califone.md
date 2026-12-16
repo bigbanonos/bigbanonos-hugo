@@ -15,6 +15,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/califone/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/204nxMT0fraXe4r2iGpuH3" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

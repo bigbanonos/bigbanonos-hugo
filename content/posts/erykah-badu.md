@@ -16,6 +16,7 @@ last_release: '2010-03-30'
 track_count: 6
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/erykah-badu/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/74HYrIbnpc2xKCTenv5qKM" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

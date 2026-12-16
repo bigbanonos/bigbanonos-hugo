@@ -11,6 +11,7 @@ last_release: '2020-11-13'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/christy-moore/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

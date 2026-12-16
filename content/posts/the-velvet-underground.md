@@ -14,6 +14,7 @@ last_release: ''
 track_count: 14
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-velvet-underground/"]
 ---
 
 ## The Velvet Underground

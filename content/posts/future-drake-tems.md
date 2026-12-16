@@ -16,6 +16,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/future-drake-tems/"]
 ---
 
 ## Future;Drake;Tems

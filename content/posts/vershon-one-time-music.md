@@ -15,6 +15,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/vershon-one-time-music/"]
 ---
 
 ## Vershon;One Time Music

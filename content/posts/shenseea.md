@@ -22,6 +22,7 @@ last_release: ''
 track_count: 21
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/shenseea/"]
 ---
 
 ## Shenseea

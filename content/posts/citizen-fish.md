@@ -13,6 +13,7 @@ last_release: '2015'
 track_count: 3
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/citizen-fish/"]
 ---
 
 **Citizen Fish** are a ska-punk band from **Bath, England**, together since **1990**. They share members with the anarcho-punk band **Subhumans**. Subhumans are raw and furious; Citizen Fish trade that for something more hopeful, singing about alienation and how people treat each other. Both bands go after consumerism, and both are pro-vegetarian.

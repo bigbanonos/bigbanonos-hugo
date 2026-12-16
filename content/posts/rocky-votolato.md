@@ -15,6 +15,7 @@ last_release: '2015-04-21'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/rocky-votolato/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5WOMXTsCaY86k6RZgfS86Z" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

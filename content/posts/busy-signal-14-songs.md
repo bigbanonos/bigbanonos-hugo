@@ -15,6 +15,7 @@ track_count: 16
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/busy-signal/"]
 ---
 
 <h2>BigBanonos 16 Favorite Songs by Busy Signal</h2> <!--Search Description-->

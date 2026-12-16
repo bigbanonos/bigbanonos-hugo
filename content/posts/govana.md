@@ -14,6 +14,7 @@ last_release: '2021-04-02'
 track_count: 4
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/govana/"]
 ---
 
 ## Govana

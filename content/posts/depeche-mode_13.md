@@ -10,6 +10,7 @@ track_count: 2
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/depeche-mode/"]
 ---
 
 <!-- Title of the Post -->

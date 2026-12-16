@@ -13,6 +13,7 @@ track_count: 9
 active: true
 bucket: 'NEW_LEAK'
 lastmod: 2026-11-26
+aliases: ["/posts/born-at-midnite/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5WtCmaffEshvs48US61F9T" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

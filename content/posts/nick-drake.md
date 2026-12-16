@@ -9,6 +9,7 @@ last_release: '1969-07-03'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/nick-drake/"]
 ---
 
 <h1>BigBanonos Top Songs by Nick Drake</h1>

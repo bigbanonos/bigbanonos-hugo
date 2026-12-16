@@ -12,6 +12,7 @@ last_release: '2008-07-22'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/black-kids/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1fezQUiuOB2Tp8NbPdaUXO" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

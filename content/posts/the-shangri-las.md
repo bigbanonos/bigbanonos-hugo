@@ -11,6 +11,7 @@ last_release: ''
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-shangri-las/"]
 ---
 
 ## The Shangri-Las

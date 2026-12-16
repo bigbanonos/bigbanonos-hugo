@@ -14,6 +14,7 @@ last_release: '2023-12-01'
 track_count: 11
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/joanna-sternberg/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0XWT0j1cJWfmdOGglsj0Rx" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

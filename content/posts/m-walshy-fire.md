@@ -20,6 +20,7 @@ last_release: ''
 track_count: 24
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/m-walshy-fire/"]
 ---
 
 ## MØ;Walshy Fire

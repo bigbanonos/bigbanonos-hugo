@@ -11,6 +11,7 @@ last_release: '2021-10-01'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/clymaxx/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

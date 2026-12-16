@@ -14,6 +14,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/precious-bryant/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4cX1tQzSTgoxxG8MbLlPdW" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -13,6 +13,7 @@ last_release: '2005-04-01'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/garbage/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6ynPfBkICwTbVnQQr4mfMn" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -20,6 +20,7 @@ last_release: '2022-06-27'
 track_count: 7
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/squash/"]
 ---
 
 ## Squash

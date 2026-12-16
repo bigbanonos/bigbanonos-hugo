@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/nki/"]
 ---
 
 <h1>BigBanonos Top Songs by NIKI</h1>

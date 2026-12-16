@@ -11,6 +11,7 @@ last_release: '2026-06-26'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/arpy-brown/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

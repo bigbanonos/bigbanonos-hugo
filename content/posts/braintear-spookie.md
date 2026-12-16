@@ -11,6 +11,7 @@ last_release: '2021-06-04'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/braintear-spookie/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

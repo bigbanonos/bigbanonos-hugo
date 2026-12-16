@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/yung-bae/"]
 ---
 
 <div class="post-title"> <h1>BigBanonos Favorite Songs by Yung Bae</h1>

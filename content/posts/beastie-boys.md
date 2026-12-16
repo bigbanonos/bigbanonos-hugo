@@ -11,6 +11,7 @@ last_release: '1994-05-23'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/beastie-boys/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

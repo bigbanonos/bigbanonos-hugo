@@ -15,6 +15,7 @@ last_release: '2020-05-29'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/ro-james/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1FeJHc0jJZbVWELG5Itf6k" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

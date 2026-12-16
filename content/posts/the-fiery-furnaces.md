@@ -12,6 +12,7 @@ last_release: ''
 track_count: 16
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-fiery-furnaces/"]
 ---
 
 ## The Fiery Furnaces

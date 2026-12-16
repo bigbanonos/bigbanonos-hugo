@@ -15,6 +15,7 @@ last_release: '2017-01-20'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lexxus/"]
 ---
 
 ## Lexxus

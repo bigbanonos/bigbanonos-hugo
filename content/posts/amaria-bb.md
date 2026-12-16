@@ -11,6 +11,7 @@ last_release: '2022-10-07'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/amaria-bb/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

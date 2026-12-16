@@ -12,6 +12,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/august-rosenbaum/"]
 ---
 
 Dark ambient from 2022.

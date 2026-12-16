@@ -11,6 +11,7 @@ last_release: '2006-10-13'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/herman-d-ne/"]
 ---
 
 ## Herman Düne

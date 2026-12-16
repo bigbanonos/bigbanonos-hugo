@@ -11,6 +11,7 @@ last_release: '2025-09-26'
 track_count: 2
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/benjamin-tod/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

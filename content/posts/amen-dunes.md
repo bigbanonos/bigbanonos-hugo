@@ -16,6 +16,7 @@ last_release: '2024-12-10'
 track_count: 6
 active: false
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/amen-dunes/"]
 ---
 
 <figure style="margin:0 0 20px"><img src="/img/artists/amen-dunes-2014.jpg" alt="Amen Dunes (Damon McMahon) performing in Barcelona, September 2014" style="width:100%;max-width:720px;border:3px solid #0a0a0a;display:block"><figcaption style="font-size:12px;opacity:.7;margin-top:6px">Amen Dunes live at Almo2bar, Barcelona, Sept. 30, 2014. Photo: <a href="https://commons.wikimedia.org/wiki/File:Amen_Dunes,_September_2014.jpg">Alterna2</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons</figcaption></figure>

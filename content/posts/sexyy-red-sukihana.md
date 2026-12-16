@@ -11,6 +11,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/sexyy-red-sukihana/"]
 ---
 
 ## Sexyy Red;Sukihana

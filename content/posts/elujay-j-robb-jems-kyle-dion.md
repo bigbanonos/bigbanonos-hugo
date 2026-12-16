@@ -14,6 +14,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/elujay-j-robb-jems-kyle-dion/"]
 ---
 
 ## Elujay;J.Robb;JEMS!;Kyle Dion

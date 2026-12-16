@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/anderson-paak/"]
 ---
 
 From 2020.

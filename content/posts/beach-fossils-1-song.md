@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/beach-fossils/"]
 ---
 
 <h2>BigBanonos Favorite Song by Beach Fossils - "Sleep Apnea" (Updated in 2021 with the Piano Versions)</h2> <!--Search Description-->

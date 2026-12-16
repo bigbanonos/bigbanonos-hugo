@@ -13,6 +13,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/i-all-1offs/"]
 ---
 
 ## I · all 1-offs

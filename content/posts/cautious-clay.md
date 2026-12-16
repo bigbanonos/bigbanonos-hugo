@@ -10,6 +10,7 @@ last_release: '2026-07-31'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/cautious-clay/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

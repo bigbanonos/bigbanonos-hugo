@@ -19,6 +19,7 @@ last_release: ''
 track_count: 47
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bob-marley-the-wailers/"]
 ---
 
 ## Bob Marley & The Wailers

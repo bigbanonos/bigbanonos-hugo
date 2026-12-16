@@ -10,6 +10,7 @@ last_release: '2026-07-13'
 track_count: 2
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/babehoven/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

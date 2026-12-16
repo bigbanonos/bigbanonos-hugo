@@ -15,6 +15,7 @@ last_release: '2002-05-07'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lauryn-hill/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4iwmTjkAokDyP9S51mpzQy" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

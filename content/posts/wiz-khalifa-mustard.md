@@ -16,6 +16,7 @@ last_release: ''
 track_count: 5
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/wiz-khalifa-mustard/"]
 ---
 
 ## Wiz Khalifa;Mustard

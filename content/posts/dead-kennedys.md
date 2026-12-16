@@ -21,6 +21,7 @@ last_release: '1987-06-15'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/dead-kennedys/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6capuHDLxgoUUjDD0UhAgN" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

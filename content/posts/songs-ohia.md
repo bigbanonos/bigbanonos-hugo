@@ -19,6 +19,7 @@ last_release: '2003-04-03'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/songs-ohia/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4LxFtYE0wiBXja7S8TFoqg" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

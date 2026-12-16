@@ -14,6 +14,7 @@ last_release: '2019-05-10'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/pamputae/"]
 ---
 
 ## Pamputae

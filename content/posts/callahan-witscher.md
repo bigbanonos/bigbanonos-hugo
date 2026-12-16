@@ -10,6 +10,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/callahan-witscher/"]
 ---
 
 Post Present Medium plunderphonics — sample-based but never cheap about it.

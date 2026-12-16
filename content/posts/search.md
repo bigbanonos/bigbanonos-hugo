@@ -7,6 +7,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/search/"]
 ---
 
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>

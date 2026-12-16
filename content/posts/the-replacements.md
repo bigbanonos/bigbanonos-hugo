@@ -17,6 +17,7 @@ last_release: ''
 track_count: 29
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-replacements/"]
 ---
 
 ## The Replacements

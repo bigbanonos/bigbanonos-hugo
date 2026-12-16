@@ -18,6 +18,7 @@ last_release: '2021-06-14'
 track_count: 18
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/girl-talk/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7AXych3exJWZU7xAKapc3E" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

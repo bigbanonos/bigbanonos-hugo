@@ -17,6 +17,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/judy-mowatt/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/61B6KK2sfBAmw7rdTW0Zf2" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

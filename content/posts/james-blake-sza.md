@@ -12,6 +12,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/james-blake-sza/"]
 ---
 
 ## James Blake;SZA

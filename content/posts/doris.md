@@ -15,6 +15,7 @@ track_count: 11
 active: true
 bucket: 'FAUCET'
 lastmod: 2026-11-26
+aliases: ["/posts/doris/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3T2h7Sy2PNnQh91u18S4MH" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

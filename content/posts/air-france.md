@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/air-france/"]
 ---
 
 <div> {{< img-lite src="https://i.scdn.co/image/ab67616d0000b273240783171a0e7948681fd14d" alt="Air France" >}}

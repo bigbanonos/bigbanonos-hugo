@@ -12,6 +12,7 @@ last_release: '2024-02-08'
 track_count: 6
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/kacey-musgraves/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2lJn77IeZAP9cmv6DPXOrL" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

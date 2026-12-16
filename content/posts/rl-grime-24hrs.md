@@ -14,6 +14,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/rl-grime-24hrs/"]
 ---
 
 ## RL Grime;24hrs

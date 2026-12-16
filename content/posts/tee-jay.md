@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/tee-jay/"]
 ---
 
 <div class="post-title"> <h1>BigBanonos Favorite Songs by Tee-Jay</h1>

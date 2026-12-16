@@ -14,6 +14,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/king-khan-and-the-shrines/"]
 ---
 
 ## King Khan and the Shrines

@@ -21,6 +21,7 @@ last_release: '2022-11-18'
 track_count: 5
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/pharrell-williams/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5unjCay0kUjuej5ebn4nS4" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

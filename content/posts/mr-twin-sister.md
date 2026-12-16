@@ -15,6 +15,7 @@ last_release: '2021-10-13'
 track_count: 1
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/mr-twin-sister/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5wQ31qINTDcNPS92FZ2oF1" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

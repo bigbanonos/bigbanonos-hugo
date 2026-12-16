@@ -18,6 +18,7 @@ last_release: ''
 track_count: 5
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/marissa-nadler/"]
 ---
 
 ## Marissa Nadler

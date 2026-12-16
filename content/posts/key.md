@@ -15,6 +15,7 @@ last_release: '2020-06-12'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/key/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2MwOFJbi6XrL53CJy2UoNV" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

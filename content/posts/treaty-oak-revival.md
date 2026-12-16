@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/treaty-oak-revival/"]
 ---
 
 **Missed Call** — *No Vacancy* (2021)

@@ -10,6 +10,7 @@ last_release: '2023-10-27'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/angie-mcmahon/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

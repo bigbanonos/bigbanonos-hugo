@@ -14,6 +14,7 @@ last_release: '2011-05-09'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/tommy-roe/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5FwinyfThg7OfJH1dPioiV" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

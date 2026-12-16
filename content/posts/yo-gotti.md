@@ -33,6 +33,7 @@ last_release: '2020-08-28'
 track_count: 12
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/yo-gotti/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3GXDBeiF8ATGHJNWLinWAA" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

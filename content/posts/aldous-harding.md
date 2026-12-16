@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/aldous-harding/"]
 ---
 
 New Zealand singer who makes songs that feel like theyre happening in a room with no doors. *One Stop* is in the top tier — up there with Fever, Ennui, Shell Be Coming Round the Mountain, The Barrel, Imagining My Man.

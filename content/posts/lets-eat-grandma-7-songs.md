@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lets-eat-grandma/"]
 ---
 
 <h1>Lets Eat Grandma - Top Songs</h1>

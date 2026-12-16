@@ -14,6 +14,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/h-dh-1offs/"]
 ---
 
 ## H · Dancehall 1-offs

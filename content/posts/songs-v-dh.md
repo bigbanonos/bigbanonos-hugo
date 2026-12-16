@@ -8,6 +8,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/songs-v-dh/"]
 ---
 
 2 tracks.

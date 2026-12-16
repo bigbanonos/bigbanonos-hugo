@@ -14,6 +14,7 @@ last_release: ''
 track_count: 16
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-front-bottoms/"]
 ---
 
 ## The Front Bottoms

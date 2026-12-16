@@ -18,6 +18,7 @@ track_count: 5
 active: true
 bucket: 'NEW_LEAK'
 lastmod: 2026-11-26
+aliases: ["/posts/bfb-da-packman/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1XI8vQWmBslPp1ldE7qfuK" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

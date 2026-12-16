@@ -16,6 +16,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/wrong-words/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3UXRwj7hNqmRqnPmULEz43" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

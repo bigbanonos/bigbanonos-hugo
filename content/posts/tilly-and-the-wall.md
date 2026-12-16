@@ -10,6 +10,7 @@ last_release: ''
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/tilly-and-the-wall/"]
 ---
 
 ## Tilly And The Wall

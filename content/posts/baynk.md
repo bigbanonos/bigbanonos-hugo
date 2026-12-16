@@ -10,6 +10,7 @@ last_release: '2024-09-27'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/baynk/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

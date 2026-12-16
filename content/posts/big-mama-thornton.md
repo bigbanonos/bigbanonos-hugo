@@ -14,6 +14,7 @@ last_release: '1992-01-01'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/big-mama-thornton/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4GgmAsaolWaBPn4DofdCck" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

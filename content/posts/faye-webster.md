@@ -13,6 +13,7 @@ last_release: '2024-03-01'
 track_count: 7
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/faye-webster/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7Ep9IjggTVy070hEkaSLIa" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -11,6 +11,7 @@ last_release: '2025-04-14'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/bandit-7teen/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

@@ -15,6 +15,7 @@ last_release: '2020-01-06'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/donnas/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1oMFLzAtT1yNtvRpkCRIcF" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

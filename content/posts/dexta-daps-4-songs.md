@@ -13,6 +13,7 @@ track_count: 1
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/dexta-daps/"]
 ---
 
 <h3><em>BigBanonos</em> Favorite Songs by Dexta Daps:</h3> <p>Updated on September 30, 2021, with the track "War Season" featuring Chronic Law and Blakk Man. BigBanonos favorite songs by Dexta Daps highlight his dancehall and riddim influence, bringing infectious beats and authentic vibes.</p> <!--Image-->

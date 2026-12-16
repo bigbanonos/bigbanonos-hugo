@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/duwap-kaine/"]
 ---
 
 **90s Fine** — *Tha Godfather* (2026)

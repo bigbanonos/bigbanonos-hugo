@@ -27,6 +27,7 @@ last_release: '2023-10-20'
 track_count: 11
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/city-girls/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4GuAHnRiOWfjBUeCu9CGP1" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

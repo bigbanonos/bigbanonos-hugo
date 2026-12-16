@@ -13,6 +13,7 @@ last_release: '1991-06-11'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/animals/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7yGR8R1HgQJeW6s3KRuyGS" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

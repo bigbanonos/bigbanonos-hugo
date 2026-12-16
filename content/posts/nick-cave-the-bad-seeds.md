@@ -10,6 +10,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/nick-cave-the-bad-seeds/"]
 ---
 
 ## Nick Cave & The Bad Seeds

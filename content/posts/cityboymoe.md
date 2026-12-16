@@ -15,6 +15,7 @@ track_count: 4
 active: true
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/cityboymoe/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5MfZlwMQfT40W95GHxMtSr" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

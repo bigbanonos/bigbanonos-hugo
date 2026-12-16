@@ -15,6 +15,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/maroon-5-chromeo/"]
 ---
 
 ## Maroon 5;Chromeo

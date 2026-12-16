@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/a-r-t-wilson/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5JA1wMXh6C072LePIqWTdR" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

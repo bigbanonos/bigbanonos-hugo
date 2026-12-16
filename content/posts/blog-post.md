@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/blog-post/"]
 ---
 
 <h2>Courtney Barnett – Essential Tracks</h2> <div > <img src="https://maton.com.au/wp-content/uploads/2024/05/CourtneyBarnett-Maton-Guitars.png" alt="Courtney Barnett" width="500" />

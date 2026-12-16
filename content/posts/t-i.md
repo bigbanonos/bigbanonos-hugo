@@ -19,6 +19,7 @@ last_release: '2012-12-18'
 track_count: 8
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/t-i/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3QNi6i3GJruBJhMgDRBktx" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

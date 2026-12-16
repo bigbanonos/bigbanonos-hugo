@@ -10,6 +10,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/songhoy-blues/"]
 ---
 
 {{< youtube "RMZoeLO9IM4" >}}<h2></h2>

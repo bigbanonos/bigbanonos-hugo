@@ -11,6 +11,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/kal-banx/"]
 ---
 
 2 songs — Hop Out Cho Feeling feat. Smino & Buddy, and Crucial.

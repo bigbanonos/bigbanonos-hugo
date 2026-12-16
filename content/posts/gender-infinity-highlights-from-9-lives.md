@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/gender-infinity-highlights-from-9-lives/"]
 ---
 
 <div> {{< img-lite src="https://f4.bcbits.com/img/a2146932949_5.jpg" alt="Gender Infinity" >}}

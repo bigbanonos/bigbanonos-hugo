@@ -12,6 +12,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bambii/"]
 ---
 
 Toronto DJ and producer. Mirror with Jessy Lanza and Yaeji is exactly what it sounds like — three of the best doing what they do.

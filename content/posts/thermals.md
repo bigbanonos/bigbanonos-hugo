@@ -11,6 +11,7 @@ last_release: '2008-03-18'
 track_count: 10
 active: false
 bucket: 'THE_VAULT'
+aliases: ["/posts/the-thermals/"]
 ---
 
 ## The Thermals

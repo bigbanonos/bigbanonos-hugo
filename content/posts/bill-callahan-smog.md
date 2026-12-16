@@ -10,6 +10,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bill-callahan-smog/"]
 ---
 
 <h1>BigBanonos Favorite Songs by Bill Callahan / (smog)</h1>

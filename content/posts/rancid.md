@@ -22,6 +22,7 @@ last_release: '1998-07-14'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/rancid/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5BabLdKQPA4g6g35lG0hjr" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

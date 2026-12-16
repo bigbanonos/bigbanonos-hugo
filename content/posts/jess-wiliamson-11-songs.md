@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/jess-wiliamson/"]
 ---
 
 <h1>Jess Williamson: 13 Essential Tracks You Need to Hear</h1>

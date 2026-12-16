@@ -22,6 +22,7 @@ last_release: '2022-01-14'
 track_count: 7
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/broken-social-scene/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2jelqOARjAgrVG1wHzuM2w" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

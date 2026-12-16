@@ -15,6 +15,7 @@ last_release: '2008-10-07'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/half-pint/"]
 ---
 
 ## Half Pint

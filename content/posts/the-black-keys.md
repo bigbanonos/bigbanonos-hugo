@@ -14,6 +14,7 @@ last_release: ''
 track_count: 10
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-black-keys/"]
 ---
 
 ## The Black Keys

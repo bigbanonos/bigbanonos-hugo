@@ -11,6 +11,7 @@ last_release: '1998-10-05'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/dominic-behan/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

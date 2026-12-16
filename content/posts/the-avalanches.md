@@ -19,6 +19,7 @@ last_release: ''
 track_count: 6
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-avalanches/"]
 ---
 
 ## The Avalanches

@@ -14,6 +14,7 @@ last_release: '1998-05-29'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/brandy/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5ZCv9I8mgChcYkSrLuLSTc" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

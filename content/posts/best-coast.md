@@ -14,6 +14,7 @@ last_release: '2020-02-21'
 track_count: 5
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/best-coast/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5HI8RPlmfLmoaDyemH9vNZ" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

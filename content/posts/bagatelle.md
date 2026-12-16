@@ -10,6 +10,7 @@ last_release: '2010-03-05'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bagatelle/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

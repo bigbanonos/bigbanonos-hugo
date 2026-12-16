@@ -19,6 +19,7 @@ last_release: ''
 track_count: 7
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/alunageorge/"]
 ---
 
 ## AlunaGeorge

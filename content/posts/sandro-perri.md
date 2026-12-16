@@ -12,6 +12,7 @@ last_release: '2019-09-06'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/sandro-perri/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/79nIAgXfQs39uY2dETRaeA" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

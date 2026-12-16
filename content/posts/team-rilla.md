@@ -9,6 +9,7 @@ last_release: '2018-10-04'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/team-rilla/"]
 ---
 
 <div class="post-title"> <h1>BigBanonos Favorite Songs by Team Rilla</h1>

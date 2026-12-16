@@ -12,6 +12,7 @@ track_count: 26
 active: true
 bucket: 'FAUCET'
 lastmod: 2026-11-26
+aliases: ["/posts/big-thief/"]
 ---
 
 ## Big Thief

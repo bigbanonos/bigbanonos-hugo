@@ -15,6 +15,7 @@ last_release: '2022-09-07'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/youngboy-never-broke-again/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4HTkk2vceRNg08yGcRJtBS" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

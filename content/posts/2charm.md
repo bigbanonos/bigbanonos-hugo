@@ -10,6 +10,7 @@ track_count: 2
 active: true
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/2charm/"]
 ---
 
 **boyfriend** — *boyfriend* (2025)

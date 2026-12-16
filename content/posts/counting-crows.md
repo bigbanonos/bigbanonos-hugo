@@ -10,6 +10,7 @@ last_release: '1993-09-14'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/counting-crows/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

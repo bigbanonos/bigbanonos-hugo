@@ -10,6 +10,7 @@ track_count: 2
 active: false
 bucket: 'CRYSTALLIZED'
 lastmod: 2026-11-26
+aliases: ["/posts/demarco/"]
 ---
 
 <!-- Title of the Post -->

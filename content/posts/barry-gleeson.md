@@ -10,6 +10,7 @@ last_release: '2021-03-17'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/barry-gleeson/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

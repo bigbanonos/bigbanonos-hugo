@@ -14,6 +14,7 @@ last_release: '2026-01-31'
 track_count: 3
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/shawn-storm/"]
 ---
 
 ## Shawn Storm

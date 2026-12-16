@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/frida-hyvonen/"]
 ---
 
 <div> {{< img-lite src="https://i.scdn.co/image/ab6761610000e5ebb103176241eee8ef199e03b0" alt="Frida HyvÃƒÆ’Ã‚¶nen" >}}

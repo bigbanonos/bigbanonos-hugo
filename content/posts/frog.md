@@ -15,6 +15,7 @@ last_release: '2025-09-19'
 track_count: 12
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/frog/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6BHbXEj9MbhmsVnX7cmmOO" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

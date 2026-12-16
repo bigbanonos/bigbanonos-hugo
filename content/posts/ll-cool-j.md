@@ -21,6 +21,7 @@ last_release: '2004-08-31'
 track_count: 6
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/ll-cool-j/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1GIN41bLhiKeEPeC2vXH8i" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

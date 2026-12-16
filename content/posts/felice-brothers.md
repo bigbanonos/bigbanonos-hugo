@@ -16,6 +16,7 @@ last_release: '2008-03-04'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/felice-brothers/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/78i6AUQv9Hp1BAQY6VCaCP" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

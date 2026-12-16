@@ -15,6 +15,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/jitwam/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1gPeJMO7Az6ZtzHiaKUTWb" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

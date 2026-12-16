@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/ernie-k-doe/"]
 ---
 
 <!-- Title of the Post -->

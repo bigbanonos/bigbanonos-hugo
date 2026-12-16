@@ -14,6 +14,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/guapdad-4000-llmind/"]
 ---
 
 ## Guapdad 4000;!llmind

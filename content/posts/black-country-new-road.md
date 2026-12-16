@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/black-country-new-road/"]
 ---
 
 **Strangers** — *HELP(2)* (2026)

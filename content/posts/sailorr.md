@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/sailorr/"]
 ---
 
 **COCONUT (feat. Eem Triplin)** — *FROM FLORIDAS FINEST* (2025)

@@ -11,6 +11,7 @@ last_release: '2026-08-07'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/booyah-kids/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

@@ -14,6 +14,7 @@ last_release: '2016-09-09'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/jack-white/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7b7VP81f4qbQ11MIDjaB8Y" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

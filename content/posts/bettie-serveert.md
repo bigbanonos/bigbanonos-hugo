@@ -13,6 +13,7 @@ last_release: '1997-01-01'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bettie-serveert/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3XyFMWBkvhjGyel4ySEKJ4" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

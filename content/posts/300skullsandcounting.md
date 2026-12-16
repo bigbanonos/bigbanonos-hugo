@@ -10,6 +10,7 @@ last_release: '2026-09-24'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/300skullsandcounting/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

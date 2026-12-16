@@ -19,6 +19,7 @@ last_release: '1997-01-01'
 track_count: 12
 active: false
 bucket: 'THE_VAULT'
+aliases: ["/posts/misfits/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5bHzB3Z0RwskcP2bWMSBuh" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/gremlins/"]
 ---
 
 <div> {{< img-lite src="https://i1.sndcdn.com/artworks-i6mXbFAC7Sbyy31A-BgoXbA-t500x500.jpg" alt="Gremlins" >}}

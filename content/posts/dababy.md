@@ -20,6 +20,7 @@ last_release: '2026-01-30'
 track_count: 18
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/dababy/"]
 ---
 
 ## DaBaby

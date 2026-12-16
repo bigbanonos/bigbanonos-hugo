@@ -16,6 +16,7 @@ last_release: '2020-06-26'
 track_count: 10
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/cee-lo-green/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0xrKY6fXqMBUoS5gH9CJVA" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

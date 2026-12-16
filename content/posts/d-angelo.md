@@ -26,6 +26,7 @@ last_release: ''
 track_count: 39
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/d-angelo/"]
 ---
 
 ## DAngelo

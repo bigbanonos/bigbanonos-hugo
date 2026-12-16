@@ -12,6 +12,7 @@ last_release: '1971-07-01'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/melanie/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3bFYYd53X2krARLT1dNVGO" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

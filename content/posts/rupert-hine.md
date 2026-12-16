@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/rupert-hine/"]
 ---
 
 <!-- Title of the Post -->

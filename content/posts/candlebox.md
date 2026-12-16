@@ -11,6 +11,7 @@ last_release: '1993-07-16'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/candlebox/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

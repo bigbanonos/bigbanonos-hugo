@@ -10,6 +10,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lewis-ofman-electronicity/"]
 ---
 
 French indie pop that actually moves. *Electronicity* is the one.

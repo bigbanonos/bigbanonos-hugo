@@ -15,6 +15,7 @@ last_release: '2009-03-24'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/janis-ian/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/14sAYIJRF17wYW4z1nMTie" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

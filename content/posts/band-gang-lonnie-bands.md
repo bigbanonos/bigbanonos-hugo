@@ -10,6 +10,7 @@ last_release: '2026-04-29'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/band-gang-lonnie-bands/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

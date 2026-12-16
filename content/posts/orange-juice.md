@@ -15,6 +15,7 @@ last_release: '1982-11-01'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/orange-juice/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1eamsmwcYYhJwTgMFdQ6YN" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

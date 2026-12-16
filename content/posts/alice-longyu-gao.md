@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/alice-longyu-gao/"]
 ---
 
 Hyperpop from 2023.

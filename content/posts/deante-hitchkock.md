@@ -13,6 +13,7 @@ last_release: '2020-05-13'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/deante-hitchkock/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0KQZA9pbhr3LmBnhP90Lxq" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

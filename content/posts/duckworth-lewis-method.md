@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/duckworth-lewis-method/"]
 ---
 
 <!-- Title of the Post -->

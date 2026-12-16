@@ -11,6 +11,7 @@ last_release: '2025-01-31'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/charley-crockett/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

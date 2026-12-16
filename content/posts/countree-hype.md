@@ -11,6 +11,7 @@ last_release: '2022-07-15'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/countree-hype/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

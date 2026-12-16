@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/charles-hamilton/"]
 ---
 
 <!-- Title of the Post -->

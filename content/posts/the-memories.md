@@ -10,6 +10,7 @@ last_release: ''
 track_count: 5
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-memories/"]
 ---
 
 ## The Memories

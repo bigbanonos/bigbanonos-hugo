@@ -13,6 +13,7 @@ track_count: 5
 active: true
 bucket: 'NEW_LEAK'
 lastmod: 2026-11-26
+aliases: ["/posts/armanii/"]
 ---
 
 Jamaican dancehall — two tracks in and already delivering.

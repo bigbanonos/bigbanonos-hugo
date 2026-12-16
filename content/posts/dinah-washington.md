@@ -15,6 +15,7 @@ last_release: '1988-01-01'
 track_count: 5
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/dinah-washington/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0Rk9byjmZksAJX15onGns5" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

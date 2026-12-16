@@ -10,6 +10,7 @@ last_release: '2020-03-27'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/42-dugg/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

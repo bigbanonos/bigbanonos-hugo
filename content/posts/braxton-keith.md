@@ -9,6 +9,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/braxton-keith/"]
 ---
 
 Texas red dirt country that sounds like it was recorded at last call — not a complaint.

@@ -13,6 +13,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/hana-vu/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1A8fHRsCqXr07p4oiR6i9f" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

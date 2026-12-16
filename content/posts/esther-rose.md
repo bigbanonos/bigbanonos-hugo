@@ -14,6 +14,7 @@ last_release: '2023-04-06'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/esther-rose/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/48bOPuopxKlUjzTVJeArTB" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

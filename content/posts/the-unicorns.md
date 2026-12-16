@@ -11,6 +11,7 @@ last_release: ''
 track_count: 9
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-unicorns/"]
 ---
 
 ## The Unicorns

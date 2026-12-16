@@ -17,6 +17,7 @@ last_release: '2025-10-17'
 track_count: 4
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/bhad-bhabie/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6NjtpDjROBwPgjpNSRHo9s" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

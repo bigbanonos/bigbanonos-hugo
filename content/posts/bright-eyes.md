@@ -22,6 +22,7 @@ track_count: 40
 active: true
 bucket: 'FAUCET'
 lastmod: 2026-11-26
+aliases: ["/posts/bright-eyes/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0lurDqRCUCiVIhpAITO9S2" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

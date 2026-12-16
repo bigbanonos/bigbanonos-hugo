@@ -11,6 +11,7 @@ last_release: '2007-09-04'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/deer-tick/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

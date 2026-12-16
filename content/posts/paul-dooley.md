@@ -13,6 +13,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/paul-dooley/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6zoMFWpaBJlp6KlyU0Txzv" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

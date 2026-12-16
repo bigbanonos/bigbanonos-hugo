@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/sun-and-sea-on-tunespeak/"]
 ---
 
 #2014 #stlouis<br />

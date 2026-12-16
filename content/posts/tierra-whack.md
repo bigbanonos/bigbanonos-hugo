@@ -18,6 +18,7 @@ last_release: '2023-11-07'
 track_count: 5
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/tierra-whack/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6oXy5J7kYGFqMUn89Vhnkh" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

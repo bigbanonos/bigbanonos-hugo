@@ -12,6 +12,7 @@ track_count: 11
 active: true
 bucket: 'FAUCET'
 lastmod: 2026-11-26
+aliases: ["/posts/dijon/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6Qgy3ikLFnJsJ7xHL0mayF" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

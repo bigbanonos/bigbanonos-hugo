@@ -15,6 +15,7 @@ last_release: '2003-04-01'
 track_count: 6
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/exploding-hearts/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6kMAmPENFUcWoFSB5O93o9" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

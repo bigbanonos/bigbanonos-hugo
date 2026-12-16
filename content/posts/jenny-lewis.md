@@ -19,6 +19,7 @@ last_release: '2023-11-28'
 track_count: 8
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/jenny-lewis/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6EjedRxyl7lcixLeTynye9" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

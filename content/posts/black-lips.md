@@ -20,6 +20,7 @@ last_release: '2022-11-25'
 track_count: 12
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/black-lips/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2Phv50pX00tVMEd2qTraN1" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

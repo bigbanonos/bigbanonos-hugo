@@ -12,6 +12,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/juan-wauters/"]
 ---
 
 <h1>Exploring Juan "Agua" Wauters: Indie Rocks Poetic Heart</h1>

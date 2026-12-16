@@ -15,6 +15,7 @@ track_count: 2
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/ambre/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5jyd1eGbvJtMThbVT13Dus" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

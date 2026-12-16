@@ -17,6 +17,7 @@ last_release: ''
 track_count: 8
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/dith-piaf/"]
 ---
 
 ## Édith Piaf

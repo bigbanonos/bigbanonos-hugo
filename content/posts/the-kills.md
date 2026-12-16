@@ -11,6 +11,7 @@ last_release: ''
 track_count: 8
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-kills/"]
 ---
 
 ## The Kills

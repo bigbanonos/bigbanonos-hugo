@@ -9,6 +9,7 @@ last_release: '2019-07-05'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/pretti-kitti/"]
 ---
 
 <!-- Title of the Post -->

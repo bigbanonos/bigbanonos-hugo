@@ -12,6 +12,7 @@ last_release: ''
 track_count: 12
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-shins/"]
 ---
 
 ## The Shins

@@ -11,6 +11,7 @@ last_release: '2005-04-20'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-tough-alliance/"]
 ---
 
 ## The Tough Alliance

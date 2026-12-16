@@ -17,6 +17,7 @@ track_count: 2
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/alasdair-roberts/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0j3IL4lgV5MViduE4E0ZV8" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

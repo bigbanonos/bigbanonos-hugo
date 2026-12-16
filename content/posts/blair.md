@@ -15,6 +15,7 @@ last_release: '2021-04-02'
 track_count: 4
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/blair/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/74PboYBs0VsvOvPSissziz" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

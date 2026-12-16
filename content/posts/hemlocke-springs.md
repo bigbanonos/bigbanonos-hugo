@@ -13,6 +13,7 @@ last_release: '2026-02-13'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/hemlocke-springs/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7ENAU5RHg2yeQ0FOSvlF3C" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

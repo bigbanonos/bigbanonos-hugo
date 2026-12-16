@@ -18,6 +18,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/meshell-ndegeocello/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0TqajTV6S9VkHjn2KL3EMv" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

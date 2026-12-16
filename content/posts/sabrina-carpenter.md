@@ -14,6 +14,7 @@ last_release: '2024-04-12'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/sabrina-carpenter/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2qSkIjg1o9h3YT9RAgYN75" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -12,6 +12,7 @@ last_release: '2020-02-28'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/gold-gad/"]
 ---
 
 ## Gold Gad

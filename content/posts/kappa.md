@@ -11,6 +11,7 @@ last_release: '2018-06-22'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/kappa/"]
 ---
 
 ## Kappa

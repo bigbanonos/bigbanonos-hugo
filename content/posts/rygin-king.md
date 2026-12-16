@@ -14,6 +14,7 @@ last_release: '2020-10-01'
 track_count: 3
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/rygin-king/"]
 ---
 
 ## Rygin King

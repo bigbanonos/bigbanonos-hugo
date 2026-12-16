@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/david-thomas-broughton-joke/"]
 ---
 
 <h2>David Thomas Broughton – Essential Tracks</h2> <div > <img src="https://snipelondon.com/images/661.png" alt="David Thomas Broughton" width="500" />

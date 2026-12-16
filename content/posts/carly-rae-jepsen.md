@@ -17,6 +17,7 @@ track_count: 20
 active: true
 bucket: 'FAUCET'
 lastmod: 2026-11-26
+aliases: ["/posts/carly-rae-jepsen/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0Fx3fYbcYx3iDNrduNMlde" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

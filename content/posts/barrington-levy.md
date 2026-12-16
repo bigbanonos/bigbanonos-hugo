@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/barrington-levy/"]
 ---
 
 Cornerstone of the dancehall canon. *Here I Come* is the one everyone knows for a reason.

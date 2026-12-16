@@ -11,6 +11,7 @@ last_release: '1992-09-29'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/alice-in-chains/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

@@ -12,6 +12,7 @@ track_count: 7
 active: true
 bucket: 'STILL_DRIPPING'
 lastmod: 2026-11-26
+aliases: ["/posts/derby/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5GfjnLf8aMzfr7VuFiIB0H" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

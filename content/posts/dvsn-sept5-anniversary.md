@@ -14,6 +14,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/dvsn-sept5-anniversary/"]
 ---
 
 Brooklyn Paramount. March 25, 2026. 10:30 PM sharp.

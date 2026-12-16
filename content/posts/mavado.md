@@ -17,6 +17,7 @@ last_release: '2024-05-10'
 track_count: 12
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/mavado/"]
 ---
 
 ## Mavado

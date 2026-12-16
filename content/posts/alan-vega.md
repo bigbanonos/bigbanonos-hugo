@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/alan-vega/"]
 ---
 
 <!-- Title of the Post -->

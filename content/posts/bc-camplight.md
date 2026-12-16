@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bc-camplight/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1Pz4zDpOL8mmCI8HxHJ5lz" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -12,6 +12,7 @@ last_release: '2005-06-14'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/vetiver/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/40lYAG1idcVGgW1sboRS4b" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

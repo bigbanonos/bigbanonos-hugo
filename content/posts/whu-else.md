@@ -26,6 +26,7 @@ last_release: ''
 track_count: 14
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/whu-else/"]
 ---
 
 ## Whu Else

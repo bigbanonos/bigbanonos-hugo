@@ -13,6 +13,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/z-dancehall-1offs/"]
 ---
 
 ## Z · Dancehall 1-offs

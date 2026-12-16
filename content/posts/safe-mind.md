@@ -16,6 +16,7 @@ last_release: '2025-07-25'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/safe-mind/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/42zUtgW86z0Y7wHrGEGz4t" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

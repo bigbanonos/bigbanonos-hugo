@@ -11,6 +11,7 @@ last_release: '2025-03-25'
 track_count: 3
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/ai-milly/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

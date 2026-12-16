@@ -21,6 +21,7 @@ last_release: '2007-01-01'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/keyshia-cole/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2RqZFOLOnzVmHUX7ZMcaES" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

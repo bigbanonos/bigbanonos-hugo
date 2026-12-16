@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/ag-club-queso/"]
 ---
 
 {{< youtube "uETAon915mc" >}}<div><br /></div><h4>Queso [2022]</h4><div>Dont forget to check out <a href="https://www.youtube.com/@BigBanonos">BigBanonos on YouTube</a> for more curated music content, especially those tracks #NotOnSpotify!</div>

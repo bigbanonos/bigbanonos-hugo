@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/fj-mcmahon/"]
 ---
 
 <div> {{< img-lite src="https://thebluegrasssituation.com/wp-content/uploads/2017/11/FJ_MCMAHON_5.jpg" alt="FJ McMahon" >}}

@@ -11,6 +11,7 @@ last_release: '2024-04-23'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/dj-tygga-ty/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

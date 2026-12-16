@@ -13,6 +13,7 @@ last_release: ''
 track_count: 5
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/jordana-tv-girl/"]
 ---
 
 ## Jordana;TV Girl

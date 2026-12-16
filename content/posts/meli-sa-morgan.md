@@ -14,6 +14,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/meli-sa-morgan/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2smHxX4ZmwamJ1Cu3BM3Os" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

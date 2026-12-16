@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/billie-eilish/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2ygvZOXrIeVL4xZmAWJT2C" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

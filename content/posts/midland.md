@@ -9,6 +9,7 @@ last_release: ''
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/midland/"]
 ---
 
 **Drinkin Problem** — *On The Rocks* (2017)

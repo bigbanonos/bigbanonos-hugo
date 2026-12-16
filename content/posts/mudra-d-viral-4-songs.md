@@ -14,6 +14,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/mudra-d-viral/"]
 ---
 
 <h1>BigBanonos Top Songs by Mudra D Viral</h1>

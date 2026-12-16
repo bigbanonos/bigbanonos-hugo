@@ -23,6 +23,7 @@ last_release: '2023-08-11'
 track_count: 10
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/turnstile/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0IZonFIeRHblWsP0pFieyS" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

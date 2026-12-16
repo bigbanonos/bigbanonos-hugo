@@ -15,6 +15,7 @@ last_release: '2003-09-01'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/proclaimers/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/66S14BkJDxgkYxLl5DCqOz" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

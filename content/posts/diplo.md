@@ -28,6 +28,7 @@ last_release: '2025-04-23'
 track_count: 9
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/diplo/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6ASkRRVqWOZxREtftzcd0t" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

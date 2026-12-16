@@ -11,6 +11,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/nil-fer-yanya/"]
 ---
 
 ## Nilüfer Yanya

@@ -14,6 +14,7 @@ last_release: '2022-11-11'
 track_count: 11
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/sault/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0fm6oDgGOPikLyxKEHMMHk" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

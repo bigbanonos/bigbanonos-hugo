@@ -15,6 +15,7 @@ last_release: '1995-10-30'
 track_count: 7
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/amps/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/79kW0obI0kKa8UtyOeoMMA" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

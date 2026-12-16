@@ -11,6 +11,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/trina-nicki-minaj/"]
 ---
 
 ## Trina;Nicki Minaj

@@ -13,6 +13,7 @@ last_release: ''
 track_count: 12
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/silver-jews/"]
 ---
 
 ## Silver Jews

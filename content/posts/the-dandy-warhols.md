@@ -10,6 +10,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-dandy-warhols/"]
 ---
 
 ## The Dandy Warhols

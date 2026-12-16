@@ -19,6 +19,7 @@ track_count: 2
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/aidonia/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3W6ebhKY9nvHbvP2KcoYTM" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

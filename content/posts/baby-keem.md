@@ -21,6 +21,7 @@ last_release: '2026-02-20'
 track_count: 16
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/baby-keem/"]
 ---
 
 ## Baby Keem

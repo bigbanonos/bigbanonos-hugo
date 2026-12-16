@@ -18,6 +18,7 @@ last_release: '2021-07-23'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/brittany-howard/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5TSbrAtnPeaEVyxMt4ez2u" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

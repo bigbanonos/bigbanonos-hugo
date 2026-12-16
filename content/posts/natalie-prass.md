@@ -15,6 +15,7 @@ last_release: '2018-10-25'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/natalie-prass/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/24fwYuSrw2xh4BHBW2XGey" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

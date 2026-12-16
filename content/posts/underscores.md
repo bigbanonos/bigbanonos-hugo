@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/underscores/"]
 ---
 
 **Do It (Yves Remix)** — *Do It (Yves Remix)* (2026)

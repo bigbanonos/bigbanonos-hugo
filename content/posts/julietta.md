@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/julietta/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2YgsssW7b0F4F1GdRRfdvO" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

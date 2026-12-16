@@ -26,6 +26,7 @@ last_release: '2022-06-28'
 track_count: 11
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/ty-segall/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4tGa76ritYiYbOqV8vElLh" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-pretenders/"]
 ---
 
 <!-- Title of the Post -->

@@ -11,6 +11,7 @@ last_release: '2018-08-31'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/alien-boy/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

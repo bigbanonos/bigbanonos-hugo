@@ -13,6 +13,7 @@ last_release: '2025-04-15'
 track_count: 5
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/dreamcastmoe/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5Lxp1ulm0WGvRKr5wA0evi" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -16,6 +16,7 @@ last_release: '2025-06-20'
 track_count: 10
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/haim/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/08lwoqbPtnLRzBZW92dm0l" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

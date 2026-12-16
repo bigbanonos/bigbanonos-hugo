@@ -17,6 +17,7 @@ last_release: '1998-03-30'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/pulp/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4z80Wk5401Bt5MA9MZU5NW" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -18,6 +18,7 @@ last_release: '2021-07-02'
 track_count: 3
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/mariah-the-scientist/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3XEJrEHmUBAtPvk9UsysV5" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -11,6 +11,7 @@ last_release: '2011-06-06'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/when-saints-go-machine/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4C39zJ6Fuujo6d8ZTiBztT" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/shane-o/"]
 ---
 
 <h1>BigBanonos Top Songs by Shane-O</h1>

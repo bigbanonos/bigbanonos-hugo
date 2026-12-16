@@ -15,6 +15,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/that-mexican-ot/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6XEt23sq6sRgER8sSZbCR5" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

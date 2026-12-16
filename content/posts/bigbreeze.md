@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bigbreeze/"]
 ---
 
 **DIP** feat. Swaizy & MEEZO! — *116 Summer Twenty-Five* (2025)

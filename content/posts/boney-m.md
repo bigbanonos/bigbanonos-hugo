@@ -10,6 +10,7 @@ last_release: '1986-03-03'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/boney-m/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

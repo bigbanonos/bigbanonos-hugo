@@ -13,6 +13,7 @@ last_release: '2014-04-07'
 track_count: 5
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/ema/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/20UTGzCG8J1i0UKzkUbIJF" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

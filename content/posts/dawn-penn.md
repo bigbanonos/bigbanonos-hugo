@@ -17,6 +17,7 @@ last_release: '2009-03-30'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/dawn-penn/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6QcyCqAiRjTlqPACYwcqJV" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

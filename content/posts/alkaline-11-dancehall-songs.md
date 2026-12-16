@@ -11,6 +11,7 @@ track_count: 1
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/alkaline-11-dancehall-songs/"]
 ---
 
 <h2>BigBanonos Favorite 12 Songs by Alkaline</h2>

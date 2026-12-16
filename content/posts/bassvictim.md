@@ -10,6 +10,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bassvictim/"]
 ---
 
 Electroclash with actual bite. Both tracks hold up start to finish.

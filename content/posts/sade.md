@@ -14,6 +14,7 @@ last_release: '2011-05-03'
 track_count: 8
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/sade/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1w47kFvzP77Y9txwQXETSr" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

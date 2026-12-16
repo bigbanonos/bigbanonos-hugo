@@ -12,6 +12,7 @@ last_release: '2023-09-06'
 track_count: 16
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/angel-olsen/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0LlY50JLFSpeidjJLwEfLN" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

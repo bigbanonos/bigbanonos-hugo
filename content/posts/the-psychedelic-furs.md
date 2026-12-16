@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-psychedelic-furs/"]
 ---
 
 <h1>BigBanonos Top Songs by The Psychedelic Furs</h1>

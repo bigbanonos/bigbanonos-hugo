@@ -11,6 +11,7 @@ last_release: '2021-03-24'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/danga-pro/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

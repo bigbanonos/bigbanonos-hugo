@@ -20,6 +20,7 @@ last_release: '2001-10-23'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/la-chat/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1ohul26GEQzSRaL0EethBk" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

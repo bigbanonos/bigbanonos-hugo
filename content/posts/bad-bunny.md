@@ -28,6 +28,7 @@ track_count: 8
 active: true
 bucket: 'STILL_DRIPPING'
 lastmod: 2026-11-26
+aliases: ["/posts/bad-bunny/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3sK8wGT43QFpWrvNQsrQya" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

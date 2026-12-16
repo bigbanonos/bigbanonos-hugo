@@ -18,6 +18,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/young-t-bugsey/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4ltz90zE6hPqE12EGHDMDu" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

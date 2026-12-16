@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/alina-baraz/"]
 ---
 
 <p>BigBanonos two favorite songs by Alina Baraz - updated on October 29. 2021 with "No Interference" - playlist below</p>

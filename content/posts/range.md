@@ -13,6 +13,7 @@ last_release: '2022-03-23'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/range/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4rRULachZbPpeUrzS3d9Fg" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

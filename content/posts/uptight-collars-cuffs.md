@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/uptight-collars-cuffs/"]
 ---
 
 <h2>BigBanonos Favorite Songs by Uptight</h2>

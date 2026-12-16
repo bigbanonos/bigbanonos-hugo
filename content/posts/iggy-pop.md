@@ -16,6 +16,7 @@ last_release: '2003-01-01'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/iggy-pop/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6OtujLXmkXKSawOE7BzEA4" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

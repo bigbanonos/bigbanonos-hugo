@@ -11,6 +11,7 @@ last_release: '2024-01-01'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/chico/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

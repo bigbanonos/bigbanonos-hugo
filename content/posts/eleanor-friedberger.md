@@ -11,6 +11,7 @@ last_release: '2018-02-14'
 track_count: 12
 active: false
 bucket: 'THE_VAULT'
+aliases: ["/posts/eleanor-friedberger/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2nTyIuvH7gCpLW4awcpBvC" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

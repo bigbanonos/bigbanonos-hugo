@@ -15,6 +15,7 @@ last_release: '2018-05-04'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/mr-vegas/"]
 ---
 
 ## Mr. Vegas

@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/ronnie-milsap/"]
 ---
 
 **(Theres) No Gettin Over Me** — (1981)

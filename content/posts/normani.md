@@ -14,6 +14,7 @@ last_release: '2024-06-14'
 track_count: 4
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/normani/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6617OvEesvCz7kGfXLYW4h" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

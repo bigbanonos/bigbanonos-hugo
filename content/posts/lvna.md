@@ -15,6 +15,7 @@ last_release: '2019-11-27'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lvna/"]
 ---
 
 ## LVNA

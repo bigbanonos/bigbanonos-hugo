@@ -18,6 +18,7 @@ last_release: '2024-03-22'
 track_count: 18
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/modest-mouse/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0eS66hzOip4eB0EKUykDGN" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

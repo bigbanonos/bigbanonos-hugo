@@ -15,6 +15,7 @@ last_release: ''
 track_count: 5
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/gladys-knight-the-pips/"]
 ---
 
 ## Gladys Knight & The Pips

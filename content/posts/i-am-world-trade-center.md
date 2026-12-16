@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/i-am-world-trade-center/"]
 ---
 
 <!-- Title of the Post -->

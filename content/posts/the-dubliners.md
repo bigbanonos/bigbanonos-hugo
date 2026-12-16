@@ -17,6 +17,7 @@ track_count: 5
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/the-dubliners/"]
 ---
 
 ## The Dubliners

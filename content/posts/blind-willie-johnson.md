@@ -11,6 +11,7 @@ last_release: '1928-01-01'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/blind-willie-johnson/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

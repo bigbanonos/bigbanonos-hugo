@@ -10,6 +10,7 @@ last_release: '2000-08-14'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/craig-david/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

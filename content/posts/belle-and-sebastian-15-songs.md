@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/belle-and-sebastian/"]
 ---
 
 <h2>BigBanonos 15+ Favorite Songs by Belle and Sebastian</h2> <!--Search Description-->

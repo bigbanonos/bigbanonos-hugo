@@ -11,6 +11,7 @@ last_release: '2023-06-15'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/astra-king/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

@@ -11,6 +11,7 @@ last_release: '2026-07-30'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/akelle/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

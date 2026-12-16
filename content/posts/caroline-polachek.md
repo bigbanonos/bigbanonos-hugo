@@ -17,6 +17,7 @@ last_release: '2023-10-17'
 track_count: 10
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/caroline-polachek/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7ddHGUPt5bOpVFAtX6TJN8" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

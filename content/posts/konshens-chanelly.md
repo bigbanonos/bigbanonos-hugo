@@ -18,6 +18,7 @@ last_release: ''
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/konshens-chanelly/"]
 ---
 
 ## Konshens;Chanelly

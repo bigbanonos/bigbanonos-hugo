@@ -16,6 +16,7 @@ last_release: '1997-01-01'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bone-thugs-n-harmony/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4fupWy6EgMEsEGFXh7vCc9" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

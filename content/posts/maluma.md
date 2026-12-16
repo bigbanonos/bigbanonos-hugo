@@ -10,6 +10,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/maluma/"]
 ---
 
 {{< youtube "91vECNhvmMY" >}}<h2></h2>

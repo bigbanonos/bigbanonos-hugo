@@ -26,6 +26,7 @@ last_release: ''
 track_count: 15
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/alabaster-deplume/"]
 ---
 
 ## Alabaster DePlume

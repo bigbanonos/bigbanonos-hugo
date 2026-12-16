@@ -11,6 +11,7 @@ last_release: '2026-06-19'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/amil-raja/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

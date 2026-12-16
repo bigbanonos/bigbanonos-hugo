@@ -9,6 +9,7 @@ last_release: '2023-03-24'
 track_count: 11
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/victoria-monet/"]
 ---
 
 <h1>BigBanonos Favorite Songs by Victoria MonÃƒÆ’Ã‚©t</h1>

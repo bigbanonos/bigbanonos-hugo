@@ -14,6 +14,7 @@ last_release: '2021-10-08'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/james-blake/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2pSsHnjAgEPjHmet7ChlHQ" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

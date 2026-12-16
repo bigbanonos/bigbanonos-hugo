@@ -15,6 +15,7 @@ last_release: '2017-08-25'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/nadine-shah/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2oAWWyZ463jnrnrQLJvEy8" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

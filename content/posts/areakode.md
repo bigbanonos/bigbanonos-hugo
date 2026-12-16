@@ -11,6 +11,7 @@ last_release: '2025-05-02'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/areakode/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

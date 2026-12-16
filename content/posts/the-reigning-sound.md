@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-reigning-sound/"]
 ---
 
 <h1>BigBanonos Top Songs by Reigning Sound</h1>

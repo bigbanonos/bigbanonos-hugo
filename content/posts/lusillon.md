@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lusillon/"]
 ---
 
 **Me gustaría gustarte** — *Pensando mucho y mal* (2023)

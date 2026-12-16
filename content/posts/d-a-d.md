@@ -11,6 +11,7 @@ last_release: '1989-01-01'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/d-a-d/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

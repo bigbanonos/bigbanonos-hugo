@@ -11,6 +11,7 @@ last_release: '2026-07-24'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/babygirl/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

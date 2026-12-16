@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/gogol-bordello/"]
 ---
 
 <!-- Title of the Post -->

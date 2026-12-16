@@ -15,6 +15,7 @@ last_release: '2022-02-04'
 track_count: 12
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/animal-collective/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0VDJzLBQw9SABBURyQjDvW" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

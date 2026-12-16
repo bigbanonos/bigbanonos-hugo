@@ -17,6 +17,7 @@ last_release: '1963-01-01'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/cassius-clay/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1WqGtG4fycm7VQKIV9w4Qd" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -15,6 +15,7 @@ last_release: '2014-09-16'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lowell/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4Fqz7Agqbv7CG4h09ZtonS" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -18,6 +18,7 @@ track_count: 2
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/bounty-killer/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1opbYgcKJkw8LcUyEY3sRk" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

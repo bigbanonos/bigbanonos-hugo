@@ -15,6 +15,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/jacquees-2-chainz/"]
 ---
 
 ## Jacquees;2 Chainz

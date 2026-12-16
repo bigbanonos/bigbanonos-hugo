@@ -16,6 +16,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/proghes/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7sRzsjBBVpFXOyyOmB3Yvr" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

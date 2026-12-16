@@ -18,6 +18,7 @@ last_release: '2021-10-01'
 track_count: 28
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/neil-young/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5aAQoub3s61qtZzy8Owbyg" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

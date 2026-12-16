@@ -14,6 +14,7 @@ last_release: '2018-04-13'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/brazilian-girls/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1JXRCUZPk98Jh1WnZRK0w9" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

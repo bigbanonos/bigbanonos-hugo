@@ -12,6 +12,7 @@ last_release: '2019-01-25'
 track_count: 8
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/deep-jahi/"]
 ---
 
 ## Deep Jahi

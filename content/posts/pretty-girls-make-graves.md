@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/pretty-girls-make-graves/"]
 ---
 
 <h1>BigBanonos Top Songs by Pretty Girls Make Graves</h1>

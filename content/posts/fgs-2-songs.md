@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/fgs/"]
 ---
 
 <p>Updated September 16, 2024 with "Beths Deth"</p>

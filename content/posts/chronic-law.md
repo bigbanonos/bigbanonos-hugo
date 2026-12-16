@@ -11,6 +11,7 @@ track_count: 9
 active: true
 bucket: 'FAUCET'
 lastmod: 2026-11-26
+aliases: ["/posts/chronic-law/"]
 ---
 
 **Trust Issues** feat. Big Zim — *Trust Issues* (2026)

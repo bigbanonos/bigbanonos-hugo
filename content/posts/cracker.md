@@ -10,6 +10,7 @@ last_release: '1993-01-01'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/cracker/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

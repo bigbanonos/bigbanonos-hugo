@@ -31,6 +31,7 @@ track_count: 21
 active: true
 bucket: 'FAUCET'
 lastmod: 2026-11-26
+aliases: ["/posts/charli-xcx/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1b3GqFU0UlFPnnM0Psv0kM" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

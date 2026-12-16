@@ -15,6 +15,7 @@ last_release: '2005-08-17'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/goldfrapp/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1WVhulmaOQafvebRQ7O8w4" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -10,6 +10,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/krept-konan/"]
 ---
 
 <!-- Post Title -->

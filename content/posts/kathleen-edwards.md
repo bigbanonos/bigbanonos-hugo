@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/kathleen-edwards/"]
 ---
 
 **Six OClock News** (2003)

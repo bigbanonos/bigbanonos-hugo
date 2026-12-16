@@ -12,6 +12,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/daisy-grenade/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7lY5Hcjkadkmnr4sLnSe12" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

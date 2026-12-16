@@ -14,6 +14,7 @@ last_release: ''
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-white-wires/"]
 ---
 
 ## The White Wires

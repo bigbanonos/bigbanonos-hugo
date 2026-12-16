@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/alessi-brothers/"]
 ---
 
 <div> {{< img-lite src="https://i.scdn.co/image/ab67616d0000b273656b4f412e4d1c284ef27bc9" alt="Alessi Brothers" >}}

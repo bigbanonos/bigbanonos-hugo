@@ -16,6 +16,7 @@ last_release: '2021-10-22'
 track_count: 5
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/angel-du-t/"]
 ---
 
 ## Angel Du$t

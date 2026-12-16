@@ -18,6 +18,7 @@ last_release: '2021-06-30'
 track_count: 16
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/poppy/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7AKWV3l6tVrhLj9nstvdHg" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

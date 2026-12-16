@@ -22,6 +22,7 @@ last_release: '2023-11-17'
 track_count: 12
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/bonnie-prince-billy/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/69Ll4t4Z64RH9dp4yisj0j" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

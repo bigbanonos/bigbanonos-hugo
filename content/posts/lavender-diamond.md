@@ -12,6 +12,7 @@ last_release: '2012-09-25'
 track_count: 5
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/lavender-diamond/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1BlvDzR1MwebVS7f5uw5dw" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

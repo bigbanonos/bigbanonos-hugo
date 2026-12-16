@@ -19,6 +19,7 @@ last_release: ''
 track_count: 5
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/meek-mill-farruko/"]
 ---
 
 ## Meek Mill;Farruko

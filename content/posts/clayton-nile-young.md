@@ -10,6 +10,7 @@ last_release: '2024-09-03'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/clayton-nile-young/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

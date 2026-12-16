@@ -11,6 +11,7 @@ last_release: '2026-04-17'
 track_count: 6
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/adan-diaz/"]
 ---
 
 <!-- BigBanonos voice goes here: why Adan Diaz, rom-com indie rock, liked since 2019. -->

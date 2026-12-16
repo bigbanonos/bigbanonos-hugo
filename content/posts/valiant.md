@@ -9,6 +9,7 @@ last_release: '2025-06-27'
 track_count: 3
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/valiant/"]
 ---
 
 **Mad at Night** — *Mad at Night* (2026)

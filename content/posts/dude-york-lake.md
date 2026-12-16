@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/dude-york-lake/"]
 ---
 
 <div> {{< img-lite src="https://i.scdn.co/image/ab6761610000e5ebfe24c39672f7a70fdc3e5a84" alt="Dude York" >}}

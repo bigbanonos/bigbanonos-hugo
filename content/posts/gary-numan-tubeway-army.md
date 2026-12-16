@@ -17,6 +17,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/gary-numan-tubeway-army/"]
 ---
 
 ## Gary Numan / Tubeway Army

@@ -12,6 +12,7 @@ track_count: 12
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/beenie-man/"]
 ---
 
 <h2>BigBanonos Top 10 Favorite Songs by Beenie Man</h2> <!--Search Description-->

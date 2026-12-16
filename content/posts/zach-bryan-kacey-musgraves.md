@@ -17,6 +17,7 @@ last_release: ''
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/zach-bryan-kacey-musgraves/"]
 ---
 
 ## Zach Bryan;Kacey Musgraves

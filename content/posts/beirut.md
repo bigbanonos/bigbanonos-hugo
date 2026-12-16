@@ -15,6 +15,7 @@ last_release: '2022-01-28'
 track_count: 8
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/beirut/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5loVmc3MmtYGsTw12eDgcU" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

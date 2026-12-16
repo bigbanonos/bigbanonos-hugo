@@ -14,6 +14,7 @@ last_release: '2013-08-20'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/mark-kozelek/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4XgS6mTi757X8cyZq2xKiB" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

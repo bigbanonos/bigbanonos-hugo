@@ -18,6 +18,7 @@ last_release: '2018-07-13'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lil-keke/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/300ATSq2hwYzkLUPyKg793" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

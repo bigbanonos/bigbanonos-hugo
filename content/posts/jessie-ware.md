@@ -11,6 +11,7 @@ last_release: ''
 track_count: 6
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/jessie-ware/"]
 ---
 
 ## Jessie Ware

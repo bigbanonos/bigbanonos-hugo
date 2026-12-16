@@ -15,6 +15,7 @@ last_release: '1995-07-18'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/luna/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/274BPASjkClRXLfl6d0v5M" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

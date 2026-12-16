@@ -14,6 +14,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/hidden-camera/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6hmWYs9CLU4IIQu11tEfh1" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

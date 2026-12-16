@@ -17,6 +17,7 @@ last_release: '2005-01-01'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/memphis-bleek/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/5VkuqayHiiU5ZHyYEH4Oeb" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

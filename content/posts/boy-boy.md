@@ -11,6 +11,7 @@ last_release: '2022-04-22'
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/boy-boy/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

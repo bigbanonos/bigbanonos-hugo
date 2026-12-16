@@ -19,6 +19,7 @@ last_release: '2008-03-04'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/gary-numan/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7JyuLsDvmTxJt4wfCQUqeR" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

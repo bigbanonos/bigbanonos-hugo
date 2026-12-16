@@ -10,6 +10,7 @@ last_release: '1999-01-01'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/anthony-santos/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

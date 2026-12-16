@@ -15,6 +15,7 @@ last_release: '2021-10-01'
 track_count: 4
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/diet-cig/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/3no0tVLGPFvhCkQuam3wPF" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

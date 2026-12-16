@@ -14,6 +14,7 @@ last_release: '2019-05-24'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/king-khan/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0Wf4d4sH7NWaDI4yQcgGyd" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

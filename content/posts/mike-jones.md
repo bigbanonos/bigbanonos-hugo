@@ -23,6 +23,7 @@ last_release: '2008-04-29'
 track_count: 5
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/mike-jones/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/0YpOYt6FHt7YpZnEppoNg8" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -10,6 +10,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/adele/"]
 ---
 
 <h2>BigBanonos Favorite 4 Songs by Adele</h2>

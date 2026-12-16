@@ -20,6 +20,7 @@ last_release: '2008-12-09'
 track_count: 9
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/pavement/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4vsoWZcvtvSsE0OiVvDDvX" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

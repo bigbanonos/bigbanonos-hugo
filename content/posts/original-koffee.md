@@ -17,6 +17,7 @@ last_release: ''
 track_count: 16
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/original-koffee/"]
 ---
 
 ## Original Koffee

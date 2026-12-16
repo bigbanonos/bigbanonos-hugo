@@ -17,6 +17,7 @@ last_release: '2020-04-10'
 track_count: 6
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/kid-ink/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4UDKas9Wtrhb8bXYWjzV5B" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -9,6 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/gentleman-jesse/"]
 ---
 
 <div> {{< img-lite src="https://i.scdn.co/image/ab67616d0000b27355707a1fee3159f6fe194dcf" alt="Gentleman Jesse" >}}

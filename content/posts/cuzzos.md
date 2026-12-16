@@ -9,6 +9,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/cuzzos/"]
 ---
 
 {{< youtube id="9VdsBSt7caE" >}}

@@ -11,6 +11,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/park-hye-jin/"]
 ---
 
 {{< youtube "I2fno7DEgXI" >}}<br /><h2></h2>

@@ -11,6 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/carrie-cleveland/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/4vE0920ekH7Zbpq8ry0tlp" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

@@ -25,6 +25,7 @@ last_release: '2025-03-26'
 track_count: 13
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/ari-lennox/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1Jk072eWqMwDQwvI7R8fff" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

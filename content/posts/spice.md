@@ -15,6 +15,7 @@ last_release: '2022-08-26'
 track_count: 10
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/spice/"]
 ---
 
 ## Spice

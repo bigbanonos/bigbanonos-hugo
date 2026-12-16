@@ -10,6 +10,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/christine-and-queens/"]
 ---
 
 <h2>BigBanonos Favorite Songs by Christine and the Queens</h2>

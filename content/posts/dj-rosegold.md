@@ -11,6 +11,7 @@ last_release: '2024-05-03'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/dj-rosegold/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

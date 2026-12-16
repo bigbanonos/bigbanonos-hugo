@@ -11,6 +11,7 @@ last_release: '2019-02-15'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/starface/"]
 ---
 
 ## Starface

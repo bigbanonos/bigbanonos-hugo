@@ -15,6 +15,7 @@ last_release: '2010-01-26'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/beach-house/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6asU049doNupkVllo61luh" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

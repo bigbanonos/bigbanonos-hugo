@@ -25,6 +25,7 @@ last_release: ''
 track_count: 42
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/zach-bryan/"]
 ---
 
 ## Zach Bryan

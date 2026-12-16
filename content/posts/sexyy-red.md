@@ -10,6 +10,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/sexyy-red/"]
 ---
 
 <h1>BigBanonos Top 2 Songs by Sexyy Red</h1>

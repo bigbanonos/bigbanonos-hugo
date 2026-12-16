@@ -23,6 +23,7 @@ last_release: '2006-08-14'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/cham/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/00bnP8RyknzZMkNlEAO2ih" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

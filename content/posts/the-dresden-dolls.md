@@ -10,6 +10,7 @@ last_release: ''
 track_count: 7
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-dresden-dolls/"]
 ---
 
 ## The Dresden Dolls

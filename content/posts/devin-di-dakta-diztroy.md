@@ -14,6 +14,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/devin-di-dakta-diztroy/"]
 ---
 
 ## Devin Di Dakta;Diztroy

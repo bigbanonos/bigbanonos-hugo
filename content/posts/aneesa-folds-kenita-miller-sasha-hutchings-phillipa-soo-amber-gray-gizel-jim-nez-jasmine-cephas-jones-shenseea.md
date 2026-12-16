@@ -14,6 +14,7 @@ last_release: ''
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/aneesa-folds-kenita-miller-sasha-hutchings-phillipa-soo-amber-gray-gizel-jim-nez-jasmine-cephas-jones-shenseea/"]
 ---
 
 ## Aneesa Folds;Kenita Miller;Sasha Hutchings;Phillipa Soo;Amber Gray;Gizel Jiménez;Jasmine Cephas-Jones;Shenseea

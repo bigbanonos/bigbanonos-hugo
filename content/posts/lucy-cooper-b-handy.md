@@ -14,6 +14,7 @@ last_release: '2024-12-06'
 track_count: 7
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/lucy-cooper-b-handy/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1cxctyHvG1xtO5w5vR2juC" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

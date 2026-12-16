@@ -13,6 +13,7 @@ last_release: ''
 track_count: 22
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-magnetic-fields/"]
 ---
 
 ## The Magnetic Fields

@@ -14,6 +14,7 @@ last_release: ''
 track_count: 28
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-beatles/"]
 ---
 
 ## The Beatles

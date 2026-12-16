@@ -11,6 +11,7 @@ last_release: '2007-04-10'
 track_count: 5
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/cocorosie/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1nq0L0isqgGi5CpvkvPGLm" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

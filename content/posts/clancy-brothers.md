@@ -11,6 +11,7 @@ last_release: '1956-05-07'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/clancy-brothers/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

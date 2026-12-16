@@ -16,6 +16,7 @@ track_count: 9
 active: false
 bucket: 'ARTIFACT'
 lastmod: 2026-11-26
+aliases: ["/posts/dean-blunt/"]
 ---
 
 ## Dean Blunt

@@ -15,6 +15,7 @@ last_release: '2023-03-31'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/boygenius/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/693xmBAOD4xwkS4W71W1Jn" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

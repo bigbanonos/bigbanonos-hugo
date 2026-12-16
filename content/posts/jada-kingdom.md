@@ -14,6 +14,7 @@ last_release: '2026-01-21'
 track_count: 7
 active: true
 bucket: 'STILL_DRIPPING'
+aliases: ["/posts/jada-kingdom/"]
 ---
 
 ## Jada Kingdom

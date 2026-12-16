@@ -14,6 +14,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/lukas-nelson-and-promise-of-the-real/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/646NxfLugCOxvB8V2bpHu2" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

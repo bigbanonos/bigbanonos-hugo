@@ -15,6 +15,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/ayra-starr-ckay/"]
 ---
 
 ## Ayra Starr;CKay

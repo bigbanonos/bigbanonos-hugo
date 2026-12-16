@@ -12,6 +12,7 @@ last_release: '1997-03-03'
 track_count: 3
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/nick-cave/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/39CFOvYse9fcMhIwyS73Fl" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

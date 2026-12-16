@@ -11,6 +11,7 @@ last_release: '2025-06-06'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/disco-lines/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

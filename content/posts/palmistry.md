@@ -15,6 +15,7 @@ last_release: '2025-06-06'
 track_count: 11
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/palmistry/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6MFtdS3egZTI8hz9AQALB7" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

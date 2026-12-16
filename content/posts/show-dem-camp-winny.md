@@ -12,6 +12,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/show-dem-camp-winny/"]
 ---
 
 Nigerian alté from Show Dem Camp and Winny. Pele is the standout but Lego (solo Winny) is worth your time too.

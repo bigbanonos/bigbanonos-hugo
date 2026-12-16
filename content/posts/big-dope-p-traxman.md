@@ -24,6 +24,7 @@ last_release: ''
 track_count: 10
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/big-dope-p-traxman/"]
 ---
 
 ## Big Dope P;Traxman

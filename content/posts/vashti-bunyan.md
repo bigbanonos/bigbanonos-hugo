@@ -17,6 +17,7 @@ last_release: '2007-10-30'
 track_count: 5
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/vashti-bunyan/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/6qRmb4uhIUaWE5LySgSfQS" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

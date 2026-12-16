@@ -12,6 +12,7 @@ last_release: '2022-04-08'
 track_count: 19
 active: true
 bucket: 'FAUCET'
+aliases: ["/posts/father-john-misty/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1I5zEkyDQTJ6TeDxyXBSQ5" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

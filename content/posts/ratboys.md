@@ -14,6 +14,7 @@ last_release: '2021-03-01'
 track_count: 2
 active: true
 bucket: 'NEW_LEAK'
+aliases: ["/posts/ratboys/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/732dEpPH51goNx2ZPoxL4P" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

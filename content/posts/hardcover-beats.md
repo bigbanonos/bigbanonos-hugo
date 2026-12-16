@@ -9,6 +9,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/hardcover-beats/"]
 ---
 
 **Music Make Your Mind Numb** — *Melted Tape: Side A* (2026, Scrapple Records)

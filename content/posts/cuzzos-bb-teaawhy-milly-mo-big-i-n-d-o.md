@@ -11,6 +11,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/cuzzos-bb-teaawhy-milly-mo-big-i-n-d-o/"]
 ---
 
 ## CUZZOS;BB;Teaawhy;Milly Mo;Big I-N-D-O

@@ -14,6 +14,7 @@ last_release: ''
 track_count: 4
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/ms-lauryn-hill/"]
 ---
 
 ## Ms. Lauryn Hill

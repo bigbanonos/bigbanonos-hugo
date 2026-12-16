@@ -12,6 +12,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/empire-of-sun/"]
 ---
 
 <p>Ãƒâ€šÃ‚ </p>

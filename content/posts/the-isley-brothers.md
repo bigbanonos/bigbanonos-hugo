@@ -18,6 +18,7 @@ last_release: ''
 track_count: 6
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-isley-brothers/"]
 ---
 
 ## The Isley Brothers

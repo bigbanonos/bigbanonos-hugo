@@ -13,6 +13,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/pecker-dunne-margaret-barry/"]
 ---
 
 ## Pecker Dunne;Margaret Barry

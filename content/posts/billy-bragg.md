@@ -19,6 +19,7 @@ last_release: '2019-09-02'
 track_count: 7
 active: false
 bucket: 'CRYSTALLIZED'
+aliases: ["/posts/billy-bragg/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1ZS08hLHF4s3etQft8zNZ3" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

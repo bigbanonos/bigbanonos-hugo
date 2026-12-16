@@ -11,6 +11,7 @@ last_release: '1994-08-30'
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/bad-religion/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

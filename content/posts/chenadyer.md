@@ -13,6 +13,7 @@ track_count: 3
 active: true
 bucket: 'NEW_LEAK'
 lastmod: 2026-11-26
+aliases: ["/posts/chenadyer/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7y2odCmGElDDfYzB7a3RCT" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

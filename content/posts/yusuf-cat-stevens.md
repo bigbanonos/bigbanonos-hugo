@@ -14,6 +14,7 @@ last_release: ''
 track_count: 6
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/yusuf-cat-stevens/"]
 ---
 
 ## Yusuf / Cat Stevens

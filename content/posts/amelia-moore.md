@@ -10,6 +10,7 @@ last_release: '2025-05-09'
 track_count: 1
 active: true
 bucket: 'ARTIFACT'
+aliases: ["/posts/amelia-moore/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

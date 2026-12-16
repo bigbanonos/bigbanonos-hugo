@@ -11,6 +11,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/kito/"]
 ---
 
 <h1>Kito - 2 Songs</h1>

@@ -15,6 +15,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
+aliases: ["/posts/the-o-jays/"]
 ---
 
 ## The OJays
