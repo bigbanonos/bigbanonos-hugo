@@ -1,0 +1,9 @@
+{{ define "main" }}
+<style>.hbl{max-width:900px;margin:0 auto;padding:24px 18px 60px;font-family:system-ui,sans-serif}
+.hbl h1{font-family:"Archivo Black",sans-serif;font-size:42px;margin:0 0 6px}.hbl p{color:#555}
+.hbl ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.hbl li a{display:block;color:#0a0a0a;text-decoration:none;font-weight:700}.hbl img{width:100%;height:auto;border:3px solid #0a0a0a;border-radius:8px}
+.hbl small{display:block;color:#666;font-weight:400}</style>
+<main class="hbl"><h1>Free throw reports</h1><p>Every NBA night at the line: who went perfect, who bricked, and which team shot its way to a loss.</p>
+<ul>{{ range .Pages.ByDate.Reverse }}<li><a href="{{ .RelPermalink }}"><img src="{{ replace .Params.card ".jpg" "-640.webp" }}" alt="{{ .Params.alt }}" loading="lazy" decoding="async" width="1080" height="1350">{{ .Params.headline }}<small>{{ .Date.Format "Jan 2" }}</small></a></li>{{ end }}</ul></main>
+{{ end }}
