@@ -10,7 +10,7 @@ video: "/half-birthdays/lion-babe.mp4"
 card: "/half-birthdays/lion-babe.jpg"
 alt: "Lion Babe's Jillian Hervey turns 37 and a half. Half-birthday graphic with a 2015 Austin City Limits photo and five song picks."
 credit: "Photo: Ralph Arvesen / CC BY 2.0, via Wikimedia Commons (cropped)"
-instagram: ""
+instagram: "https://www.instagram.com/reel/DhJBcdBIUIr/"
 song: "Lion Babe, \"Treat Me Like Fire\""
 sources:
   - {name: "Wikipedia", url: "https://en.wikipedia.org/wiki/Lion_Babe"}

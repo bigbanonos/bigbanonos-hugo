@@ -10,7 +10,7 @@ video: "/half-birthdays/bennedict-mathurin.mp4"
 card: "/half-birthdays/bennedict-mathurin.jpg"
 alt: "Bennedict Mathurin turns 24 and a half. Half-birthday graphic for the New Orleans Pelicans guard in his Arizona uniform."
 credit: "Photo: MGoBlog (Marc-Grégor Campredon) / CC BY-SA 2.0, via Wikimedia Commons (cropped)"
-instagram: ""
+instagram: "https://www.instagram.com/reel/DhJJxV0I1ec/"
 song: "Ayetian, Shenseea, \"Tip (Remix)\""
 sources:
   - {name: "Basketball Reference", url: "https://www.basketball-reference.com/players/m/mathube01.html"}
