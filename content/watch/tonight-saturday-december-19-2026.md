@@ -1,8 +1,8 @@
 ---
-title: "Where to Watch Every NBA Game Tonight (Sat., Dec. 19): Lakers at Nuggets Without Luka"
+title: "Where to Watch Every NBA Game Tonight (Sat., Dec. 19): Rui Hachimura Starts Nuggets Debut vs. Lakers"
 date: 2026-12-19
-lastmod: 2026-12-19T18:30:00-05:00
-description: "Four NBA games Saturday, Dec. 19: Lakers at Nuggets on NBA TV with Luka Dončić out and the new Nuggets debuting. Plus channels, injuries, projected lineups and the free throw duel in each game."
+lastmod: 2026-12-19T19:55:00-05:00
+description: "Rui Hachimura starts his Nuggets debut against the Lakers at 9 p.m. ET on NBA TV (11 a.m. Sunday in Japan) with Luka Dončić out. Plus all four NBA games Saturday, Dec. 19: channels, injuries, lineups and the free throw duel in each."
 tags: ["hoops", "tonight", "free throws"]
 ---
 
@@ -12,7 +12,9 @@ Four NBA games on Saturday night, and none before 6. All times **Eastern**. Out 
 
 **Luka Dončić is out.** Bronny James is out too, and Matisse Thybulle is day-to-day.
 
-**Debut night in Denver.** Rui Hachimura, Kris Dunn and Derrick Jones Jr. are cleared to make their Nuggets debuts, days after the Aaron Gordon trade with the Clippers. ESPN's Shams Charania reports Denver is making every player available except Nikola Jokić.
+**Debut night in Denver.** **Rui Hachimura will start** in his Nuggets debut, per coach David Adelman. Kris Dunn and Derrick Jones Jr. are also cleared to debut, days after the Aaron Gordon trade with the Clippers. Matisse Thybulle went through warmups for the Lakers.
+
+**Watching from Japan:** tipoff is **11 a.m. Sunday, Dec. 20 (JST)**. NBA docomo streams Lakers games with Japanese commentary, and NBA League Pass carries every game. **China:** 10 a.m. Sunday, Beijing time. ESPN's Shams Charania reports Denver is making every player available except Nikola Jokić.
 
 **Projected Lakers starters:** Reaves, Thybulle, Sexton, LaRavia, Kessler.
 
