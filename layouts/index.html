@@ -76,11 +76,28 @@
 <div class="bb-wrap">
   <h1 class="bb-mark"><span class="s1">BIG</span><span class="s2">BA</span><span class="s4">NO</span><span class="s3" title="#NOS = Not On Spotify">NOS</span></h1>
   <div class="bb-hash">#LastThingINeedIsMoreMoney</div>
-  <nav class="bb-sections" aria-label="Sections" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px"><a href="/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎵 Music</a><a href="/hoops/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🏀 Hoops: NBA Guess Who</a></nav>
+  <nav class="bb-sections" aria-label="Sections" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px"><a href="/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎵 Music</a><a href="/hoops/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🏀 Hoops: NBA Guess Who</a><a href="/free-throws/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎯 Free throw reports</a><a href="/half-birthdays/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎂 Half-birthdays</a><a href="/watch/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">📺 Where to watch</a></nav>
 
   <div class="bb-manifesto">
     <p><b>2% of music is good.</b> Modern dancehall, indie that still has teeth, rap that means it, the records that started rock, weird shit, current shit. <i>Experimental instrumental noodling can kizz my ass.</i> The filter does the talking — pick a letter, pick an era, pick a genre, go.</p>
   </div>
+
+
+  <!-- TODAY strip: newest reports, half-birthdays and where-to-watch -->
+  <section class="bb-bnm bb-bnm-strip" aria-label="Latest">
+    <div class="bb-bnm-head">
+      <h2 class="bb-bnm-title">Latest<span class="acid">.</span></h2>
+      <a class="bb-bnm-seeall" href="/free-throws/">all free throw reports →</a>
+    </div>
+    <div class="bb-bnm-grid">
+      {{ $ft := first 1 (where site.RegularPages "Section" "free-throws").ByDate.Reverse }}
+      {{ $wt := first 1 (where site.RegularPages "Section" "watch").ByDate.Reverse }}
+      {{ $hb := first 4 (where site.RegularPages "Section" "half-birthdays").ByDate.Reverse }}
+      {{ range $ft }}<a class="bb-bnm-card" href="{{ .RelPermalink }}"><h4>{{ with .Params.headline }}{{ . }}{{ else }}{{ .Title }}{{ end }}</h4><p class="bb-bnm-meta"><b>FREE THROW REPORT</b></p><div class="bb-bnm-date">{{ .Date.Format "Jan 2, 2006" }}</div></a>{{ end }}
+      {{ range $wt }}<a class="bb-bnm-card" href="{{ .RelPermalink }}"><h4>{{ .Title | truncate 70 }}</h4><p class="bb-bnm-meta"><b>WHERE TO WATCH</b></p><div class="bb-bnm-date">{{ .Date.Format "Jan 2, 2006" }}</div></a>{{ end }}
+      {{ range $hb }}<a class="bb-bnm-card" href="{{ .RelPermalink }}"><h4>{{ .Title }}</h4><p class="bb-bnm-meta"><b>HALF-BIRTHDAY</b></p><div class="bb-bnm-date">{{ .Date.Format "Jan 2, 2006" }}</div></a>{{ end }}
+    </div>
+  </section>
 
   <!-- BEST NEW MUSIC strip -->
   <section class="bb-bnm bb-bnm-strip" aria-label="Best new music">
