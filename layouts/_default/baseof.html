@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ with .Params.seo_title }}{{ . }}{{ else }}{{ if .Title }}{{ .Title }} — {{ end }}BigBanonos{{ end }}</title>
-{{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+{{ if .Description }}<meta name="description" content="{{ .Description }}">{{ else if and (eq .Section "posts") .IsPage }}{{ $g := slice }}{{ range .Params.tags }}{{ if and (not (hasPrefix . "@")) (not (findRE "[0-9]" .)) }}{{ $g = $g | append . }}{{ end }}{{ end }}<meta name="description" content="{{ .Title }}{{ with first 2 $g }}: {{ delimit . " and " }}{{ end }} songs worth hearing, picked by BigBanonos.">{{ end }}
 {{ partial "extend_head.html" . }}</head>
 <body>
 {{ block "main" . }}{{ end }}
