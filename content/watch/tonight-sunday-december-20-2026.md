@@ -10,7 +10,7 @@ The best game left on Sunday night. All times **Eastern**. Out of market, it's o
 
 ## Pistons (16-11) at Celtics (20-8): 8 p.m., League Pass
 
-**Boston is going for nine straight.** The Celtics beat Utah 144-129 on Thursday, with Jayson Tatum scoring 35 with 11 assists in three quarters.
+**Boston is going for nine straight.** The Celtics beat Utah 144-129 on Friday, with Jayson Tatum scoring 35 with 11 assists in three quarters.
 
 **Detroit is without Cade Cunningham** (and Taurean Prince). Jalen Duren was questionable and isn't starting, but the Pistons just beat Cleveland without him. Javonte Green and Paul Reed are available.
 
