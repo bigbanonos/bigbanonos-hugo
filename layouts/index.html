@@ -341,7 +341,7 @@
   <script>(function(){var n=0,L=["Thank you. The last thing I need is more money.","Please. Stop. I'm begging you.","That's going straight to cologne.","I'd hold the door, but I have to go.","Plunger rental is extra.","Hold that thought. Member at the door."],b=document.getElementById("bbaTip");if(!b)return;b.addEventListener("click",function(){n++;var h=Math.min(130,n*13),c=document.getElementById("bbaCoins");c.setAttribute("height",h);c.setAttribute("y",156-h);document.getElementById("bbaCount").textContent=n;document.getElementById("bbaLine").textContent=L[(n-1)%L.length];});})();</script>
 
   <div class="bb-manifesto">
-    <p><b>2% of music is good.</b> Modern dancehall, indie that still has teeth, rap that means it, the records that started rock, weird shit, current shit. <i>Experimental instrumental noodling can kizz my ass.</i> The filter does the talking — pick a letter, pick an era, pick a genre, go.</p>
+    <p><b>Only about 2% of music is any good, and I keep it in here.</b> 2000s indie, '90s rock, '80s punk, everything from 1977, rock 'n' roll, rap, Jamaican dancehall, and the weird new stuff. No guitar solos, no jazz, easy on the sax, and no lyrics I'd be embarrassed to hum at the sink. Pick a letter, pick an era, pick a genre. <i>I'll be right back.</i></p>
   </div>
 
 
@@ -549,10 +549,17 @@
     azLinks.forEach(function(x){x.style.outline='';});apply();
   });
 
+  var bbLoaded=false;
+  function bbLoad(){if(bbLoaded)return;bbLoaded=true;
   fetch('/playlist_manifest.json')
     .then(function(r){return r.json();})
     .then(render)
     .catch(function(e){list.innerHTML='<div class="bb-empty">Could not load /playlist_manifest.json. Make sure it is in the static/ folder.</div>';});
+  }
+  /* the A-Z list loads when you get near it, so the attendant paints first */
+  if('IntersectionObserver' in window){var bbIO=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting;})){bbIO.disconnect();bbLoad();}},{rootMargin:'900px 0px'});bbIO.observe(list);}else{bbLoad();}
+  ['scroll','keydown','pointerdown'].forEach(function(ev){window.addEventListener(ev,bbLoad,{once:true,passive:true});});
+  if(location.hash){bbLoad();}
 })();
 </script>
 </body></html>
