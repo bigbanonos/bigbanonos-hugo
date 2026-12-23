@@ -19,10 +19,10 @@
 <main><article class="hb">
 <div class="crumb"><a href="/">Home</a> › <a href="/free-throws/">Free throws</a> › {{ .Date.Format "Jan. 2" }}</div>
 <h1>{{ .Title }}</h1>
-<p class="sub">NBA free throw report · {{ .Date.Format "Monday, January 2, 2006" }}</p>
+<p class="sub">{{ $p.kicker | default "NBA free throw report" }} · {{ .Date.Format "Monday, January 2, 2006" }}</p>
 {{ with $p.video }}
 <video controls playsinline preload="none" width="1080" height="1920" poster="{{ replace $p.card ".jpg" "-poster.webp" }}"><source src="{{ . }}" type="video/mp4"></video>
-<div class="vcap">The night at the line, in 15 seconds</div>
+<div class="vcap">{{ $p.vcap | default "The night at the line, in 15 seconds" }}</div>
 {{ end }}
 {{ with $p.song }}<div class="song">🎵 {{ . }}</div>{{ end }}
 {{ with $p.facts }}<dl>{{ range . }}<div><dt>{{ .k }}</dt><dd>{{ .v }}</dd></div>{{ end }}</dl>{{ end }}
