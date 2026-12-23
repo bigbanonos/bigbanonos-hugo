@@ -15,6 +15,7 @@
 .hb .credit{font-size:13px;color:#666}
 .hb .more{margin-top:30px;display:flex;gap:16px;flex-wrap:wrap}.hb .more a{color:#1e4dff;font-weight:700}
 .hb table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 24px;display:block;overflow-x:auto;white-space:nowrap}.hb th,.hb td{border-bottom:2px solid #e2d8c6;padding:8px 6px;text-align:left}.hb th{font:800 12px ui-monospace,monospace;text-transform:uppercase;color:#555}.hb .tw{overflow-x:auto}
+.hb .scale{border:4px solid #0a0a0a;border-radius:10px;background:#fff;padding:14px 18px;margin:8px 0 28px}.hb .scale h2{margin:0 0 8px;font-family:"Archivo Black",sans-serif;font-size:22px}.hb .scale p{margin:6px 0}
 </style>
 <main><article class="hb">
 <div class="crumb"><a href="/">Home</a> › <a href="/free-throws/">Free throws</a> › {{ .Date.Format "Jan. 2" }}</div>
@@ -27,6 +28,13 @@
 {{ with $p.song }}<div class="song">🎵 {{ . }}</div>{{ end }}
 {{ with $p.facts }}<dl>{{ range . }}<div><dt>{{ .k }}</dt><dd>{{ .v }}</dd></div>{{ end }}</dl>{{ end }}
 {{ .Content }}
+{{ if not $p.kicker }}<section class="scale"><h2>🚽 The bathroom scale</h2>
+<p><b>Royal flush:</b> perfect on 10 or more.</p>
+<p><b>Flush:</b> perfect on four to nine.</p>
+<p><b>Courtesy flush:</b> one miss on 10 or more.</p>
+<p><b>Clogged:</b> 50% to 69% on eight or more.</p>
+<p><b>Bathroom emergency:</b> under 50% on five or more.</p>
+<p><b>Out of order:</b> zero makes on four or more.</p></section>{{ end }}
 {{ with $p.instagram }}<blockquote class="instagram-media" data-instgrm-permalink="{{ . }}" data-instgrm-version="14" style="max-width:420px;margin:24px auto"><a href="{{ . }}">See this post on Instagram</a></blockquote><script>(function(){var b=document.querySelector(".instagram-media");if(!b||!("IntersectionObserver" in window))return;var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();var s=document.createElement("script");s.src="https://www.instagram.com/embed.js";s.async=1;document.body.appendChild(s)}},{rootMargin:"200px"});o.observe(b)})();</script>{{ end }}
 <div class="card"><img src="{{ replace $p.card ".jpg" "-640.webp" }}" srcset="{{ replace $p.card ".jpg" "-480.webp" }} 480w, {{ replace $p.card ".jpg" "-640.webp" }} 640w, {{ replace $p.card ".jpg" "-800.webp" }} 800w, {{ replace $p.card ".jpg" ".webp" }} 1080w" sizes="(max-width:760px) calc(100vw - 36px), 724px" alt="{{ $p.alt }}" loading="lazy" decoding="async" width="1080" height="1350"></div>
 <p class="credit">{{ $p.credit }}</p>
