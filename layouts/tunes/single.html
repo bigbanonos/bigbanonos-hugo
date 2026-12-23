@@ -16,6 +16,8 @@ html,body{background:var(--paper);color:var(--ink);}
 .tune-content hr{border:none;border-top:3px solid var(--ink);margin:32px 0 16px;}
 .tune-content a{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--ink);background:var(--acid);padding:6px 12px;text-decoration:none;display:inline-block;text-transform:uppercase;letter-spacing:.1em;}
 .tune-content a:hover{background:var(--ink);color:var(--acid);}
+.tune-more{display:inline-block;margin-top:28px;font-family:"Archivo Black",sans-serif;font-size:clamp(18px,3vw,26px);color:#fff;background:var(--cobalt);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:12px 20px;text-decoration:none;text-transform:uppercase;}
+.tune-more:hover{background:var(--hot);}
 </style>
 
 <div class="tune-wrap">
@@ -28,13 +30,18 @@ html,body{background:var(--paper);color:var(--ink);}
 
   <div class="tune-meta">
     <span class="year">{{ $year }}</span>
-    &nbsp;·&nbsp; {{ .Params.track_count }} tracks
+    &nbsp;·&nbsp; {{ .Params.track_count }} {{ if eq (int .Params.track_count) 1 }}track{{ else }}tracks{{ end }}
     {{ with .Params.genre }}&nbsp;·&nbsp; {{ delimit . " · " }}{{ end }}
   </div>
 
   <div class="tune-content">
     {{ range (findRE "track/[A-Za-z0-9]+" .RawContent) }}<iframe src="https://open.spotify.com/embed/{{ . }}" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>{{ end }}
   </div>
+
+  {{ $slug := .Params.artist_slug | default .Params.slug }}
+  {{ with .Site.GetPage (printf "/posts/%s" $slug) }}
+  <a class="tune-more" href="{{ .RelPermalink }}">More by {{ $artist_only }} →</a>
+  {{ end }}
 </div>
 {{ end }}
 

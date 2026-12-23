@@ -8,7 +8,7 @@ tags:
   - '2020s'
   - 'dancehall'
 last_release: ''
-track_count: 2
+track_count: 3
 active: false
 bucket: 'ARTIFACT'
 aliases: ["/posts/cashan/"]
@@ -16,7 +16,7 @@ aliases: ["/posts/cashan/"]
 
 ## Cashan
 
-_2 tracks between 2025 and 2026._
+_3 tracks between 2025 and 2026._
 
 ---
 
@@ -29,3 +29,8 @@ _2 tracks between 2025 and 2026._
 *Holy Holey* · 2026 · 2:43
 
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4IwYJuliRmZYSWnV77FkBl" width="100%" height="152" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+**From West**
+*2026*
+
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/6dEkOeRG4TBpiN9dAfzf6d" width="100%" height="152" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>

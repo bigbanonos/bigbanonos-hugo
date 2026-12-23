@@ -8,6 +8,8 @@ year: '2026'
 letter: 'C'
 artist_slug: 'cashan'
 track_count: 1
+genre:
+  - 'dancehall'
 tags:
   - '@cashan'
   - '#tune'
