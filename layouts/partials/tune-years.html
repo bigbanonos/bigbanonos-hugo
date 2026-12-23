@@ -1,0 +1,6 @@
+{{- $m := newScratch -}}
+{{- range sort (where site.RegularPages "Section" "tunes") "Params.year" "desc" -}}
+  {{- $k := .Params.artist_slug | default .Params.slug -}}
+  {{- if and $k .Params.year -}}{{- $m.SetInMap "m" (string $k) ((index ($m.Get "m" | default dict) (string $k) | default slice) | append (slice (dict "y" .Params.year "u" .RelPermalink))) -}}{{- end -}}
+{{- end -}}
+{{- return ($m.Get "m" | default dict) -}}

@@ -1,16 +1,51 @@
 {{ define "main" }}
+{{- $A := (resources.Get "music/artists.json") | transform.Unmarshal -}}
+{{- $T := (resources.Get "music/tracks.json") | transform.Unmarshal -}}
+{{- $I := (resources.Get "music/instagram.json") | transform.Unmarshal -}}
+{{- $s := .File.ContentBaseName -}}
+{{- $d := index $A $s | default dict -}}
+{{- $ids := slice -}}
+{{- range $d.x }}{{ $ids = $ids | append (string .) }}{{ end -}}
+{{- range findRE "track/[A-Za-z0-9]+" .RawContent }}{{ $ids = $ids | append (strings.TrimPrefix "track/" .) }}{{ end -}}
+{{- $ids = uniq $ids -}}
+{{- $yts := slice -}}
+{{- range findRESubmatch `(?:youtu\.be/|youtube\.com/(?:watch\?v=|embed/)|youtube\s+(?:id=)?"?)([A-Za-z0-9_-]{11})(?:[^A-Za-z0-9_-]|$)` .RawContent }}{{ $yts = $yts | append (index . 1) }}{{ end -}}
+{{- $yts = uniq $yts -}}
+{{- $ig := index $I $s -}}
+{{- $years := index (partialCached "tune-years.html" .) $s -}}
 <style>
 :root{--ink:#0a0a0a;--paper:#fff8ec;--hot:#ff2d55;--acid:#c6ff3d;--cobalt:#1e4dff;}
 html,body{background:var(--paper);color:var(--ink);}
-.art-wrap{padding:28px clamp(16px,4vw,56px) 96px;font-family:"Space Grotesk",system-ui,sans-serif;max-width:920px;margin:0 auto;}
-.art-back{font-family:"JetBrains Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.15em;text-decoration:none;color:var(--ink);background:var(--acid);padding:4px 10px;display:inline-block;margin-bottom:24px;}
-.art-title{font-family:"Archivo Black",sans-serif;font-size:clamp(34px,9vw,120px);line-height:.9;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 12px;overflow-wrap:normal;word-break:normal;hyphens:none;}
-.art-meta{font-family:"JetBrains Mono",monospace;font-size:13px;text-transform:uppercase;letter-spacing:.15em;opacity:.7;margin:0 0 32px;border-bottom:3px solid var(--ink);padding-bottom:18px;}
-.art-embeds iframe{display:block;width:100%;height:80px;border:0;margin:8px 0;}
+.art-wrap{padding:28px clamp(16px,4vw,56px) 120px;font-family:"Space Grotesk",system-ui,sans-serif;max-width:920px;margin:0 auto;}
+.art-back{font-family:"JetBrains Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.15em;text-decoration:none;color:var(--ink);background:var(--acid);padding:10px 12px;display:inline-block;margin-bottom:24px;}
+.art-title{font-family:"Archivo Black",sans-serif;font-size:clamp(34px,9vw,120px);line-height:.9;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 14px;overflow-wrap:break-word;word-break:normal;hyphens:none;}
+.art-meta{font-family:"JetBrains Mono",monospace;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin:0 0 16px;}
+.art-links{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;padding-bottom:22px;border-bottom:3px solid var(--ink);}
+.art-links a,.art-rel a{display:inline-block;font-weight:700;font-size:15px;line-height:1.2;text-decoration:none;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:999px;padding:9px 16px;}
+.art-links a.ig{background:var(--hot);color:#fff;-webkit-text-stroke:0;}
+.art-links a:hover,.art-rel a:hover{background:var(--ink);color:var(--acid);}
+.trk{list-style:none;margin:0;padding:0;border:3px solid var(--ink);background:#fff;box-shadow:6px 6px 0 var(--ink);}
+.trk li+li{border-top:2px solid var(--ink);}
+.trk a{display:flex;align-items:center;gap:14px;min-height:64px;padding:9px 14px;text-decoration:none;color:var(--ink);}
+.trk a:hover,.trk a.on{background:var(--acid);}
+.trk i{flex:0 0 40px;height:40px;border-radius:50%;background:var(--ink);position:relative;}
+.trk i::after{content:"";position:absolute;left:15px;top:11px;border-left:14px solid var(--acid);border-top:9px solid transparent;border-bottom:9px solid transparent;}
+.trk .on i{background:var(--hot);}.trk .on i::after{border-left-color:#fff;}
+.trk span{flex:1;min-width:0;overflow-wrap:anywhere;}
+.trk b{display:block;font-size:clamp(17px,2.2vw,20px);line-height:1.2;}
+.trk small{display:block;font-size:14px;line-height:1.3;margin-top:3px;color:#444;}
+.trk em{font-style:normal;font-family:"JetBrains Mono",monospace;font-size:13px;}
+.art-wrap h2{font-family:"Archivo Black",sans-serif;font-size:clamp(20px,3vw,30px);text-transform:uppercase;margin:44px 0 14px;letter-spacing:-.02em;}
+.art-rel{display:flex;flex-wrap:wrap;gap:10px;}
+.yt{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;}
+.yt a{display:block;position:relative;aspect-ratio:16/9;background:var(--ink);border:3px solid var(--ink);overflow:hidden;}
+.yt img,.yt iframe{display:block;width:100%;height:100%;object-fit:cover;border:0;margin:0;}
+.yt a::after{content:"▶";position:absolute;inset:0;margin:auto;width:64px;height:46px;line-height:46px;text-align:center;background:var(--hot);color:#fff;border-radius:12px;font-size:22px;}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink);padding:8px clamp(8px,4vw,56px);}
+#bar iframe{display:block;width:100%;max-width:860px;height:80px;border:0;margin:0 auto;}
 .art-body{font-size:clamp(15px,1.6vw,18px);line-height:1.6;}
-.art-body h2{font-family:"Archivo Black",sans-serif;font-size:clamp(20px,3vw,30px);text-transform:uppercase;margin:40px 0 12px;letter-spacing:-.02em;}
 .art-body a{color:var(--cobalt);font-weight:700;}
-.art-body ol,.art-body ul{padding-left:22px;} .art-body li{margin:4px 0;}
+.art-body ol,.art-body ul{padding-left:22px;}.art-body li{margin:4px 0;}
 .art-body iframe{display:block;width:100%;height:80px;border:0;margin:8px 0;}
 .art-body table{width:100%;border-collapse:collapse;margin:14px 0;border:3px solid var(--ink);font-size:clamp(13px,1.4vw,15px);}
 .art-body th{background:var(--ink);color:var(--paper);text-align:left;padding:8px 10px;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;}
@@ -20,16 +55,34 @@ html,body{background:var(--paper);color:var(--ink);}
 <div class="art-wrap">
   <a class="art-back" href="/">← all artists</a>
   <h1 class="art-title">{{ .Title }}</h1>
-  <div class="art-meta">
-    {{ with .Params.genre }}{{ delimit . " · " }}{{ end }}
-    {{ with .Params.bucket }} · {{ . }}{{ end }}
-  </div>
   {{ if .Params.profile }}
+  <div class="art-links"></div>
   <div class="art-body">{{ .Content }}</div>
   {{ else }}
-  <div class="art-embeds">
-    {{ range (findRE "track/[A-Za-z0-9]+" .RawContent) }}<iframe src="https://open.spotify.com/embed/{{ . }}" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>{{ end }}
+  {{- $g := $d.g | default (first 3 (.Params.genre | default slice)) }}
+  <p class="art-meta">{{ with len $ids }}{{ . }} good {{ if eq . 1 }}song{{ else }}songs{{ end }}{{ end }}{{ if and $ids $g }} · {{ end }}{{ delimit $g " · " }}</p>
+  <div class="art-links">
+    {{ with $ig }}<a class="ig" href="https://www.instagram.com/{{ . }}/" target="_blank" rel="noopener">Instagram: @{{ . }}</a>{{ end }}
+    {{ with $d.h }}<a href="{{ index . 1 }}">🎂 {{ index . 0 }}</a>{{ end }}
+    {{ range $years }}<a href="{{ .u }}">New in {{ .y }}</a>{{ end }}
   </div>
+  {{ if $ids }}
+  <ol class="trk">
+    {{- range $ids }}{{ $t := index $T . }}
+    <li><a href="https://open.spotify.com/track/{{ . }}" data-t="{{ . }}"><i></i><span><b>{{ with $t }}{{ index . 0 }}{{ else }}Play this one{{ end }}</b>{{ with $t }}{{ with index . 1 }}{{ if ne (lower .) (lower (index $t 0)) }}<small>{{ . }}</small>{{ end }}{{ end }}{{ end }}</span>{{ with $t }}<em>{{ index . 2 }}</em>{{ end }}</a></li>
+    {{- end }}
+  </ol>
+  {{ end }}
+  {{ if $yts }}
+  <h2>Watch</h2>
+  <div class="yt">{{ $ti := .Title }}{{ range $yts }}<a href="https://www.youtube.com/watch?v={{ . }}" data-y="{{ . }}" aria-label="Play {{ $ti }} video"><img src="https://i.ytimg.com/vi/{{ . }}/hqdefault.jpg" alt="{{ $ti }} video" loading="lazy" width="480" height="360"></a>{{ end }}</div>
+  {{ end }}
+  {{ with $d.r }}
+  <h2>If you like {{ $.Title }}</h2>
+  <div class="art-rel">{{ range . }}<a href="{{ index . 1 }}">{{ index . 0 }}</a>{{ end }}</div>
+  {{ end }}
+  <script>(function(){var bar;document.addEventListener("click",function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;var a=e.target.closest&&e.target.closest("[data-t],[data-y]");if(!a)return;e.preventDefault();var f=document.createElement("iframe");f.allow="autoplay; encrypted-media; fullscreen; picture-in-picture";if(a.dataset.y){f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.y+"?autoplay=1";f.title="YouTube player";var d=document.createElement("div");d.style.aspectRatio="16/9";d.appendChild(f);a.replaceWith(d);return}
+  var o=document.querySelector(".trk .on");if(o)o.classList.remove("on");a.classList.add("on");if(!bar){bar=document.createElement("div");bar.id="bar";document.body.appendChild(bar)}f.title="Spotify player";f.src="https://open.spotify.com/embed/track/"+a.dataset.t;bar.replaceChildren(f)})})();</script>
   {{ end }}
 </div>
 {{ end }}
