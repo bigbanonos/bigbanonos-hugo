@@ -76,7 +76,7 @@
 <div class="bb-wrap">
   <h1 class="bb-mark"><span class="s1">BIG</span><span class="s2">BA</span><span class="s4">NO</span><span class="s3" title="#NOS = Not On Spotify">NOS</span></h1>
   <div class="bb-hash">#LastThingINeedIsMoreMoney</div>
-  <nav class="bb-sections" aria-label="Sections" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px"><a href="/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎵 Music</a><a href="/hoops/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🏀 Hoops: NBA Guess Who</a><a href="/free-throws/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎯 Free throw reports</a><a href="/half-birthdays/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎂 Half-birthdays</a><a href="/watch/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">📺 Where to watch</a></nav>
+  <nav class="bb-sections" aria-label="Sections" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px"><a href="#music" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎵 Music</a><a href="/hoops/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🏀 Hoops: NBA Guess Who</a><a href="/free-throws/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎯 Free throw reports</a><a href="/half-birthdays/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎂 Half-birthdays</a><a href="/watch/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">📺 Where to watch</a></nav>
 
 
   <!-- Superplex Bathroom Command Center hero -->
@@ -332,7 +332,7 @@
   </section>
 
   <!-- BEST NEW MUSIC strip -->
-  <section class="bb-bnm bb-bnm-strip" aria-label="Best new music">
+  <section class="bb-bnm bb-bnm-strip" id="music" style="scroll-margin-top:16px" aria-label="Best new music">
     <div class="bb-bnm-head">
       <h2 class="bb-bnm-title">Best new music<span class="acid">.</span></h2>
       <a class="bb-bnm-seeall" href="/tunes/">see all tunes →</a>
@@ -530,6 +530,7 @@
   if('IntersectionObserver' in window){var bbIO=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting;})){bbIO.disconnect();bbLoad();}},{rootMargin:'900px 0px'});bbIO.observe(list);}else{bbLoad();}
   ['scroll','keydown','pointerdown'].forEach(function(ev){window.addEventListener(ev,bbLoad,{once:true,passive:true});});
   if(location.hash){bbLoad();}
+  var bbMu=document.querySelector('.bb-sections a[href="#music"]');if(bbMu)bbMu.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'','#music');document.getElementById('music').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});});
 })();
 </script>
 </body></html>
