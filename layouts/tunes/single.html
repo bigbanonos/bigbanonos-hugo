@@ -39,8 +39,9 @@ html,body{background:var(--paper);color:var(--ink);}
   </div>
 
   {{ $slug := .Params.artist_slug | default .Params.slug }}
-  {{ with .Site.GetPage (printf "/posts/%s" $slug) }}
-  <a class="tune-more" href="{{ .RelPermalink }}">More by {{ $artist_only }} →</a>
+  {{ $pg := (resources.Get "music/pages.json") | transform.Unmarshal }}
+  {{ with index $pg (string $slug) }}
+  <a class="tune-more" href="{{ . }}">More by {{ $artist_only }} →</a>
   {{ end }}
 </div>
 {{ end }}

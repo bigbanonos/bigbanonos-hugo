@@ -20,6 +20,7 @@
 <div class="crumb"><a href="/">Home</a> › <a href="/half-birthdays/">Half-birthdays</a> › {{ $p.player }}</div>
 <h1>{{ .Title }}</h1>
 <p class="sub">{{ $p.team }} · born {{ $p.born }} · half-birthday {{ .Date.Format "January 2, 2006" }}</p>
+{{ with index ((resources.Get "music/people.json") | transform.Unmarshal) (string $p.player) }}<p style="margin:0 0 18px"><a href="https://www.instagram.com/{{ . }}/" target="_blank" rel="noopener" style="display:inline-block;font-weight:700;background:#ff2d55;color:#fff;border:3px solid #0a0a0a;border-radius:999px;padding:8px 16px;text-decoration:none">Instagram: @{{ . }}</a></p>{{ end }}
 {{ with $p.video }}
 <video controls playsinline preload="none" width="1080" height="1920" poster="{{ replace $p.card ".jpg" "-poster.webp" }}"><source src="{{ . }}" type="video/mp4"></video>
 <div class="vcap">Half-birthday reel: {{ $p.player }} turns {{ $p.age }}{{ with $p.instagram }} · <a href="{{ . }}" target="_blank" rel="noopener">▶ Watch with the music on Instagram</a>{{ end }}</div>

@@ -1,18 +1,17 @@
 ---
 title: '2 Chainz — 2026'
 slug: '2-chainz'
-date: 2026-09-04
+date: 2026-12-04
 layout: tune
 section: tunes
 year: '2026'
 letter: '#'
 artist_slug: '2-chainz'
-track_count: 1
+track_count: 2
 genre:
-  - 'jersey club'
-  - 'rap'
-  - 'sexy drill'
   - 'southern hip hop'
+  - 'rap'
+explicit: true
 tags:
   - '@2-chainz'
   - '#tune'
@@ -22,7 +21,12 @@ tags:
 ### Reign
 <span class='tune-date'>2026-09-04</span>
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/7yvzMIqwbGRMjqBriuUUmm" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe src="https://open.spotify.com/embed/track/7yvzMIqwbGRMjqBriuUUmm" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
+
+### Anything You Want (feat. Muni Long & 6LACK)
+<span class='tune-date'>2026-12-04</span>
+
+<iframe src="https://open.spotify.com/embed/track/0qM19x73ZAYzJWiLmHZcIA" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
 
 ---
 
