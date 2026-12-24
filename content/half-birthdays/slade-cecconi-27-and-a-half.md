@@ -21,6 +21,7 @@ facts:
   - {k: "College", v: "Miami"}
   - {k: "2026 season", v: "5-7, 4.91 ERA, 99 strikeouts"}
   - {k: "Say it", v: "seh-CONE-ee"}
+instagram: "https://www.instagram.com/p/DhUlToaIu2F/"
 ---
 Slade Cecconi is 27½, and so is [Wilyer Abreu](/half-birthdays/wilyer-abreu-27-and-a-half/). They were born on the same day, June 24, 1999, one in Florida and one in Venezuela.
 

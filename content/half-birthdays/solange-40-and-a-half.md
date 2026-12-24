@@ -23,6 +23,7 @@ facts:
   - {k: "No. 5", v: "\"Almeda\" (When I Get Home, 2019)"}
   - {k: "No. 6", v: "\"Binz\" (When I Get Home, 2019)"}
   - {k: "No. 7", v: "\"Sandcastle Disco\" (Sol-Angel and the Hadley St. Dreams, 2008)"}
+instagram: "https://www.instagram.com/p/DhUmsHYIxuZ/"
 ---
 Solange is 40½. I used to play *A Seat at the Table* all the time, and it still holds up front to back.
 

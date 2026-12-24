@@ -21,6 +21,7 @@ facts:
   - {k: "Gold Gloves", v: "2024, 2025 and 2026"}
   - {k: "2026 WBC", v: "Champion with Venezuela"}
   - {k: "June 30, 2025", v: "Inside-the-park homer and a grand slam"}
+instagram: "https://www.instagram.com/p/DhUmPL2oe9-/"
 ---
 Wilyer Abreu is 27½. He's won a Gold Glove in all three of his full seasons, and in March he homered in the World Baseball Classic final to help Venezuela win its first title.
 

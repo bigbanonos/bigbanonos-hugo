@@ -21,6 +21,7 @@ facts:
   - {k: "No. 3", v: "\"Interesting Results\" (House Arrest)"}
   - {k: "No. 4", v: "\"Are You Gonna Look After My Boys?\" (Scared Famous)"}
   - {k: "No. 5", v: "\"Jules Lost His Jewels\" (Worn Copy)"}
+instagram: "https://www.instagram.com/p/DhUkRqJIsZK/"
 ---
 Ariel Pink is 48½. He made his early records at home, and they sound like a radio station you can almost pick up.
 

@@ -22,6 +22,7 @@ facts:
   - {k: "100 mph or harder in 2026", v: "440 pitches"}
   - {k: "2026 season", v: "4-1, 2.85 ERA, 71 strikeouts in 60 innings"}
   - {k: "This winter", v: "Tiburones de La Guaira"}
+instagram: "https://www.instagram.com/p/DhUls6UIuop/"
 ---
 Edgardo Henriquez is 24½, and he threw a pitch 104.5 mph in September. The hitter fouled it off.
 
