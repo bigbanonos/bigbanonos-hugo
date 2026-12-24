@@ -76,7 +76,36 @@
 <div class="bb-wrap">
   <h1 class="bb-mark"><span class="s1">BIG</span><span class="s2">BA</span><span class="s4">NO</span><span class="s3" title="#NOS = Not On Spotify">NOS</span></h1>
   <div class="bb-hash">#LastThingINeedIsMoreMoney</div>
-  <nav class="bb-sections" aria-label="Sections" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px"><a href="#bathroom" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🚽 Use the bathroom</a><a href="#music" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎵 Music</a><a href="/hoops/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🏀 Hoops: NBA Guess Who</a><a href="/free-throws/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎯 Free throw reports</a><a href="/half-birthdays/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">🎂 Half-birthdays</a><a href="/watch/" style="padding:6px 12px;border:2px solid currentColor;font-weight:700;text-decoration:none">📺 Where to watch</a></nav>
+  <style>
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  .go{margin:14px 0 4px;font-family:Inter,system-ui,sans-serif}
+  .go-main{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .go-b{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:84px;padding:10px 8px;border:4px solid #0a0a0a;border-radius:16px;box-shadow:0 6px 0 #0a0a0a;font-family:"Archivo Black",sans-serif;font-size:clamp(17px,2.2vw,24px);line-height:1.05;color:#0a0a0a;text-decoration:none;text-align:center;cursor:pointer;touch-action:manipulation}
+  .go-b small{font:700 13px Inter,system-ui,sans-serif}
+  .go-b:hover{transform:translateY(-2px)}
+  .go-b:active,.go-b[aria-expanded="true"]{transform:translateY(5px);box-shadow:0 1px 0 #0a0a0a}
+  .go-b:focus-visible,.go-tray a:focus-visible,.peek:focus-visible{outline:4px solid #1e4dff;outline-offset:3px}
+  .go-tray{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:14px;border:4px solid #0a0a0a;border-radius:16px;background:#fff}
+  .go-tray[hidden]{display:none}
+  .go-tray a{flex:1 1 200px;display:flex;align-items:center;min-height:50px;padding:8px 14px;border:3px solid #0a0a0a;border-radius:12px;font-weight:800;font-size:16px;color:#0a0a0a;text-decoration:none;background:var(--t)}
+  .scenebox{position:relative}
+  .peek{position:absolute;right:16px;bottom:16px;z-index:2;font-family:"Archivo Black",sans-serif;font-size:15px;min-height:46px;padding:10px 16px;border:4px solid #0a0a0a;border-radius:999px;background:#c6ff3d;color:#0a0a0a;box-shadow:0 4px 0 #0a0a0a;cursor:pointer;touch-action:manipulation}
+  .peek:active{transform:translateY(3px);box-shadow:0 1px 0 #0a0a0a}
+  @media(min-width:641px){.bba-scene>svg{transform-origin:0 0;transition:transform .8s cubic-bezier(.5,0,.2,1)}.bba-scene[data-peek="cmd"]>svg{transform:scale(1.86) translate(0,-26%)}.bba-scene[data-peek="wash"]>svg{transform:scale(1.7) translate(-41.17%,-36%)}}
+  @media(max-width:640px){.go-main{grid-template-columns:1fr 1fr}.go-b{min-height:76px;font-size:19px}.go-tray a{flex-basis:100%}}
+  @media (prefers-reduced-motion:reduce){.bba-scene>svg{transition:none!important}}
+  </style>
+  <nav class="go" aria-label="What do you want to do?">
+    <div class="go-main">
+      <a class="go-b" href="#bathroom" style="background:#ffd166"><span>🚽 Use bathroom</span><small>earn points</small></a>
+      <button class="go-b" type="button" data-tray="goPlay" aria-expanded="false" aria-controls="goPlay" style="background:#ff7a1a"><span>🏀 Play</span><small>games</small></button>
+      <button class="go-b" type="button" data-tray="goWatch" aria-expanded="false" aria-controls="goWatch" style="background:#9fd3f0"><span>📺 Watch</span><small>sports</small></button>
+      <button class="go-b" type="button" data-tray="goListen" aria-expanded="false" aria-controls="goListen" style="background:#c6ff3d"><span>🎵 Listen</span><small>music</small></button>
+    </div>
+    <div class="go-tray" id="goPlay" style="--t:#ffe0c7" hidden><a href="/hoops/">🕵️ NBA Guess Who</a><a href="#bathroom" data-go="hoop">🏀 Shoot free throws</a><a href="#bathroom" data-go="half">🎂 Whose half-birthday is it?</a><a href="/half-birthdays/">📖 The half-birthday book</a></div>
+    <div class="go-tray" id="goWatch" style="--t:#dff1fb" hidden><a href="/watch/">📺 Where to watch</a><a href="/free-throws/">🎯 Free throw reports</a><a href="https://classicbaseball.world/">⚾ Winter baseball</a></div>
+    <div class="go-tray" id="goListen" style="--t:#ecffc4" hidden><a href="#bathroom" data-go="song">🎲 Play me a song</a><a href="#music">🆕 New music</a><a href="#bbAZ">🔤 Artists A to Z</a><a href="/tunes/">🎵 All tunes</a></div>
+  </nav>
 
 
   <!-- Superplex Bathroom Command Center hero -->
@@ -117,7 +146,7 @@
   @media (prefers-reduced-motion: reduce){.bba *{animation:none!important}}
   </style>
   <section class="bba" aria-label="The attendant">
-    <div class="bba-scene"><svg viewBox="0 0 1200 600" style="width:100%;height:auto;display:block" role="group" aria-label="The bathroom attendant's command center, a wood-paneled nook beside the members washroom. A cutaway of a grand green washroom. An attendant in a purple jacket that says Bathroom Attendant, with a big ring of keys, holds a silver tray in one white glove and offers a towel to a member with the other. Behind him, in a diagonal wall marked Linen Room, one door stands open on shelves of cleaning supplies and the other is shut and locked. Behind the locked door, on the left, is his hidden command center and recording studio, with nine screens, a bed, a desk covered in books and records, and his own toilet. One screen shows the same pink hallway that opens onto the washroom. The hallway leads around behind the wall into the washroom on the right. Several things in the picture are links: the basketball and baseball screens, the big blue book, the free throw books, the guess-who board, the record crate and the Midnight Basketball Club sign-up.">
+    <div class="scenebox" id="scene"><div class="bba-scene"><svg viewBox="0 0 1200 600" style="width:100%;height:auto;display:block" role="group" aria-label="The bathroom attendant's command center, a wood-paneled nook beside the members washroom. A cutaway of a grand green washroom. An attendant in a purple jacket that says Bathroom Attendant, with a big ring of keys, holds a silver tray in one white glove and offers a towel to a member with the other. Behind him, in a diagonal wall marked Linen Room, one door stands open on shelves of cleaning supplies and the other is shut and locked. Behind the locked door, on the left, is his hidden command center and recording studio, with nine screens, a bed, a desk covered in books and records, and his own toilet. One screen shows the same pink hallway that opens onto the washroom. The hallway leads around behind the wall into the washroom on the right. Several things in the picture are links: the basketball and baseball screens, the big blue book, the free throw books, the guess-who board, the record crate and the Midnight Basketball Club sign-up.">
 <defs><clipPath id="ofl"><rect width="660" height="600"/></clipPath><clipPath id="fl1"><rect width="364" height="90"/></clipPath><clipPath id="fl2"><rect x="838" width="352" height="90"/></clipPath><clipPath id="tvc"><rect width="150" height="80"/></clipPath><clipPath id="win"><rect x="470" y="78" width="260" height="78"/></clipPath><linearGradient id="fshade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".25"/><stop offset=".5" stop-color="#000" stop-opacity="0"/></linearGradient>
 <pattern id="wood" width="120" height="180" patternUnits="userSpaceOnUse" y="58"><rect width="120" height="180" fill="#6b3520"/><path d="M14 0 q5 45 0 90 t0 90 M44 0 q-5 60 0 100 t0 80 M78 0 q6 40 0 90 t0 90 M104 0 q-4 50 0 90 t0 90" stroke="#5b2a18" stroke-width="2" fill="none"/><rect x="10" y="12" width="100" height="156" fill="none" stroke="#3f1c0f" stroke-width="5"/><path d="M13 165 V15 H107" stroke="#94553a" stroke-width="2.5" fill="none"/></pattern>
 <pattern id="cork" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#d8a062"/><path d="M4 5h2M14 9h3M8 16h2M18 19h2" stroke="#a8703a" stroke-width="2"/></pattern>
@@ -282,7 +311,21 @@
 <g stroke="#0a0a0a" stroke-width="4"><path d="M432 366 h16 l-2 -34 h-12z" fill="#7dd3fc"/><path d="M440 332 L428 300 M440 332 L444 292 M440 332 L456 304" stroke-width="3"/><circle cx="427" cy="298" r="10" fill="#ff2d55"/><circle cx="444" cy="288" r="10" fill="#ffd166"/><circle cx="458" cy="302" r="10" fill="#ff9ec0"/><rect x="460" y="336" width="18" height="30" rx="3" fill="#f59e0b"/><rect x="464" y="326" width="10" height="11" fill="#e0b040"/><circle cx="496" cy="351" r="15" fill="#c6ff3d"/><rect x="491" y="326" width="10" height="11" fill="#e0b040"/><path d="M402 366 h24 l-3 -18 h-18z" fill="#fff"/><path d="M392 366 h134 q-4 12 -18 12 h-98 q-14 0 -18 -12z" fill="#dfe3ea"/><path d="M404 371 h100" stroke="#fff" stroke-width="3"/></g>
 <g stroke="#0a0a0a" stroke-width="5" stroke-linejoin="round"><path d="M580 366 h48 v26 q-24 14 -48 0z" fill="#f0c3a0"/><path d="M564 388 Q604 404 644 388 L648 404 Q604 420 560 404Z" fill="#fff"/><ellipse cx="557" cy="330" rx="9" ry="13" fill="#f0c3a0"/><ellipse cx="651" cy="330" rx="9" ry="13" fill="#f0c3a0"/><path d="M562 332 Q560 366 582 374 Q604 380 626 374 Q648 366 646 332Z" fill="#f0c3a0"/><path d="M560 338 Q548 262 600 256 Q612 244 632 254 Q664 268 648 338 Q644 356 630 360 Q604 368 578 360 Q564 356 560 338Z" fill="#2a1a13"/></g><path d="M604 268 Q580 274 574 306 M608 268 Q636 276 636 308 M600 276 Q594 300 598 330 M616 282 Q622 304 616 334" stroke="#553a2a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M572 352 Q604 364 636 352" stroke="#4a2d18" stroke-width="3" fill="none"/><path d="M564 318 q2 18 7 32 M571 314 q1 20 6 38 M643 318 q-2 18 -7 32 M636 314 q-1 20 -6 38" stroke="#f3f4f6" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M584 264 q14 -8 30 -4" stroke="#8b6a52" stroke-width="4" fill="none" stroke-linecap="round"/></g>
 </g>
-</svg></div><script>(function(){var s=document.querySelector(".bba-scene");if(s&&s.scrollWidth>s.clientWidth)s.scrollLeft=s.scrollWidth*.578})()</script>
+</svg></div><button class="peek" type="button" id="peek">👀 Peek</button></div>
+    <script>(function(){
+    var s=document.querySelector(".bba-scene"),b=document.getElementById("peek"),L={all:"👀 Peek in the command center",cmd:"👀 Peek in the washroom",wash:"↩ Step back"},calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+    function phone(){return s.scrollWidth>s.clientWidth+40&&matchMedia("(max-width:640px)").matches}
+    function side(){return s.scrollLeft<s.scrollWidth*.3?"cmd":"wash"}
+    function label(){var v=s.dataset.peek||"all";b.textContent=phone()?(side()==="cmd"?"👀 Washroom":"👀 Command center"):L[v]}
+    function show(v){if(phone())s.scrollTo({left:v==="cmd"?0:s.scrollWidth*.578,behavior:calm?"auto":"smooth"});else{if(v==="all")delete s.dataset.peek;else s.dataset.peek=v;s.scrollLeft=0}label()}
+    if(phone())s.scrollLeft=s.scrollWidth*.578;label();
+    s.addEventListener("scroll",label,{passive:true});addEventListener("resize",function(){if(phone())delete s.dataset.peek;label()});
+    b.addEventListener("click",function(){var v=s.dataset.peek||"all";show(phone()?(side()==="cmd"?"wash":"cmd"):v==="all"?"cmd":v==="cmd"?"wash":"all")});
+    var t=[].slice.call(document.querySelectorAll("[data-tray]"));
+    t.forEach(function(x){x.addEventListener("click",function(){var open=x.getAttribute("aria-expanded")==="true";t.forEach(function(y){y.setAttribute("aria-expanded","false");document.getElementById(y.dataset.tray).hidden=true});if(!open){x.setAttribute("aria-expanded","true");document.getElementById(x.dataset.tray).hidden=false}})});
+    document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-go],[data-peekto]");if(!a)return;if(a.dataset.peekto)return show(a.dataset.peekto);setTimeout(function(){var q=document.querySelector('.br-b[data-a="'+a.dataset.go+'"]');if(q)q.click()},calm?0:650)});
+    })()</script>
+    {{ partial "bathroom.html" . }}
     <div class="bba-row">
       <div class="bba-copy">
         <p class="bba-kick">THE ATTENDANT IS IN (FOR NOW)</p>
@@ -297,7 +340,6 @@
         <p class="bba-line" id="bbaLine" aria-live="polite">Tip jar's empty. Thank God.</p>
       </div>
     </div>
-    {{ partial "bathroom.html" . }}
     <div class="bba-grid">
       <a class="bba-gb" href="/watch/" style="background:#ff2d55;color:#fff">THE HOT TIP<small>Tonight's best game · where to watch</small></a>
       <a class="bba-gb" href="/tunes/" style="background:#c6ff3d;color:#0a0a0a">FRESH SINGLE<small>New music · #NotOnSpotify</small></a>
