@@ -1,0 +1,252 @@
+<!-- USE THE BATHROOM: points game. Everything stays in the visitor's browser. -->
+<style>
+.br{margin:26px 0;border:4px solid #0a0a0a;border-radius:20px;background:#fff;box-shadow:0 8px 0 #0a0a0a;overflow:hidden;scroll-margin-top:12px}
+.br *{box-sizing:border-box}
+.br-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:#0a0a0a;color:#fff8ec}
+.br-top h2{margin:0;font-family:"Archivo Black",sans-serif;font-size:clamp(20px,4vw,32px);line-height:1.05;color:#c6ff3d}
+.br-pts{flex:none;font-family:"Archivo Black",sans-serif;font-size:15px;background:#ffd166;color:#0a0a0a;border-radius:12px;padding:6px 14px;text-align:center;line-height:1.05}
+.br-pts b{display:block;font-size:26px}
+.br-pts.up{animation:brup .4s}
+@keyframes brup{40%{transform:scale(1.22) rotate(-4deg)}}
+.br-stage{position:relative;overflow:hidden;background:#ff9ec0;border-bottom:4px solid #0a0a0a}
+.br-stage svg{overflow:visible;display:block;width:100%;height:auto;max-height:430px}
+.br-say{margin:0;padding:14px 18px;min-height:78px;font-size:18px;line-height:1.4;font-weight:700;background:#fff8ec;border-bottom:4px solid #0a0a0a;color:#0a0a0a}
+.br-say a{color:#1238c9}
+.br-btns{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:16px 16px 20px}
+.br-b{position:relative;font-family:"Archivo Black",sans-serif;font-size:15px;line-height:1.15;min-height:64px;padding:8px 6px;border:4px solid #0a0a0a;border-radius:14px;color:#0a0a0a;background:#fff;cursor:pointer;box-shadow:0 6px 0 #0a0a0a;touch-action:manipulation}
+.br-b small{display:block;font:700 13px Inter,system-ui,sans-serif;margin-top:4px}
+.br-b:active{transform:translateY(5px);box-shadow:0 1px 0 #0a0a0a}
+.br-b:disabled{opacity:.45;cursor:default}
+.br-b:focus-visible,.br button:focus-visible,.br input:focus-visible{outline:4px solid #1e4dff;outline-offset:2px}
+.br-ask{display:flex;gap:10px;padding:16px 16px 0}
+.br-ask input{flex:1;min-width:0;font:600 16px Inter,system-ui,sans-serif;padding:12px;border:4px solid #0a0a0a;border-radius:12px;background:#fff;color:#0a0a0a}
+.br-ask button,.br-shoot button{font-family:"Archivo Black",sans-serif;font-size:16px;padding:12px 18px;border:4px solid #0a0a0a;border-radius:12px;background:#c6ff3d;color:#0a0a0a;cursor:pointer;touch-action:manipulation}
+.br-shoot{padding:16px 16px 22px}
+.br-shoot button{width:100%;font-size:24px;min-height:72px;background:#ff7a1a;box-shadow:0 6px 0 #0a0a0a}
+.br-shoot button:active{transform:translateY(5px);box-shadow:0 1px 0 #0a0a0a}
+.br-song{padding:16px 16px 0}.br-song iframe{border:0;width:100%;height:80px;border-radius:12px;display:block}
+.br-foot{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;padding:0 16px 16px;font-size:14px;color:#3a3a3a}
+.br-foot button{font:700 14px Inter,system-ui,sans-serif;background:none;border:0;text-decoration:underline;cursor:pointer;color:#0a0a0a;padding:8px 0}
+.br [hidden]{display:none!important}
+@media(max-width:760px){.br-btns{grid-template-columns:1fr 1fr}}@media(max-width:560px){.br-say{font-size:17px}}
+.brFall,.brFall path{opacity:0}.shower .brFall,.shower .brFall path{opacity:1;animation:brfall .35s linear infinite}
+@keyframes brfall{to{stroke-dashoffset:-23}}
+#brCurt{transform-origin:36px 0;transition:transform .4s}.shower #brCurt{transform:scaleX(5.9)}
+.bath #brDuck{animation:brbob .9s infinite alternate ease-in-out}.pooling #brSwim{animation:brbob .9s infinite alternate ease-in-out}
+@keyframes brbob{to{transform:translateY(-7px)}}
+.steam #brFog{opacity:1;animation:brfog 2.6s ease-out}@keyframes brfog{from{transform:translateY(40px);opacity:0}}
+.brWave{animation:brwave 3s infinite alternate ease-in-out}@keyframes brwave{to{transform:translateX(24px)}}
+.br-pick{display:grid;gap:10px;padding:16px 16px 0}.br-pick button{font-family:"Archivo Black",sans-serif;font-size:17px;min-height:52px;padding:10px;border:4px solid #0a0a0a;border-radius:12px;background:#ffd1dc;color:#0a0a0a;cursor:pointer;touch-action:manipulation}
+@media (prefers-reduced-motion:reduce){.brWave,.bath #brDuck,.pooling #brSwim{animation:none}}
+#brDoor{transition:transform .35s;transform-origin:72px 0}
+#brWater,#brSuds{opacity:0}.wash #brWater,.wash #brSuds{opacity:1}
+.wash #brHands{animation:brrub .22s infinite alternate}
+@keyframes brrub{from{transform:translateX(-5px)}to{transform:translateX(5px)}}
+.busy2 #brFeet{animation:brtap .5s infinite alternate}
+@keyframes brtap{to{transform:translateY(-4px)}}
+</style>
+<section class="br" id="bathroom" aria-label="Use the bathroom">
+  <div class="br-top"><h2>Use the bathroom</h2><div class="br-pts" id="brPts"><b id="brN">0</b>points</div></div>
+  <div class="br-stage" id="brStage">
+    <svg id="brRoom" viewBox="0 0 640 360" role="img" aria-label="A pink tiled bathroom with a stall and a sink">
+      <defs><pattern id="brT" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#ff9ec0"/><path d="M0 0H40M0 0V40" stroke="#ffc4d8" stroke-width="3"/></pattern><pattern id="brF" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#fff8ec"/><rect width="30" height="30" fill="#0e4a40"/><rect x="30" y="30" width="30" height="30" fill="#0e4a40"/></pattern></defs>
+      <rect x="-800" width="2240" height="300" fill="url(#brT)"/><rect x="-840" y="300" width="2320" height="64" fill="url(#brF)" stroke="#0a0a0a" stroke-width="4"/>
+      <g stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round">
+        <rect x="68" y="44" width="196" height="256" fill="#d9e8ee"/>
+        <path d="M130 170 h72 v42 h-72z M138 170 v-12 h56 v12" fill="#fff"/><ellipse cx="166" cy="222" rx="46" ry="13" fill="#fff"/><ellipse cx="166" cy="222" rx="30" ry="7" fill="#9fd3f0"/><path d="M121 226 q8 34 24 40 l-6 40 h54 l-6 -40 q16 -6 24 -40 q-45 20 -90 0z" fill="#fff"/>
+        <g id="brFeet" opacity="0"><g id="brPants" opacity="0"><path d="M128 276 h34 v26 h-34z M174 276 h34 v26 h-34z" fill="#3b5b9a"/></g><path d="M134 268 h20 v34 h-20z M182 268 h20 v34 h-20z" fill="#7b1fa2" id="brLegs"/><path d="M124 316 q0 -16 14 -16 h20 v16z M178 316 v-16 h20 q14 0 14 16z" fill="#0a0a0a"/></g>
+        <g id="brDoor"><rect x="72" y="62" width="188" height="192" fill="#1e8a75"/><rect x="92" y="82" width="148" height="152" fill="none" stroke="#0e4a40"/><circle cx="238" cy="160" r="7" fill="#e0b040"/></g>
+        <path d="M56 40 h16 v262 h-16z M260 40 h16 v262 h-16z" fill="#8a4632"/><rect x="48" y="30" width="236" height="16" fill="#e0b040"/>
+      </g>
+      <g><rect id="brSignB" x="106" y="6" width="120" height="30" rx="6" fill="#00a85e" stroke="#0a0a0a" stroke-width="3"/><text id="brSign" x="166" y="27" text-anchor="middle" style="font:15px 'Archivo Black',sans-serif" fill="#fff">VACANT</text></g>
+      <g stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round">
+        <path d="M382 176 V96 Q382 34 460 34 Q538 34 538 96 V176Z" fill="#d6eef6"/><path d="M410 140 l44 -70 M440 150 l30 -48" stroke="#fff" stroke-width="9" fill="none"/>
+        <path d="M350 206 h220 v20 h-220z" fill="#fff"/><path d="M364 226 h192 v76 h-192z" fill="#1238c9"/><path d="M460 226 v76" /><path d="M396 206 q4 -4 128 0 l-10 0 h-108z" fill="#9fd3f0"/>
+        <path d="M452 206 v-26 q0 -18 18 -18 h8 v14 h-8 q-4 0 -4 6 v24z" fill="#e0b040"/>
+        <rect x="532" y="170" width="24" height="36" rx="5" fill="#c6ff3d"/><path d="M544 170 v-10 h-12" fill="none"/>
+      </g>
+      <path id="brWater" d="M474 178 V206" stroke="#1e9be0" stroke-width="8" stroke-dasharray="9 4"/>
+      <g id="brHands" opacity="0" stroke="#0a0a0a" stroke-width="3.5"><path d="M438 200 q12 -18 36 -10 q8 6 -2 12 q-14 8 -34 6z M510 200 q-12 -18 -36 -10 q-8 6 2 12 q14 8 34 6z" fill="#fff8ec"/></g>
+      <g id="brSuds" fill="#fff" stroke="#0a0a0a" stroke-width="2.5"><circle cx="446" cy="180" r="9"/><circle cx="462" cy="168" r="6"/><circle cx="498" cy="176" r="10"/><circle cx="514" cy="162" r="5"/><circle cx="484" cy="158" r="7"/></g>
+      <g transform="translate(598,96)"><rect x="-22" y="0" width="44" height="60" rx="6" fill="#fff" stroke="#0a0a0a" stroke-width="4"/><path d="M-12 60 v44 l8 -6 8 6 8 -6 v-38z" fill="#fff" stroke="#0a0a0a" stroke-width="3"/></g>
+    </svg>
+    <svg id="brGym" viewBox="0 0 640 360" role="img" aria-label="A hoop over the towel bin. Stop the marker in the green to make the free throw." hidden>
+      <defs><pattern id="brT2" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#ff9ec0"/><path d="M0 0H40M0 0V40" stroke="#ffc4d8" stroke-width="3"/></pattern><pattern id="brF2" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#fff8ec"/><rect width="30" height="30" fill="#0e4a40"/><rect x="30" y="30" width="30" height="30" fill="#0e4a40"/></pattern></defs><rect x="-800" width="2240" height="300" fill="url(#brT2)"/><rect x="-840" y="300" width="2320" height="64" fill="url(#brF2)" stroke="#0a0a0a" stroke-width="4"/>
+      <g stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"><path d="M560 60 V300" stroke-width="12"/><rect x="528" y="40" width="16" height="104" fill="#fff"/><path d="M544 100 h16" stroke-width="8"/>
+      <path d="M462 206 h84 l-10 96 h-64z" fill="#fff6dc"/></g><text x="504" y="262" text-anchor="middle" style="font:15px 'Archivo Black',sans-serif" fill="#0a0a0a">TOWELS</text>
+      <path id="brNet" d="M470 128 l10 44 M488 128 l4 44 M504 128 v44 M520 128 l-4 44 M536 128 l-8 44 M476 146 h56 M480 162 h48" stroke="#fff" stroke-width="4" fill="none"/>
+      <g id="brBall"><circle r="19" fill="#ff7a1a" stroke="#0a0a0a" stroke-width="4"/><path d="M-19 0 H19 M0 -19 V19 M-13 -13 Q-3 0 -13 13 M13 -13 Q3 0 13 13" stroke="#0a0a0a" stroke-width="2.5" fill="none"/></g>
+      <path d="M466 128 H542" stroke="#c8102e" stroke-width="9" stroke-linecap="round"/>
+      <g><rect x="40" y="26" width="360" height="34" rx="8" fill="#ff2d55" stroke="#0a0a0a" stroke-width="4"/><rect id="brOk" x="190" y="28" width="60" height="30" fill="#22c55e"/><rect id="brMk" x="40" y="18" width="10" height="50" rx="4" fill="#0a0a0a"/></g>
+      <g id="brDots" transform="translate(48,92)"></g>
+    </svg>
+    <svg id="brSpa" viewBox="0 0 640 360" role="img" aria-label="A shower, a bathtub and a steam room" style="display:none">
+      <defs><pattern id="brT3" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#ff9ec0"/><path d="M0 0H40M0 0V40" stroke="#ffc4d8" stroke-width="3"/></pattern><pattern id="brF3" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#fff8ec"/><rect width="30" height="30" fill="#0e4a40"/><rect x="30" y="30" width="30" height="30" fill="#0e4a40"/></pattern></defs><rect x="-800" width="2240" height="300" fill="url(#brT3)"/><rect x="-840" y="300" width="2320" height="64" fill="url(#brF3)" stroke="#0a0a0a" stroke-width="4"/>
+      <g stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round">
+        <rect x="34" y="60" width="164" height="242" fill="#d6eef6"/><path d="M116 60 v-14 M84 80 h64 l-10 -22 h-44z" fill="#e0b040"/>
+        <g class="brFall" stroke="#1e9be0" stroke-width="4" stroke-dasharray="13 10"><path d="M62 92 l-6 190" stroke-dashoffset="16"/><path d="M78 92 l-6 190" stroke-dashoffset="9"/><path d="M94 92 l-6 190" stroke-dashoffset="2"/><path d="M110 92 l-6 190" stroke-dashoffset="18"/><path d="M126 92 l-6 190" stroke-dashoffset="11"/><path d="M142 92 l-6 190" stroke-dashoffset="4"/><path d="M158 92 l-6 190" stroke-dashoffset="20"/><path d="M174 92 l-6 190" stroke-dashoffset="13"/></g>
+        <g id="brShFeet" opacity="0"><path d="M84 314 q0 -16 14 -16 h12 v16z M124 314 v-16 h12 q14 0 14 16z" fill="#1e4dff"/><path d="M80 66 q36 -46 72 0 q-36 12 -72 0z" fill="#ffe45c"/></g>
+        <path id="brCurt" vector-effect="non-scaling-stroke" d="M36 76 h26 q6 100 -4 204 h-22z" fill="#c6ff3d"/><path d="M26 74 H206" stroke="#e0b040" stroke-width="8"/>
+        <g id="brTubCap" opacity="0"><path d="M256 194 q-4 -62 46 -62 q50 0 46 62z" fill="#ff7a1a"/><circle cx="286" cy="158" r="5" fill="#fff"/><circle cx="312" cy="150" r="5" fill="#fff"/><circle cx="326" cy="172" r="5" fill="#fff"/></g>
+        <g id="brBub" opacity="0" fill="#fff" stroke-width="3"><circle cx="248" cy="188" r="15"/><circle cx="274" cy="184" r="19"/><circle cx="306" cy="188" r="17"/><circle cx="336" cy="182" r="20"/><circle cx="366" cy="188" r="16"/><circle cx="352" cy="164" r="9"/><circle cx="262" cy="162" r="8"/></g>
+        <g id="brDuck" opacity="0"><path d="M386 196 q-22 -2 -18 -22 q10 8 18 2 q-6 -20 10 -20 q16 0 12 18 q10 18 -10 22z" fill="#ffe14a"/><path d="M408 168 h12 l-10 8z" fill="#ff7a1a"/></g>
+        <path d="M224 196 H424 q8 0 6 10 q-6 72 -54 72 H270 q-48 0 -54 -72 q0 -10 8 -10z" fill="#fff"/><path d="M262 278 l-8 26 M386 278 l8 26" stroke-width="10"/>
+        <rect x="462" y="42" width="156" height="260" fill="#8a4632"/><rect x="480" y="78" width="120" height="224" fill="#c98d4b"/><rect x="496" y="96" width="88" height="112" rx="8" fill="#dfe9ea"/>
+        <g id="brStmGuys" opacity="0" stroke="none" fill="#7f9196"><path d="M500 206 v-20 q0 -20 18 -20 q18 0 18 20 v20z M544 206 v-14 q0 -20 18 -20 q18 0 18 20 v14z"/><circle cx="518" cy="152" r="13"/><circle cx="562" cy="158" r="13"/></g>
+        <path d="M588 216 v34" stroke="#e0b040" stroke-width="8"/>
+      </g><text x="540" y="66" text-anchor="middle" style="font:18px 'Archivo Black',sans-serif" fill="#ffd166">STEAM</text>
+      <g id="brFog" opacity="0" fill="#fff"><circle cx="470" cy="288" r="26" opacity=".85"/><circle cx="510" cy="300" r="30" opacity=".85"/><circle cx="556" cy="292" r="28" opacity=".85"/><circle cx="604" cy="300" r="26" opacity=".85"/><circle cx="536" cy="252" r="20" opacity=".6"/><circle cx="580" cy="234" r="16" opacity=".5"/></g>
+    </svg>
+    <svg id="brPool" viewBox="0 0 640 360" role="img" aria-label="A swimming pool with a sign that says no running and swim trunks on a hook" style="display:none">
+      <defs><pattern id="brT4" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#ff9ec0"/><path d="M0 0H40M0 0V40" stroke="#ffc4d8" stroke-width="3"/></pattern><pattern id="brF4" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#fff8ec"/><rect width="30" height="30" fill="#0e4a40"/><rect x="30" y="30" width="30" height="30" fill="#0e4a40"/></pattern></defs><rect x="-800" width="2240" height="190" fill="url(#brT4)"/><rect x="-840" y="172" width="2320" height="26" fill="#fff8ec" stroke="#0a0a0a" stroke-width="4"/><rect x="-840" y="198" width="2320" height="166" fill="#35b6e6"/>
+      <g class="brWave" stroke="#bfeaf8" stroke-width="5" fill="none"><path d="M-760 232 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 "/><path d="M-790 276 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 "/><path d="M-770 322 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 q20 -12 40 0 t40 0 "/></g>
+      <g stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"><rect x="40" y="26" width="196" height="104" rx="8" fill="#fff"/>
+        <g transform="translate(-50,0)"><path d="M480 60 h110" stroke="#8a4632" stroke-width="12"/><path d="M534 60 v16" stroke="#e0b040" stroke-width="7"/>
+        <g id="brTrunk"><path d="M496 78 h78 l8 66 h-38 l-8 -30 l-10 30 h-38z" fill="#ff2d55"/><path d="M496 92 h79" /><path d="M514 108 l8 8 M556 108 l8 10 M508 128 l8 6 M560 130 l8 4" stroke="#ffe45c" stroke-width="5"/></g></g>
+        <path d="M596 260 v-108 q0 -16 -14 -16 M632 260 v-108 q0 -16 -14 -16 M596 214 h36 M596 240 h36" fill="none" stroke="#e0b040" stroke-width="7"/>
+        <g id="brSwim" opacity="0"><path d="M290 252 q-2 -48 34 -48 q36 0 34 48z" fill="#ff7a1a"/><path d="M290 236 h68" stroke-width="9"/><path d="M262 258 q62 -18 124 0" stroke="#fff" stroke-width="8" fill="none"/></g>
+        <g id="brSpl" opacity="0" fill="#bfeaf8"><path d="M250 250 q-40 -60 -14 -110 q14 50 34 60 q-6 -70 34 -120 q0 70 20 100 q14 -40 50 -86 q-8 60 6 90 q20 -10 40 -40 q4 60 -30 106z"/></g></g>
+      <text x="138" y="54" text-anchor="middle" style="font:16px 'Archivo Black',sans-serif" fill="#c8102e">POOL RULES</text><text x="138" y="77" text-anchor="middle" style="font:13px 'Archivo Black',sans-serif" fill="#0a0a0a">SHOWER FIRST</text><text x="138" y="97" text-anchor="middle" style="font:13px 'Archivo Black',sans-serif" fill="#0a0a0a">TRUNKS ON</text><text x="138" y="117" text-anchor="middle" style="font:13px 'Archivo Black',sans-serif" fill="#0a0a0a">NO CANNONBALLS</text>
+    </svg>
+  </div>
+  <p class="br-say" id="brSay" aria-live="polite">Stall's open. Go ahead, I'm not looking.</p>
+  <form class="br-ask" id="brAsk" hidden><label for="brQ" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Your question</label><input id="brQ" maxlength="140" autocomplete="off" placeholder="Ask me anything"><button type="submit">Ask</button></form>
+  <div class="br-pick" id="brPick" hidden></div>
+  <div class="br-song" id="brSong" hidden></div>
+  <div class="br-shoot" id="brShoot" hidden><button type="button" id="brFire">SHOOT</button></div>
+  <div class="br-btns" id="brBtns">
+    <button class="br-b" type="button" data-a="pee" style="background:#ffe45c">💧 Go pee<small>+1 point</small></button>
+    <button class="br-b" type="button" data-a="poo" style="background:#d8a062">💩 Take a dump<small>+2 points</small></button>
+    <button class="br-b" type="button" data-a="wash" style="background:#9fd3f0">🧼 Wash your hands<small>+5 points</small></button>
+    <button class="br-b" type="button" data-a="shower" style="background:#bfeaf8">🚿 Take a shower<small>+10 points</small></button>
+    <button class="br-b" type="button" data-a="steam" style="background:#e5e7eb">♨️ Steam room<small>+10 points</small></button>
+    <button class="br-b" type="button" data-a="bath" style="background:#ffd1dc">🛁 Take a bath<small>+15 points</small></button>
+    <button class="br-b" type="button" data-a="trunks" style="background:#ff8fa3">🩳 Borrow trunks<small>costs 5 points</small></button>
+    <button class="br-b" type="button" data-a="pool" style="background:#5fd0f5">🏊 Ask for the pool<small>+25 points</small></button>
+    <button class="br-b" type="button" data-a="half" style="background:#ffd166">🎂 Whose half-birthday?<small>+10 points</small></button>
+    <button class="br-b" type="button" data-a="ask" style="background:#c4b1ff">❓ Ask a question<small>+10 points</small></button>
+    <button class="br-b" type="button" data-a="song" style="background:#c6ff3d">🎵 Ask for a song<small>+10 points</small></button>
+    <button class="br-b" type="button" data-a="hoop" style="background:#ff7a1a">🏀 Shoot 10 free throws<small>costs 10 points</small></button>
+  </div>
+  <div class="br-foot"><span id="brBest">Best trip to the line: none yet</span><span><button type="button" id="brShare" hidden>Send my score to a friend</button> &nbsp; <button type="button" id="brMute" aria-pressed="false">Sound: on</button></span></div>
+</section>
+<script>
+(function(){
+var SONGS={{ (resources.Get "music/bathroom.json" | transform.Unmarshal) | jsonify | safeJS }};
+{{ $h := slice }}{{ range first 60 (where site.RegularPages "Section" "half-birthdays").ByDate.Reverse }}{{ if and .Params.player .Params.age }}{{ $h = $h | append (dict "d" (.Date.Format "2006-01-02") "n" .Params.player "a" .Params.age "u" .RelPermalink "w" (in .Title "would be")) }}{{ end }}{{ end }}
+var HB={{ $h | jsonify | safeJS }};
+var $=function(i){return document.getElementById(i)},K="bbBathroom",now=Date.now;
+var S={p:0,best:-1,mute:0,t:0,pee:0,poo:0,dirty:0,ask:0,song:0,shower:0,steam:0,bath:0,pool:0,trunks:0,hbd:0};
+try{var o=JSON.parse(localStorage.getItem(K)||"{}");for(var k in S)if(typeof o[k]==="number"&&isFinite(o[k]))S[k]=o[k]}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+var busy=false,mode="room";
+function fresh(){if(S.t&&now()-S.t>45*6e4){S.t=0;S.pee=S.poo=S.dirty=S.ask=S.song=S.shower=S.steam=S.bath=S.pool=S.trunks=0}}
+function mins(){return Math.max(1,Math.ceil((45*6e4-(now()-S.t))/6e4))}
+function start(){if(!S.t)S.t=now()}
+function draw(){$("brN").textContent=S.p;$("brPts").lastChild.textContent=S.p===1?"point":"points";$("brMute").textContent="Sound: "+(S.mute?"off":"on");$("brMute").setAttribute("aria-pressed",S.mute?"true":"false");
+ $("brBest").textContent=S.best<0?"Best trip to the line: none yet":"Best trip to the line: "+S.best+"-of-10";$("brShare").hidden=S.best<0}
+function add(n){S.p+=n;save();draw();var e=$("brPts");e.classList.remove("up");void e.offsetWidth;e.classList.add("up")}
+function say(t){$("brSay").textContent=t}
+function link(t,h){var a=document.createElement("a");a.href=h;a.textContent=t;$("brSay").appendChild(document.createTextNode(" "));$("brSay").appendChild(a)}
+function lock(b){busy=b;[].forEach.call(document.querySelectorAll(".br-b"),function(x){x.disabled=b})}
+/* sounds, all made on the spot */
+var ac;function A(){if(S.mute)return null;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();return ac}catch(e){return null}}
+function noise(d,f0,f1,v,q,w){var c=A();if(!c)return;w=c.currentTime+(w||0);var n=c.sampleRate*d|0,b=c.createBuffer(1,n,c.sampleRate),a=b.getChannelData(0);for(var i=0;i<n;i++)a[i]=Math.random()*2-1;var s=c.createBufferSource();s.buffer=b;var f=c.createBiquadFilter();f.type="bandpass";f.Q.value=q||1;f.frequency.setValueAtTime(f0,w);f.frequency.exponentialRampToValueAtTime(f1,w+d);var g=c.createGain();g.gain.setValueAtTime(.0001,w);g.gain.exponentialRampToValueAtTime(v,w+Math.min(.12,d/4));g.gain.exponentialRampToValueAtTime(.0001,w+d);s.connect(f);f.connect(g);g.connect(c.destination);s.start(w)}
+function tone(f0,f1,d,v,w,ty){var c=A();if(!c)return;w=c.currentTime+(w||0);var o=c.createOscillator(),g=c.createGain();o.type=ty||"sine";o.frequency.setValueAtTime(f0,w);o.frequency.exponentialRampToValueAtTime(f1,w+d);g.gain.setValueAtTime(v,w);g.gain.exponentialRampToValueAtTime(.0001,w+d);o.connect(g);g.connect(c.destination);o.start(w);o.stop(w+d)}
+function flush(){noise(2.2,1400,180,.35,.7);tone(160,60,1.4,.08,.7)}
+function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function scene(id){["brRoom","brGym","brSpa","brPool"].forEach(function(x){$(x).removeAttribute("hidden");$(x).style.display=x===id?"":"none"})}
+function room(id){mode="room";cancelAnimationFrame(raf);scene(id||"brRoom");$("brTrunk").setAttribute("opacity",S.trunks?0:1);$("brShoot").hidden=true;var r=$("bathroom").getBoundingClientRect().top;if(r<-70)$("bathroom").scrollIntoView({behavior:"smooth"})}
+function shut(){$("brAsk").hidden=true;$("brSong").hidden=true;$("brSong").textContent="";$("brPick").hidden=true;$("brPick").textContent=""}
+function sign(t,c){$("brSign").textContent=t;$("brSignB").setAttribute("fill",c)}
+async function go(two){
+ lock(true);sign("OCCUPIED","#c8102e");$("brFeet").setAttribute("opacity",1);$("brPants").setAttribute("opacity",two?1:0);$("brLegs").setAttribute("opacity",two?0:1);
+ if(two){$("brStage").classList.add("busy2");say("Take your time. I've got mints.");await wait(1500);tone(420,140,.18,.3);noise(.25,700,300,.25);await wait(700);tone(380,130,.18,.25);await wait(700)}
+ else{say("…");noise(1.9,2600,2200,.12,2);await wait(2100)}
+ flush();await wait(1300);$("brStage").classList.remove("busy2");$("brFeet").setAttribute("opacity",0);sign("VACANT","#00a85e");
+ start();S.dirty=1;add(two?2:1);lock(false)}
+function op(ids,v){ids.forEach(function(i){$(i).setAttribute("opacity",v)})}
+async function soak(k,cls,ids,line,ms,pts,end){S[k]=1;start();save();lock(true);say(line);var st=$("brStage").classList;st.add(cls);op(ids,1);await wait(ms);st.remove(cls);op(ids,0);add(pts);lock(false);say(end)}
+function ymd(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function todays(){var t=ymd(new Date());return HB.filter(function(x){return x.d===t})}
+function list(a){a.forEach(function(x){link(x.n+", "+x.a,x.u);$("brSay").appendChild(document.createTextNode("."))})}
+function mix(a){a=a.slice();for(var i=a.length;i>1;){var j=Math.random()*i--|0,t=a[i];a[i]=a[j];a[j]=t}return a}
+var ACT={
+ shower:function(){if(S.shower)return say("You're clean. Any more and you'll prune.");noise(3,4200,3600,.16,.6);soak("shower","shower",["brShFeet"],"Hot's on the left. The other left.",3000,10,"Ten points. You smell like a hotel.")},
+ steam:function(){if(S.steam)return say("You've had your steam. Drink some water. Come back in "+mins()+" minutes.");noise(2.6,6000,5200,.12,.5);soak("steam","steam",["brStmGuys"],"Two guys in there already. Nobody's going to talk to you. That's the best part.",3200,10,"Ten points. Those two have been in there since lunch. I should check on them.")},
+ bath:function(){if(S.bath)return say("Two baths? In "+mins()+" minutes, maybe. The duck needs a break.");[0,.4,.8,1.3,1.7,2.2].forEach(function(w,i){tone(260+i*30,520+i*30,.12,.12,w)});noise(2.4,900,1300,.1,1);soak("bath","bath",["brTubCap","brBub","brDuck"],"I ran it warm. That's my duck. You can borrow the duck.",3400,15,"Fifteen points. Nobody takes a bath anymore. I'm proud of you.")},
+ trunks:function(){if(S.trunks)return say("You're already wearing them. Look down.");if(S.p<5)return say("Five points to borrow my trunks. It's not about the money. It's about getting them back.");start();S.trunks=1;add(-5);$("brTrunk").setAttribute("opacity",0);say("They're my good ones. Tie the string.")},
+ pool:async function(){if(S.pool)return say("Pool's closed for "+mins()+" minutes. I'm looking for something in the filter.");if(!S.shower)return say("Shower first. There's a sign.");if(!S.trunks)return say("Not in those. Borrow my trunks. Five points.");
+  lock(true);say("No cannonballs.");await wait(1100);op(["brSpl"],1);noise(1.1,900,300,.4,.5);await wait(650);op(["brSpl"],0);soak("pool","pooling",["brSwim"],"…There's a sign.",2600,25,"Twenty-five points. Keep the trunks on until you're home.")},
+ half:function(){var t=todays(),y=ymd(new Date());if(!t.length){say("Nobody's in my book for today yet. Last ones I wrote down:");return list(HB.filter(function(x){return x.d===HB[0].d}))}
+  if(S.hbd===+y.replace(/-/g,"")){say("You already got your points. Today's half-birthdays:");return list(t)}
+  var a=t[Math.random()*t.length|0],o=mix(HB.filter(function(x){return x.d!==y&&x.a!==a.a})).slice(0,2);
+  say("Somebody in my book "+(a.w?"would be ":"is ")+a.a+" today. Who is it?");
+  mix([a].concat(o)).forEach(function(x){var b=document.createElement("button");b.type="button";b.textContent=x.n;b.addEventListener("click",function(){$("brPick").hidden=true;S.hbd=+y.replace(/-/g,"");if(x===a){tone(520,780,.18,.15);add(10);say("That's right. Ten points. Everybody in the book today:")}else{save();say("No. "+x.n+" was another day. It's "+a.n+". Everybody in the book today:")}list(t)});$("brPick").appendChild(b)});$("brPick").hidden=false},
+ pee:async function(){if(S.pee>=2)return say("Three times? Now you're just copying me. Give it "+mins()+" minutes.");S.pee++;await go(false);
+  say(S.pee===2?"It's okay. I have to go every 45 minutes on average, and I wish I was joking.":"One point. Sink's right there. I'm just saying.")},
+ poo:async function(){if(S.poo)return say("Again? Give it "+mins()+" minutes. Give me "+mins()+" minutes.");S.poo=1;await go(true);say("Two points for a number two. I don't make the rules. Actually, I do. Wash your hands.")},
+ wash:async function(){if(!S.dirty)return say("They're already clean. I respect it, but I can't pay you for it.");lock(true);say("Soap. Between the fingers. There you go.");$("brStage").classList.add("wash");$("brHands").setAttribute("opacity",1);noise(2.4,3200,2600,.14,.8);await wait(2500);$("brStage").classList.remove("wash");$("brHands").setAttribute("opacity",0);S.dirty=0;add(5);lock(false);
+  say(["Five points. You'd be surprised how many people get zero.","Five points. Here's a towel. Don't fold it, that's my thing.","Five points. That's how you get invited back."][Math.random()*3|0])},
+ ask:function(){$("brAsk").hidden=false;say("Go ahead. I know a little about towels, music, free throws and what's on tonight.");$("brQ").focus({preventScroll:true})},
+ song:function(){var s=SONGS[Math.random()*SONGS.length|0],pay=S.song<3;start();S.song++;if(pay)add(10);else save();say((pay?["Coming right up. ","I was hoping you'd ask. ","This one's good in here. It's the tile. "][Math.random()*3|0]:"No more points for songs, but I'm not turning it off. ")+s[2]+", “"+s[1]+".”");link("More "+s[2],"/"+s[3]+"/");
+  var f=document.createElement("iframe");f.src="https://open.spotify.com/embed/track/"+s[0];f.allow="encrypted-media; autoplay; clipboard-write";f.title=s[1]+" by "+s[2];$("brSong").appendChild(f);$("brSong").hidden=false},
+ hoop:function(){if(S.dirty)return say("Not with those hands. That's my basketball.");if(S.p<10)return say("Ten points for ten shots. You're "+(10-S.p)+" short. Use the bathroom, take a shower, ask me something.");add(-10);game()}
+};
+[].forEach.call(document.querySelectorAll(".br-b"),function(b){b.addEventListener("click",function(){if(busy)return;fresh();shut();room({shower:"brSpa",steam:"brSpa",bath:"brSpa",pool:"brPool",trunks:"brPool"}[b.dataset.a]);ACT[b.dataset.a]()})});
+/* questions: answers are written ahead of time, nothing typed here is sent anywhere */
+var QA=[
+[/\b(suicid\w*|kill myself|hurt myself|want to die|self.?harm|end my life)\b/i,"That's bigger than this bathroom, and I'm glad you said it. Please talk to someone right now. In the U.S. you can call or text 988, any time.","Get help now","https://988lifeline.org/"],
+[/half.?birthday|birthday/i,"",0,0,1],
+[/free.?throw|foul|\bline\b/i,"Bend your knees, same routine every time, and nobody's watching but me. I write down every good night at the line.","Free throw reports","/free-throws/"],
+[/watch|\btv\b|channel|prime|espn|tonight|what.?s on|game/i,"I've got nine TVs back there and somebody always has the remote. Here's where everything's on.","Where to watch","/watch/"],
+[/baseball|mlb|cardinals|yankees|mets/i,"No MLB right now, but there's plenty of baseball. It's always summer somewhere.","Winter baseball","https://classicbaseball.world/"],
+[/knicks|nets|nba|basketball|hoop|lebron|curry|wemby/i,"I've got a board for that. You describe a guy, and we figure out who he is.","NBA Guess Who","/hoops/"],
+[/music|song|band|album|artist|sing|playlist/i,"Only about 2% of it's any good, and I keep it in here. Hit the song button, I'll put something on.","All the music","/tunes/"],
+[/money|tip|dollar|cash|rich|venmo|pay/i,"The last thing I need is more money. The jar's right there, though."],
+[/how often|how many times|pee|bladder|urinat/i,"Every 45 minutes on average. I've got a chart."],
+[/poop|dump|number two|\bshit|constipat/i,"Courtesy flush. That's all I ask. Everything else is between you and lunch."],
+[/pool|swim|trunks|steam|shower|bath\b/i,"All open. Shower before the pool. If you forgot your trunks, I have trunks."],
+[/who are you|your name|what are you|real person|\bai\b|robot/i,"I'm the attendant. My answers are written on the back of a towel, so if I sound like I didn't hear you, I didn't."],
+[/towel|fold|linen/i,"Thirds, then in half. If you do it in quarters, I'll know."],
+[/soap|wash|clean|germ/i,"Twenty seconds. That's most of a chorus."],
+[/cologne|smell|stink|spray/i,"One spray. Walk into it. If they can smell you from the hallway, you've gone too far."],
+[/mint|gum|candy|snack|food|eat|hungry/i,"Mints are by the sink. Take one. I counted them."],
+[/girlfriend|boyfriend|wife|husband|date|love|marry/i,"Wash your hands, check your teeth, listen more than you talk. That's all I've got."],
+[/job|work|boss|quit|career/i,"I make money when I sit. I sit down when I pee. It's a good system."],
+[/movie|film|netflix/i,"Mob movies are on TV seven. I've seen them all. I'll still stop and watch."],
+[/sleep|tired|bed|nap/i,"There's a bed in the command center. It's mine."],
+[/joke|funny|laugh/i,"You just asked a bathroom attendant a question for points. I think we're both doing fine."],
+[/meaning of life|god|why are we here/i,"Hold the door for people. Leave the place cleaner than you found it. That covers most of it."],
+[/hello|^hi\b|hey|good evening|how are you/i,"Evening. I'm good. I'll be better in about a minute, if you'll excuse me."],
+[/thank/i,"Don't mention it. Really. We don't talk about what happens in here."]];
+var DEF=["Good question. Let me think about it while I pee.","I've been asked that before, and I walked out then too.","You'd have to ask upstairs. I just do towels.","Yes. Wait. No. What did you say?","I know the answer, but there's somebody in stall two."],di=Math.random()*5|0;
+$("brAsk").addEventListener("submit",function(e){e.preventDefault();var q=$("brQ").value.trim();if(!q){$("brQ").focus();return}var h=QA.find(function(x){return x[0].test(q)}),serious=h===QA[0],pay=S.ask<3&&!serious;
+ if(!serious){start();S.ask++;if(pay)add(10);else save()}
+ if(h&&h[4]){var t=todays();say(t.length?"Let me check the book. Today:":"Nobody's in the book for today yet. Last ones I wrote down:");list(t.length?t:HB.filter(function(x){return x.d===HB[0].d}))}else say(h?h[1]:DEF[di++%DEF.length]);if(h&&h[2])link(h[2],h[3]);if(!h)link("Email the real one","mailto:bigbanonos@gmail.com?subject="+encodeURIComponent("Question for the bathroom attendant")+"&body="+encodeURIComponent(q));
+ if(!pay&&!serious)$("brSay").appendChild(document.createTextNode(" (That's all the question points for now.)"));$("brQ").value="";});
+/* free throws */
+var raf=0,shots=[],pos=0,t0=0,live=false,W=360,X0=40;
+var SPD=[1.05,1.15,1.25,1.35,1.45,1.55,1.65,1.8,1.95,2.15];
+function ball(x,y,r){$("brBall").setAttribute("transform","translate("+x+","+y+") rotate("+(r||0)+")")}
+function dots(){var g=$("brDots"),h="";for(var i=0;i<10;i++){var s=shots[i];h+='<circle cx="'+(i*36+14)+'" cy="0" r="12" fill="'+(s===1?"#22c55e":s===0?"#ff2d55":"#fff")+'" stroke="#0a0a0a" stroke-width="3.5"/>'}g.innerHTML=h}
+function half(){return Math.max(20,34-shots.length*1.4)}
+function next(){var h=half();$("brOk").setAttribute("x",X0+W/2-h);$("brOk").setAttribute("width",h*2);ball(120,250);live=true;$("brFire").disabled=false;t0=performance.now()-Math.random()*900;tick()}
+function tick(){if(!live)return;var t=(performance.now()-t0)/1000*SPD[shots.length],u=t%2;pos=u<1?u:2-u;$("brMk").setAttribute("x",X0+pos*(W-10));raf=requestAnimationFrame(tick)}
+function game(){mode="gym";shots=[];scene("brGym");$("brShoot").hidden=false;$("brBtns").hidden=true;dots();say("Ten shots. Hit SHOOT when the marker's in the green. It gets faster. So does life.");next()}
+function fly(ok,off){return new Promise(function(res){var s=performance.now(),D=750,ex=504+(ok?0:off>0?46:-44),ey=ok?128:118;tone(200,120,.08,.15);
+ (function f(n){var u=Math.min(1,(n-s)/D),x=120+(ex-120)*u,y=250+(ey-250)*u-4*105*u*(1-u);ball(x,y,u*400);if(u<1)return requestAnimationFrame(f);
+  if(ok){noise(.35,5200,2400,.3,.8);$("brNet").setAttribute("transform","translate(0,6)")}else tone(330,210,.22,.25,0,"triangle");
+  var s2=performance.now();(function d(m){var v=Math.min(1,(m-s2)/480);if(ok)ball(504,128+84*v,400+v*90);else ball(ex+(off>0?-1:-1)*150*v,ey-190*v*(1-v)+165*v*v,400-v*500);if(v<1)return requestAnimationFrame(d);$("brNet").removeAttribute("transform");res()})(s2)})(s)})}
+$("brFire").addEventListener("click",async function(){if(!live)return;live=false;cancelAnimationFrame(raf);$("brFire").disabled=true;
+ var off=(X0+pos*(W-10)+5)-(X0+W/2),ok=Math.abs(off)<=half();await fly(ok,off);shots.push(ok?1:0);dots();var m=shots.reduce(function(a,b){return a+b},0);
+ if(shots.length<10){say(ok?["Good.","Wet.","All net. All tile.","That's one for the book."][Math.random()*4|0]+" "+m+"-for-"+shots.length+".":(off>0?"Long. ":"Short. ")+m+"-for-"+shots.length+". The towels are fine.");next()}else done(m)});
+function done(m){$("brBtns").hidden=false;$("brShoot").hidden=true;if(m>S.best)S.best=m;save();draw();
+ var r=m===10?"ROYAL FLUSH. 10-of-10. I've never seen that in here.":m===9?"Courtesy flush. 9-of-10. One miss, very polite.":m>=7?m+"-of-10. Regular. Regular is good.":m>=5?m+"-of-10. Clogged. I'll get the plunger.":m>0?m+"-of-10. That's a bathroom emergency.":"0-of-10. Out of order. I'll hang the sign.";
+ if(m===10)flush();say(r+" Another 10 points gets you another 10 shots.")}
+$("brMute").addEventListener("click",function(){S.mute=S.mute?0:1;save();draw()});
+$("brShare").addEventListener("click",function(){var t="I shot "+S.best+"-of-10 from the line in BigBanonos' bathroom.",u="https://bigbanonos.com/#bathroom";if(navigator.share)navigator.share({text:t,url:u}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(t+" "+u).then(function(){say("Copied. Paste it to somebody who can't shoot.")},function(){say(t+" "+u)});else say(t+" "+u)});
+fresh();scene("brRoom");draw();
+if(S.p)say("Welcome back. "+S.p+" point"+(S.p===1?"":"s")+" on your tab.");
+})();
+</script>
