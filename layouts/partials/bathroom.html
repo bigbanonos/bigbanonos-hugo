@@ -26,7 +26,7 @@
 .br-shoot button:active{transform:translateY(5px);box-shadow:0 1px 0 #0a0a0a}
 .br-song{padding:16px 16px 0}.br-song iframe{border:0;width:100%;height:80px;border-radius:12px;display:block}
 .br-back{display:block;margin:0 16px 16px;padding:13px;border:4px solid #0a0a0a;border-radius:14px;background:#0a0a0a;color:#c6ff3d;text-align:center;font-family:"Archivo Black",sans-serif;font-size:16px;text-decoration:none}.br-foot{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;padding:0 16px 16px;font-size:14px;color:#3a3a3a}
-.br-foot button{font:700 14px Inter,system-ui,sans-serif;background:none;border:0;text-decoration:underline;cursor:pointer;color:#0a0a0a;padding:8px 0}
+.br-wide{grid-column:1/-1}.br-foot button{font:700 14px Inter,system-ui,sans-serif;background:none;border:0;text-decoration:underline;cursor:pointer;color:#0a0a0a;padding:8px 0}
 .br [hidden]{display:none!important}
 @media(max-width:760px){.br-btns{grid-template-columns:1fr 1fr}}@media(max-width:560px){.br-say{font-size:17px}}
 .brFall,.brFall path{opacity:0}.shower .brFall,.shower .brFall path{opacity:1;animation:brfall .35s linear infinite}
@@ -78,7 +78,7 @@
       <g id="brBall"><circle r="19" fill="#ff7a1a" stroke="#0a0a0a" stroke-width="4"/><path d="M-19 0 H19 M0 -19 V19 M-13 -13 Q-3 0 -13 13 M13 -13 Q3 0 13 13" stroke="#0a0a0a" stroke-width="2.5" fill="none"/></g>
       <path d="M466 128 H542" stroke="#c8102e" stroke-width="9" stroke-linecap="round"/>
       <g><rect x="40" y="26" width="360" height="34" rx="8" fill="#ff2d55" stroke="#0a0a0a" stroke-width="4"/><rect id="brOk" x="190" y="28" width="60" height="30" fill="#22c55e"/><rect id="brMk" x="40" y="18" width="10" height="50" rx="4" fill="#0a0a0a"/></g>
-      <g id="brDots" transform="translate(48,92)"></g>
+      <g id="brDots" transform="translate(48,92)"></g><g id="brClk" style="display:none"><rect x="40" y="76" width="206" height="48" rx="8" fill="#0a0a0a"/><text id="brClkT" x="143" y="110" text-anchor="middle" style="font:26px 'Archivo Black',sans-serif" fill="#c6ff3d">60</text></g>
     </svg>
     <svg id="brSpa" viewBox="0 0 640 360" role="img" aria-label="A shower, a bathtub and a steam room" style="display:none">
       <defs><pattern id="brT3" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#ff9ec0"/><path d="M0 0H40M0 0V40" stroke="#ffc4d8" stroke-width="3"/></pattern><pattern id="brF3" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#fff8ec"/><rect width="30" height="30" fill="#0e4a40"/><rect x="30" y="30" width="30" height="30" fill="#0e4a40"/></pattern></defs><rect x="-800" width="2240" height="300" fill="url(#brT3)"/><rect x="-840" y="300" width="2320" height="64" fill="url(#brF3)" stroke="#0a0a0a" stroke-width="4"/>
@@ -127,6 +127,7 @@
     <button class="br-b" type="button" data-a="ask" style="background:#c4b1ff">❓ Ask a question<small>+10 points</small></button>
     <button class="br-b" type="button" data-a="song" style="background:#c6ff3d">🎵 Ask for a song<small>+10 points</small></button>
     <button class="br-b" type="button" data-a="hoop" style="background:#ff7a1a">🏀 Shoot 10 free throws<small>costs 10 points</small></button>
+    <button class="br-b br-wide" type="button" data-a="clock" style="background:#0a0a0a;color:#c6ff3d">⏱️ 60-second shootout<small>costs 25 points</small></button>
   </div>
   <a class="br-back" href="#scene" data-peekto="cmd">👀 Back to the command center</a>
   <div class="br-foot"><span id="brBest">Best trip to the line: none yet</span><span><button type="button" id="brShare" hidden>Send my score to a friend</button> &nbsp; <button type="button" id="brMute" aria-pressed="false">Sound: on</button></span></div>
@@ -137,7 +138,7 @@ var SONGS={{ (resources.Get "music/bathroom.json" | transform.Unmarshal) | jsoni
 {{ $h := slice }}{{ range first 60 (where site.RegularPages "Section" "half-birthdays").ByDate.Reverse }}{{ if and .Params.player .Params.age }}{{ $h = $h | append (dict "d" (.Date.Format "2006-01-02") "n" .Params.player "a" .Params.age "u" .RelPermalink "w" (in .Title "would be")) }}{{ end }}{{ end }}
 var HB={{ $h | jsonify | safeJS }};
 var $=function(i){return document.getElementById(i)},K="bbBathroom",now=Date.now;
-var S={p:0,best:-1,mute:0,t:0,pee:0,poo:0,dirty:0,ask:0,song:0,shower:0,steam:0,bath:0,pool:0,trunks:0,hbd:0};
+var S={p:0,best:-1,mute:0,t:0,pee:0,poo:0,dirty:0,ask:0,song:0,shower:0,steam:0,bath:0,pool:0,trunks:0,hbd:0,rush:0};
 try{var o=JSON.parse(localStorage.getItem(K)||"{}");for(var k in S)if(typeof o[k]==="number"&&isFinite(o[k]))S[k]=o[k]}catch(e){}
 function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
 var busy=false,mode="room";
@@ -145,7 +146,7 @@ function fresh(){if(S.t&&now()-S.t>45*6e4){S.t=0;S.pee=S.poo=S.dirty=S.ask=S.son
 function mins(){return Math.max(1,Math.ceil((45*6e4-(now()-S.t))/6e4))}
 function start(){if(!S.t)S.t=now()}
 function draw(){$("brN").textContent=S.p;$("brPts").lastChild.textContent=S.p===1?"point":"points";$("brMute").textContent="Sound: "+(S.mute?"off":"on");$("brMute").setAttribute("aria-pressed",S.mute?"true":"false");
- $("brBest").textContent=S.best<0?"Best trip to the line: none yet":"Best trip to the line: "+S.best+"-of-10";$("brShare").hidden=S.best<0}
+ $("brBest").textContent=S.best<0?"Best trip to the line: none yet":"Best trip to the line: "+S.best+"-of-10";if(S.rush)$("brBest").textContent+=" · Shootout: "+S.rush+" makes";$("brShare").hidden=S.best<0&&!S.rush}
 function add(n){S.p+=n;save();draw();var e=$("brPts");e.classList.remove("up");void e.offsetWidth;e.classList.add("up")}
 function say(t){$("brSay").textContent=t}
 function link(t,h){var a=document.createElement("a");a.href=h;a.textContent=t;$("brSay").appendChild(document.createTextNode(" "));$("brSay").appendChild(a)}
@@ -157,7 +158,7 @@ function tone(f0,f1,d,v,w,ty){var c=A();if(!c)return;w=c.currentTime+(w||0);var 
 function flush(){noise(2.2,1400,180,.35,.7);tone(160,60,1.4,.08,.7)}
 function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
 function scene(id){["brRoom","brGym","brSpa","brPool"].forEach(function(x){$(x).removeAttribute("hidden");$(x).style.display=x===id?"":"none"})}
-function room(id){mode="room";cancelAnimationFrame(raf);scene(id||"brRoom");$("brTrunk").setAttribute("opacity",S.trunks?0:1);$("brShoot").hidden=true;var r=$("bathroom").getBoundingClientRect().top;if(r<-70)$("bathroom").scrollIntoView({behavior:"smooth"})}
+function room(id){mode="room";clearInterval(clk);live=false;cancelAnimationFrame(raf);scene(id||"brRoom");$("brTrunk").setAttribute("opacity",S.trunks?0:1);$("brShoot").hidden=true;var r=$("bathroom").getBoundingClientRect().top;if(r<-70)$("bathroom").scrollIntoView({behavior:"smooth"})}
 function shut(){$("brAsk").hidden=true;$("brSong").hidden=true;$("brSong").textContent="";$("brPick").hidden=true;$("brPick").textContent=""}
 function sign(t,c){$("brSign").textContent=t;$("brSignB").setAttribute("fill",c)}
 async function go(two){
@@ -172,7 +173,9 @@ function ymd(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+
 function todays(){var t=ymd(new Date());return HB.filter(function(x){return x.d===t})}
 function list(a){a.forEach(function(x){link(x.n+", "+x.a,x.u);$("brSay").appendChild(document.createTextNode("."))})}
 function mix(a){a=a.slice();for(var i=a.length;i>1;){var j=Math.random()*i--|0,t=a[i];a[i]=a[j];a[j]=t}return a}
+var timed=0,endAt=0,clk=0;
 var ACT={
+ clock:function(){if(S.dirty)return say("Not with those hands. That's my basketball.");if(S.p<25)return say("Twenty-five points for sixty seconds. You're "+(25-S.p)+" short.");timed=1;add(-25);game()},
  shower:function(){if(S.shower)return say("You're clean. Any more and you'll prune.");noise(3,4200,3600,.16,.6);soak("shower","shower",["brShFeet"],"Hot's on the left. The other left.",3000,10,"Ten points. You smell like a hotel.")},
  steam:function(){if(S.steam)return say("You've had your steam. Drink some water. Come back in "+mins()+" minutes.");noise(2.6,6000,5200,.12,.5);soak("steam","steam",["brStmGuys"],"Two guys in there already. Nobody's going to talk to you. That's the best part.",3200,10,"Ten points. Those two have been in there since lunch. I should check on them.")},
  bath:function(){if(S.bath)return say("Two baths? In "+mins()+" minutes, maybe. The duck needs a break.");[0,.4,.8,1.3,1.7,2.2].forEach(function(w,i){tone(260+i*30,520+i*30,.12,.12,w)});noise(2.4,900,1300,.1,1);soak("bath","bath",["brTubCap","brBub","brDuck"],"I ran it warm. That's my duck. You can borrow the duck.",3400,15,"Fifteen points. Nobody takes a bath anymore. I'm proud of you.")},
@@ -192,7 +195,7 @@ var ACT={
  ask:function(){$("brAsk").hidden=false;say("Go ahead. I know a little about towels, music, free throws and what's on tonight.");$("brQ").focus({preventScroll:true})},
  song:function(){var s=SONGS[Math.random()*SONGS.length|0],pay=S.song<3;start();S.song++;if(pay)add(10);else save();say((pay?["Coming right up. ","I was hoping you'd ask. ","This one's good in here. It's the tile. "][Math.random()*3|0]:"No more points for songs, but I'm not turning it off. ")+s[2]+", “"+s[1]+".”");link("More "+s[2],"/"+s[3]+"/");
   var f=document.createElement("iframe");f.src="https://open.spotify.com/embed/track/"+s[0];f.allow="encrypted-media; autoplay; clipboard-write";f.title=s[1]+" by "+s[2];$("brSong").appendChild(f);$("brSong").hidden=false},
- hoop:function(){if(S.dirty)return say("Not with those hands. That's my basketball.");if(S.p<10)return say("Ten points for ten shots. You're "+(10-S.p)+" short. Use the bathroom, take a shower, ask me something.");add(-10);game()}
+ hoop:function(){if(S.dirty)return say("Not with those hands. That's my basketball.");timed=0;if(S.p<10)return say("Ten points for ten shots. You're "+(10-S.p)+" short. Use the bathroom, take a shower, ask me something.");add(-10);game()}
 };
 [].forEach.call(document.querySelectorAll(".br-b"),function(b){b.addEventListener("click",function(){if(busy)return;fresh();shut();room({shower:"brSpa",steam:"brSpa",bath:"brSpa",pool:"brPool",trunks:"brPool"}[b.dataset.a]);ACT[b.dataset.a]()})});
 /* questions: answers are written ahead of time, nothing typed here is sent anywhere */
@@ -231,22 +234,28 @@ var raf=0,shots=[],pos=0,t0=0,live=false,W=360,X0=40;
 var SPD=[1.05,1.15,1.25,1.35,1.45,1.55,1.65,1.8,1.95,2.15];
 function ball(x,y,r){$("brBall").setAttribute("transform","translate("+x+","+y+") rotate("+(r||0)+")")}
 function dots(){var g=$("brDots"),h="";for(var i=0;i<10;i++){var s=shots[i];h+='<circle cx="'+(i*36+14)+'" cy="0" r="12" fill="'+(s===1?"#22c55e":s===0?"#ff2d55":"#fff")+'" stroke="#0a0a0a" stroke-width="3.5"/>'}g.innerHTML=h}
-function half(){return Math.max(20,34-shots.length*1.4)}
+function half(){return timed?28:Math.max(20,34-shots.length*1.4)}
 function next(){var h=half();$("brOk").setAttribute("x",X0+W/2-h);$("brOk").setAttribute("width",h*2);ball(120,250);live=true;$("brFire").disabled=false;t0=performance.now()-Math.random()*900;tick()}
-function tick(){if(!live)return;var t=(performance.now()-t0)/1000*SPD[shots.length],u=t%2;pos=u<1?u:2-u;$("brMk").setAttribute("x",X0+pos*(W-10));raf=requestAnimationFrame(tick)}
-function game(){mode="gym";shots=[];scene("brGym");$("brShoot").hidden=false;$("brBtns").hidden=true;dots();say("Ten shots. Hit SHOOT when the marker's in the green. It gets faster. So does life.");next()}
-function fly(ok,off){return new Promise(function(res){var s=performance.now(),D=750,ex=504+(ok?0:off>0?46:-44),ey=ok?128:118;tone(200,120,.08,.15);
+function tick(){if(!live)return;var t=(performance.now()-t0)/1000*(timed?1.5:SPD[shots.length]),u=t%2;pos=u<1?u:2-u;$("brMk").setAttribute("x",X0+pos*(W-10));raf=requestAnimationFrame(tick)}
+function game(){mode="gym";shots=[];scene("brGym");$("brShoot").hidden=false;$("brBtns").hidden=true;$("brDots").style.display=timed?"none":"";$("brClk").style.display=timed?"":"none";
+ if(timed){endAt=performance.now()+6e4;$("brClkT").textContent="60 · 0";clearInterval(clk);clk=setInterval(function(){var l=Math.max(0,Math.ceil((endAt-performance.now())/1000));$("brClkT").textContent=l+" · "+makes();if(!l){clearInterval(clk);if(live){live=false;cancelAnimationFrame(raf);buzz()}}},200);say("Sixty seconds. Make as many as you can. I'll count.");return next()}
+ dots();say("Ten shots. Hit SHOOT when the marker's in the green. It gets faster. So does life.");next()}
+function fly(ok,off){return new Promise(function(res){var s=performance.now(),D=timed?430:750,ex=504+(ok?0:off>0?46:-44),ey=ok?128:118;tone(200,120,.08,.15);
  (function f(n){var u=Math.min(1,(n-s)/D),x=120+(ex-120)*u,y=250+(ey-250)*u-4*105*u*(1-u);ball(x,y,u*400);if(u<1)return requestAnimationFrame(f);
   if(ok){noise(.35,5200,2400,.3,.8);$("brNet").setAttribute("transform","translate(0,6)")}else tone(330,210,.22,.25,0,"triangle");
-  var s2=performance.now();(function d(m){var v=Math.min(1,(m-s2)/480);if(ok)ball(504,128+84*v,400+v*90);else ball(ex+(off>0?-1:-1)*150*v,ey-190*v*(1-v)+165*v*v,400-v*500);if(v<1)return requestAnimationFrame(d);$("brNet").removeAttribute("transform");res()})(s2)})(s)})}
+  var s2=performance.now();(function d(m){var v=Math.min(1,(m-s2)/(timed?260:480));if(ok)ball(504,128+84*v,400+v*90);else ball(ex+(off>0?-1:-1)*150*v,ey-190*v*(1-v)+165*v*v,400-v*500);if(v<1)return requestAnimationFrame(d);$("brNet").removeAttribute("transform");res()})(s2)})(s)})}
 $("brFire").addEventListener("click",async function(){if(!live)return;live=false;cancelAnimationFrame(raf);$("brFire").disabled=true;
  var off=(X0+pos*(W-10)+5)-(X0+W/2),ok=Math.abs(off)<=half();await fly(ok,off);shots.push(ok?1:0);dots();var m=shots.reduce(function(a,b){return a+b},0);
+ if(timed){if(performance.now()>=endAt)return buzz();$("brSay").textContent=(ok?"Good. ":off>0?"Long. ":"Short. ")+m+"-for-"+shots.length+".";return next()}
  if(shots.length<10){say(ok?["Good.","Wet.","All net. All tile.","That's one for the book."][Math.random()*4|0]+" "+m+"-for-"+shots.length+".":(off>0?"Long. ":"Short. ")+m+"-for-"+shots.length+". The towels are fine.");next()}else done(m)});
+function makes(){return shots.reduce(function(a,b){return a+b},0)}
+function buzz(){clearInterval(clk);var m=makes(),n=shots.length,rec=m>S.rush;if(rec)S.rush=m;$("brBtns").hidden=false;$("brShoot").hidden=true;tone(150,140,.7,.2,0,"sawtooth");save();draw();
+ say("Time. "+m+"-for-"+n+". "+(m===n&&n>9?"Royal flush, on the clock. I'm going to need a minute.":rec&&m?"That's your record.":m?"Your record is "+S.rush+".":"Let's not tell anybody."))}
 function done(m){$("brBtns").hidden=false;$("brShoot").hidden=true;if(m>S.best)S.best=m;save();draw();
  var r=m===10?"ROYAL FLUSH. 10-of-10. I've never seen that in here.":m===9?"Courtesy flush. 9-of-10. One miss, very polite.":m>=7?m+"-of-10. Regular. Regular is good.":m>=5?m+"-of-10. Clogged. I'll get the plunger.":m>0?m+"-of-10. That's a bathroom emergency.":"0-of-10. Out of order. I'll hang the sign.";
  if(m===10)flush();say(r+" Another 10 points gets you another 10 shots.")}
 $("brMute").addEventListener("click",function(){S.mute=S.mute?0:1;save();draw()});
-$("brShare").addEventListener("click",function(){var t="I shot "+S.best+"-of-10 from the line in BigBanonos' bathroom.",u="https://bigbanonos.com/#bathroom";if(navigator.share)navigator.share({text:t,url:u}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(t+" "+u).then(function(){say("Copied. Paste it to somebody who can't shoot.")},function(){say(t+" "+u)});else say(t+" "+u)});
+$("brShare").addEventListener("click",function(){var t=S.rush?"I made "+S.rush+" free throws in 60 seconds in BigBanonos' bathroom.":"I shot "+S.best+"-of-10 from the line in BigBanonos' bathroom.",u="https://bigbanonos.com/#bathroom";if(navigator.share)navigator.share({text:t,url:u}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(t+" "+u).then(function(){say("Copied. Paste it to somebody who can't shoot.")},function(){say(t+" "+u)});else say(t+" "+u)});
 fresh();scene("brRoom");draw();
 if(S.p)say("Welcome back. "+S.p+" point"+(S.p===1?"":"s")+" on your tab.");
 })();
