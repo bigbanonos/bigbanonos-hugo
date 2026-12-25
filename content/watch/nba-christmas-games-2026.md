@@ -23,7 +23,7 @@ tags: ["hoops"]
 - **Free:** an antenna. All five games are on ABC.
 - **Free trial:** DirecTV and Fubo both have five-day trials for new customers, and both carry ABC and ESPN. Cancel before day five.
 - **Paid:** Sling, Hulu + Live TV or ESPN Unlimited in the ESPN app.
-- **The cartoon version:** *Dunk the Halls* is Spurs at Knicks, animated with Disney characters, on Disney+ at noon.
+- **For kids:** [*Dunk the Halls*](/watch/dunk-the-halls-disney-nba-game/) is Spurs at Knicks as a live Disney cartoon, on Disney+, Disney Channel and ESPN2.
 - **Just listening:** SiriusXM has Spurs at Knicks on channels 82 and 86.
 
 ## Is there baseball on Christmas Day?
