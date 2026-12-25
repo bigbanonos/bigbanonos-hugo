@@ -1,8 +1,8 @@
 ---
 title: "NBA Christmas Games 2026: Schedule, Where to Watch and Who's Playing"
 date: 2026-12-23T19:37:00-05:00
-lastmod: 2026-12-25T11:30:00-05:00
-description: "All five NBA games today, Christmas Day 2026, are on ABC and ESPN. Times, who's out, and the best and worst free throw shooters. LeBron is probable, Doncic is out, Curry is questionable."
+lastmod: 2026-12-25T12:35:00-05:00
+description: "All five NBA games today, Christmas Day 2026, are on ABC and ESPN. How to watch free, who's out, and four baseball games in Mexico tonight. LeBron is probable, Doncic is out, Curry is questionable."
 tags: ["hoops"]
 ---
 
@@ -17,6 +17,25 @@ tags: ["hoops"]
 | 10:30 p.m. | Nuggets (16-12) at Warriors (15-15) | ABC, ESPN |
 
 *Injuries are from the morning reports. Lineups come out about 30 minutes before each game.*
+
+## How to watch the NBA Christmas games without cable
+
+- **Free:** an antenna. All five games are on ABC.
+- **Free trial:** DirecTV and Fubo both have five-day trials for new customers, and both carry ABC and ESPN. Cancel before day five.
+- **Paid:** Sling, Hulu + Live TV or ESPN Unlimited in the ESPN app.
+- **The cartoon version:** *Dunk the Halls* is Spurs at Knicks, animated with Disney characters, on Disney+ at noon.
+- **Just listening:** SiriusXM has Spurs at Knicks on channels 82 and 86.
+
+## Is there baseball on Christmas Day?
+
+**Yes, four games in Mexico.** The Liga Mexicana del Pacífico plays tonight, and all four are on MLB.TV in Spanish with a subscription. The league's YouTube channel has them for paying members too.
+
+| Time (ET) | Game |
+|---|---|
+| 7:00 p.m. | Guasave at Mazatlán |
+| 8:00 p.m. | Culiacán at Los Mochis |
+| 8:00 p.m. | Jalisco at Nayarit |
+| 9:00 p.m. | Hermosillo at Navojoa |
 
 ## Is LeBron James playing on Christmas?
 
