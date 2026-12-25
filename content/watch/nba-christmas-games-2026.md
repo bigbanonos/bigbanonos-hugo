@@ -1,7 +1,7 @@
 ---
 title: "NBA Christmas Games 2026: Schedule, Where to Watch and Who's Playing"
 date: 2026-12-23T19:37:00-05:00
-lastmod: 2026-12-25T09:15:00-05:00
+lastmod: 2026-12-25T11:30:00-05:00
 description: "All five NBA games today, Christmas Day 2026, are on ABC and ESPN. Times, who's out, and the best and worst free throw shooters. LeBron is probable, Doncic is out, Curry is questionable."
 tags: ["hoops"]
 ---
@@ -16,7 +16,7 @@ tags: ["hoops"]
 | 8:00 p.m. | Thunder (16-14) at Timberwolves (21-10) | ABC, ESPN |
 | 10:30 p.m. | Nuggets (16-12) at Warriors (15-15) | ABC, ESPN |
 
-*Injuries are from the 2 a.m. ET report. Lineups come out about 30 minutes before each game.*
+*Injuries are from the morning reports. Lineups come out about 30 minutes before each game.*
 
 ## Is LeBron James playing on Christmas?
 
@@ -43,7 +43,7 @@ In his first games against his old teams, LeBron scored 38, 30 and 32. He also w
 ## Spurs at Knicks, 12 p.m. ET
 
 - **Out for the Spurs:** De'Aaron Fox, Keldon Johnson, Jayden Quaintance
-- **Out for the Knicks:** Miles McBride, Landry Shamet, Mohamed Diawara. Jordan Clarkson is questionable.
+- **Out for the Knicks:** Miles McBride, Landry Shamet, Mohamed Diawara. Jordan Clarkson is available.
 - **Started last game, Spurs:** Dylan Harper, Stephon Castle, Devin Vassell, Julian Champagnie, Victor Wembanyama
 - **Started last game, Knicks:** Jalen Brunson, Mikal Bridges, Josh Hart, OG Anunoby, Karl-Anthony Towns
 - **At the line:** Wembanyama is 192-of-242 (79.3%). Brunson is 147-of-182 (80.8%).
