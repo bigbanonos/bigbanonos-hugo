@@ -11,6 +11,7 @@ card: "/half-birthdays/desmond-bane.jpg"
 alt: "Desmond Bane turns 28 and a half. Half-birthday graphic, playing for TCU in 2020."
 credit: "Photo: Nathan Lowe / CC BY-SA 2.0, via Wikimedia Commons (cropped)"
 instagram: "https://www.instagram.com/p/DhYJQ9xI5Pm/"
+song: "Burna Boy, \"Last Last\" (Love, Damini, 2022), sped up"
 related:
   - {name: "Burna Boy", url: "/burna-boy/"}
 sources:
@@ -27,3 +28,5 @@ Desmond Bane is 28½. He was the last pick of the first round in 2020. Five year
 His father is Nigerian, and Bane has said he wants to play for Nigeria at the 2028 Olympics and bring some other NBA players with him. David Fizdale coaches that team now.
 
 He also has a good arm. Last December the NBA fined him $35,000 for throwing the ball at a Knick at Madison Square Garden.
+
+**The song:** Burna Boy, "Last Last," the sped-up version. Burna Boy is from Port Harcourt, Nigeria.
