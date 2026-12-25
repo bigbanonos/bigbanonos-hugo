@@ -106,10 +106,12 @@ function nextB(){const k=T.findIndex((x,i)=>i&&!x.done);const b=document.createE
 const hit_=p=>{try{window.goatcounter&&goatcounter.count({path:'stall-'+p,title:'Stall: '+p,event:true})}catch(e){}};
 function say(v){if(v)hit_(T[cur].ask?'lookup':'text');$('snd').classList.remove('go');if(!v)return;const t=T[cur],k=t.o.findIndex(o=>o[0]==v);$('say').value='';t.m.push(['',v,1]);if(!t.ask){sent++;count()}
 const hit=k<0&&look(v,t);t.c=hit?hit.c:t.ask?t.c:null;const w=t.ask?'Notebook':t.m.findLast(a=>!a[2])[0];let nx=null;const o=k>=0?t.o[k]:null;if(o){nx=o[2]||[];t.o=[]}
+const busy=/\b(busy|bathroom|toilet|baseball|basketball|watching|game|movie|working|sleeping|tired)\b/i.test(v);
+const B1={'Dr. Office':['Write that down. That is what the notes are for.','Is that a symptom or a hobby?','You are always doing that. It is the whole file.'],'M. Piémont':['Then I will not keep you. One more thing.','At this hour? Marvelous.'],'Prospective member':['omg sorry!! no rush','is that part of the job'],Ray:['we know','we KNOW'],Walt:['tell us something new'],Dutch:['same']};
 const small=/^(yes|yeah|yep|sure|ok|okay|of course)\b/i.test(v)?'yes':/^(no|nope|nah)\b/i.test(v)?'no':/^(hi|hey|hello|yo|sup)\b/i.test(v)?'hi':/^(thanks|thank you|thx)\b/i.test(v)?'ty':/^(lol|haha|ha)/i.test(v)?'lol':'';
 const S1={yes:['good. good','I knew it','perfect, sir'],no:['fair enough','that is what I was afraid of'],hi:['oh good, you are alive','there he is'],ty:['no, thank YOU','of course'],lol:['I am serious','it is not funny. ok it is a little funny']};
 const N1={yes:'Yes what? Give me a name.',no:'Fine. The notebook is patient.',hi:'Hello. Give me a name. A player, a team or a movie.',ty:'You are welcome. That is what the notebook is for.',lol:'The notebook does not laugh. It takes notes.'};
-const back=o?o[1]:hit?hit.a.map(x=>[w,x]):t.ask?[['Notebook',N1[small]||(D?'Not in here. I have current NBA and MLB players, NBA teams, and my movies.':'Give me a second. The signal is bad in here.')]]:[[w,small?S1[small][sent%S1[small].length]:['did you mean to send that','are you ok in there','I will need a minute with that','that is the most you thing you have ever said'][sent%4]]];
+const back=o?o[1]:hit?hit.a.map(x=>[w,x]):t.ask?[['Notebook',N1[small]||(D?'Not in here. I have current NBA and MLB players, NBA teams, and my movies.':'Give me a second. The signal is bad in here.')]]:[[w,busy&&B1[w]?B1[w][sent%B1[w].length]:small?S1[small][sent%S1[small].length]:['did you mean to send that','are you ok in there','I will need a minute with that','that is the most you thing you have ever said'][sent%4]]];
 if(o&&!nx.length)t.done=true;draw();
 back.forEach((r,i)=>setTimeout(()=>{t.m.push(r);if(T[cur]!=t)t.un=true;if(nx&&i==back.length-1)t.o=nx;draw()},700*(i+1)))}
 
@@ -139,6 +141,9 @@ const LG={'michael jordan':[83.5],'magic johnson':[84.8],'larry bird':[88.6],'sh
 if(q=='albert pujols'||q=='pujols')return{a:['Retired. 703 home runs, first base, the Cardinals twice.','He played in the 2023 NBA celebrity game. I do not have his free throws written down, and it bothers me.'],c:['Alec Burleson','Cardinals',...back2()]};
 if(LG[q]){const x=LG[q][0];return{a:['He is retired. I only do current players.',`But since you asked, ${x}% for his career.`+(x>=88?' Royalty.':x<55?' We do not discuss it at the sinks.':'')],c:['Top 20 free throws','Jordan Poole']}}
 const ex=[...D.nba.map(p=>[p,nba]),...D.mlb.map(p=>[p,mlb])].filter(z=>nm(z[0][0])==q);if(ex.length)return ex[0][1](ex[0][0]);
+const dist=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]==b[j-1]?0:1));p=c}return p[b.length]};
+const close=()=>{if(q.length<6)return null;const A=[...D.nba.map(p=>[p,nba]),...D.mlb.map(p=>[p,mlb])],full=q.includes(' ');let best=null,bd_=q.length>8?3:2;for(const z of A){const n=nm(z[0][0]),k=dist(q,full?n:n.split(' ').pop());if(k<bd_&&(!full||n[0]==q[0])){bd_=k;best=z}}return best};
+if(/^albert p|^pujol/.test(q)&&dist(q.split(' ').pop(),'pujols')<=2)return look('Albert Pujols',t);
 const hits=(L,f)=>{const s=' '+q+' ';let e=L.filter(p=>s.includes(' '+nm(p[0])+' '));if(!e.length){e=L.filter(p=>nm(p[0]).split(' ').slice(1).join(' ')==q||nm(p[0]).split(' ').pop()==q);if(!e.length&&q.length>3)e=L.filter(p=>q.split(' ').some(w=>w.length>4&&nm(p[0]).split(' ').pop()==w))}return e};
 const mv=D.mov.filter(m=>nm(m[0])==q);if(mv.length)return{a:[`${film(mv[0])}. Directed by ${mv[0][3]}.`,mv[0][2]>=9.5?'Do not pause that one.':mv[0][2]>=9?'I only paused it twice.':mv[0][2]>=8?'I paused it plenty.':'I watched it at double speed.'],c:[mv[0][3],mv[0][4].split(', ')[0]]};
 const tm=[...new Set(D.nba.map(p=>p[1]))].find(x=>q.split(' ').some(w=>nm(x).split(' ').pop()==w||w=='mavs'&&x=='Mavericks'||w=='wolves'&&x=='Timberwolves'||w=='sixers'&&x=='76ers'));
@@ -146,6 +151,7 @@ const n=hits(D.nba),b=hits(D.mlb),all=[...n,...b];
 if(all.length==1||(all.length>1&&nm(all[0][0])==q))return n.length?nba(n[0]):mlb(b[0]);
 const pp=D.mov.filter(m=>nm(m[3]+' '+m[4]).includes(q)&&q.length>3).sort((a,b)=>b[2]-a[2]);if(pp.length&&!all.length)return{a:[pp.length+' in the log. Best first:',pp.slice(0,8).map(film).join('\n')],c:pp.slice(0,3).map(m=>m[0])};
 if(tm&&!all.length){const f=D.nba.filter(p=>p[1]==tm&&p[6]>=30).sort((a,b)=>b[5]/b[6]-a[5]/a[6]);return{a:[game(tm),`Best at the line: ${f[0][0]}, ${pc(f[0])}. Worst: ${f.at(-1)[0]}, ${pc(f.at(-1))}.`],c:f.slice(0,3).map(p=>p[0])}}
+const cl=q.includes(' ')||!all.length?close():null;if(cl)return cl[1](cl[0]);
 if(all.length)return{a:[q.includes(' ')?`I do not have ${v}. I only do current players. I do have these:`:'Which one?'],c:all.slice(0,8).map(p=>p[0])};
 const bt=[...new Set(D.mlb.map(p=>p[1]))].find(x=>nm(x).endsWith(q)&&q.length>3);if(bt){const f=D.mlb.filter(p=>p[1]==bt);return{a:[`${bt}. No MLB until the lockout ends.`,`${f.length} on the roster I have. Ask me about one.`],c:f.filter(p=>p[2]!='P').slice(0,6).map(p=>p[0])}}
 return null}

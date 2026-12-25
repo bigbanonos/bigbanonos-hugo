@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The One-Screen Box: NBA Box Scores With No Sideways Scrolling | BigBanonos</title>
+<meta name="description" content="Live NBA box scores that fit on your phone. Points, rebounds, assists, steals, blocks, free throws, threes and plus-minus on one screen. No sideways scrolling. Scores stay hidden until you want them.">
+<link rel="canonical" href="https://bigbanonos.com/box/"><link rel="icon" href="/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff8ec;color:#0a0a0a;font:16px/1.4 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.sc b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;margin:0;line-height:1.05}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:4px solid #1f4bff;outline-offset:2px}
+main{max-width:1080px;margin:auto;padding:0 10px 40px}
+.bar{background:#0a0a0a;color:#fff}.bar div{max-width:1080px;margin:auto;padding:10px;display:flex;gap:14px;justify-content:space-between}.bar a{color:#fff;font-weight:800;text-decoration:none;padding:6px 0}
+.hd{padding:18px 0 12px}h1{font-size:clamp(30px,9vw,50px)}.hd p{margin:7px 0 0;max-width:56ch}
+.day{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;gap:8px;align-items:center;text-align:center;margin:6px 0 10px}.day button{height:48px;border:3px solid #0a0a0a;background:#fff;font-size:22px;font-weight:800}.day h2{font-size:21px}
+#hide{width:100%;min-height:46px;border:3px solid #0a0a0a;background:#c8ff3d;font-weight:800;margin-bottom:12px}
+#games{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:8px}
+.gm{border:3px solid #0a0a0a;background:#fff;text-align:left;padding:9px 10px;min-height:92px}.gm b{display:flex;justify-content:space-between;font-size:17px}.gm span{display:block;font-size:14px;margin-top:4px}.gm .lv{color:#b3132d;font-weight:800}
+#bk{min-height:44px;border:0;background:none;font-weight:800;text-decoration:underline;padding:0;margin-top:6px}
+.sc{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;background:#0a0a0a;color:#fff;padding:8px 12px;margin-bottom:8px;text-align:center}.sc b{display:block;font-size:30px}.sc span{font-size:14px;font-weight:600}
+.tb{display:grid;grid-template-columns:1fr 1fr;border:3px solid #0a0a0a;margin-bottom:10px}.tb button{min-height:46px;border:0;background:#fff;font-weight:800}.tb button[aria-pressed=true]{background:#0a0a0a;color:#fff}.nm{border:0;background:none;padding:0;height:30px;max-width:100%;overflow:hidden;text-overflow:ellipsis;font:inherit;letter-spacing:inherit;text-align:left;text-decoration:underline;text-decoration-color:#b9b09c;text-underline-offset:3px}.st td{height:34px}.st th{font-size:12px}.st td:first-child{font-weight:800}.st tr.ln td{border-top:3px dashed #0a0a0a}.lg2 td{height:42px;line-height:1.15}.lg2 td:first-child{white-space:nowrap;font-size:12px;letter-spacing:-.2px}.lg2 td:last-child{letter-spacing:-.6px;padding-left:0;padding-right:1px}.lg2 td small{display:block}.lg2 tr.no td{background:repeating-linear-gradient(135deg,#f3ecdc 0 8px,#e9e0cb 8px 16px);text-align:left;color:#3d382f;font-weight:600}.lg2 tr.no td:last-child{padding-left:10px}.sm{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0;text-align:center}.sm div{border:3px solid #0a0a0a;background:#fff;padding:7px 2px;font-size:14px}.sm b{display:block;font:400 24px/1.1 "Archivo Black",Impact,sans-serif}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}.tabs button{min-height:46px;border:3px solid #0a0a0a;background:#fff;font-weight:800}.tabs button[aria-pressed=true]{background:#ffd23f}
+.tm.off{display:none}
+@media(max-width:819px){td.lg{font-size:11.7px;letter-spacing:-.025em}td.lg small{font-size:10px}}@media(max-width:375px){table{font-size:12.5px}td:first-child{padding-left:4px}}tr.tot td.lp{font-size:12px}table{width:100%;border-collapse:collapse;table-layout:fixed;background:#fff;border:3px solid #0a0a0a;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{padding:0 1px;height:31px;text-align:center;border-bottom:1px solid #d9d2c3;white-space:nowrap;overflow:hidden}
+th{background:#0a0a0a;color:#fff;padding:0;height:38px}th button{width:100%;height:38px;border:0;background:none;color:#fff;font-size:12px;font-weight:800;padding:0}th[aria-sort] button{color:#c8ff3d;text-decoration:underline}
+th:first-child,td:first-child{text-align:left;padding-left:6px;width:26.5%;text-overflow:ellipsis}th:first-child button{text-align:left}
+.w{width:13.2%}.lp{letter-spacing:-.03em}.in .hd p{display:none}.in .tb{margin-top:8px}.in h1{font-size:24px}.in .hd{padding:10px 0 0}td.p{font-weight:800;font-size:15px}td small{color:#5c564b;font-size:11px}tr.bn td{border-top:3px solid #0a0a0a}tr.tot td{background:#f3ecdc;font-weight:800;border-top:3px solid #0a0a0a}
+.good{background:#c9f2d6}.bad{background:#ffd0d3}
+.nt{font-size:14px;margin:8px 2px}.cap{display:none}
+@media(max-width:340px){table{font-size:12px}}
+@media(min-width:820px){.tabs{display:none}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tm.off{display:block}.cap{display:block;font-size:20px;margin:6px 0}table{font-size:14px}}
+</style></head><body>
+<div class="bar"><div><a href="/links/">BigBanonos</a><a href="/free-throws/">Free throw reports</a></div></div>
+<main><div class="hd"><h1>The One-Screen Box</h1><p>The whole box score on your phone. No sideways scrolling. Rob Mahoney asked for one on a Ringer podcast, with standings a tab over and no banners in the way. Justin Verrier wanted game logs that show the games a guy missed. Attempt 2.0.</p></div>
+<nav class="tb" aria-label="Sections"><button id="nG" type="button" aria-pressed="true">Box scores</button><button id="nS" type="button" aria-pressed="false">Standings</button></nav>
+<div id="list"><div class="day"><button id="pv" aria-label="Day before">&lsaquo;</button><h2 id="dt"></h2><button id="nx" aria-label="Day after">&rsaquo;</button></div><button id="hide"></button><div id="games" aria-live="polite"></div></div>
+<div id="box" hidden></div><div id="std" hidden></div><div id="log" hidden></div>
+<p class="nt">Tap a player for his game log. Tap a column to sort. <span class="good">&nbsp;Green&nbsp;</span> is perfect at the line on four or more. <span class="bad">&nbsp;Red&nbsp;</span> is under half on five or more, a bathroom emergency. Numbers come from ESPN and refresh by themselves. There will never be a banner on this page.</p></main>
+<script>{
+const $=i=>document.getElementById(i),API='https://site.api.espn.com/apis/site/v2/sports/basketball/nba/';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let show=false;try{show=localStorage.boxShow=='1'}catch(e){}
+const et=()=>{const p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=+x.value);const d=new Date(p.year,p.month-1,p.day);if(p.hour<6)d.setDate(d.getDate()-1);return d};
+let day=et(),gid=null,data=null,side=0,sort='',run=0;
+const key=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
+const ev=p=>{try{window.goatcounter&&goatcounter.count({path:'box-'+p,title:'Box: '+p,event:true})}catch(e){}};
+function note(t){$('games').replaceChildren(el('p','',t))}
+async function list(){const k=key(day),r=++run;$('dt').textContent=day.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});$('hide').textContent=show?'Hide the scores':'Scores are hidden. Show them.';
+let j;try{j=await(await fetch(API+'scoreboard?dates='+k)).json()}catch(e){if(r==run)note('ESPN is not answering. Try again in a minute.');return}
+if(r!=run||gid)return;if(!j.events.length)return note('No games. Go outside.');
+$('games').replaceChildren(...j.events.map(e=>{const c=e.competitions[0],s=e.status.type,b=el('button','gm');b.type='button';
+[...c.competitors].sort((a,b)=>a.homeAway=='away'?-1:1).forEach(t=>{const x=el('b');x.append(el('i','',t.team.shortDisplayName||t.team.abbreviation));x.firstChild.style.fontStyle='normal';if(show&&s.state!='pre')x.append(el('i','',t.score)),x.lastChild.style.fontStyle='normal';b.append(x)});
+b.append(el('span',s.state=='in'?'lv':'',s.state=='pre'?new Date(e.date).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'})+' ET':s.state=='in'?'LIVE'+(show?' '+s.shortDetail:''):s.shortDetail));
+b.onclick=()=>{location.hash='g'+e.id};return b}))}
+const cols=[['PTS','points'],['REB','rebounds'],['AST','assists'],['STL','steals'],['BLK','blocks'],['FT','free throws'],['3PT','threes'],['+/-','plus-minus']];
+const num=(k,v)=>{if(v==null||v==='')return -99;if(k=='FT'||k=='3PT'){const[a,b]=v.split('-').map(Number);return a*100+b}return parseFloat(v)||0};
+function team(t){const st=t.statistics[0],L=st.labels,rows=st.athletes.filter(a=>a.stats&&a.stats.length).map(a=>({a,s:Object.fromEntries(L.map((l,i)=>[l,a.stats[i]]))}));
+if(sort)rows.sort((x,y)=>num(sort,y.s[sort])-num(sort,x.s[sort]));
+const T=el('table'),h=T.createTHead().insertRow(),f=el('th');const fb=el('button','','MIN');fb.type='button';fb.onclick=()=>{sort=sort=='MIN'?'':'MIN';draw()};fb.title='Sort by minutes';f.append(fb);if(sort=='MIN')f.setAttribute('aria-sort','descending');h.append(f);
+cols.forEach(([k,n])=>{const c=el('th',k=='FT'||k=='3PT'?'w':''),b=el('button','',k=='3PT'?'3P':k);b.type='button';b.setAttribute('aria-label','Sort by '+n);b.onclick=()=>{sort=sort==k?'':k;ev('sort');draw()};if(sort==k)c.setAttribute('aria-sort','descending');c.append(b);h.append(c)});
+const B=T.createTBody();let was=true;rows.forEach(({a,s})=>{const r=B.insertRow();if(!sort&&was&&!a.starter){r.className='bn';was=false}
+const n=r.insertCell(),sn=a.athlete.shortName||a.athlete.displayName,ln=sn.replace(/^\S+\s/,''),nm=rows.filter(x=>(x.a.athlete.shortName||'').endsWith(' '+ln)).length>1?sn:ln;const nb=el('button','nm');nb.type='button';nb.append(nm+' ',el('small','',s.MIN));nb.onclick=()=>{location.hash='p'+t.team.id+'-'+a.athlete.id};n.append(nb);n.title=a.athlete.displayName;if(nm.length>8)n.className='lg';
+cols.forEach(([k])=>{const c=r.insertCell();c.textContent=s[k]??'';if(k=='PTS')c.className='p';if(k=='3PT')c.className='lp';if(k=='FT')c.className='lp';if(k=='FT'){const[m,x]=(s.FT||'0-0').split('-').map(Number);if(x>=4&&m==x)c.classList.add('good');else if(x>=5&&m/x<.5)c.classList.add('bad')}})});
+const tt=Object.fromEntries(L.map((l,i)=>[l,(st.totals||[])[i]])),r=B.insertRow();r.className='tot';r.insertCell().textContent='Team';cols.forEach(([k])=>{const c=r.insertCell();c.textContent=tt[k]||'';if(k=='FT'||k=='3PT')c.className='lp'});return T}
+function draw(){const c=data.header.competitions[0],s=c.status.type,P=data.boxscore.players||[],o=[...c.competitors].sort((a,b)=>a.homeAway=='away'?-1:1);
+const W=el('div'),bk=el('button','','‹ All games');bk.id='bk';bk.type='button';bk.onclick=()=>{location.hash=''};W.append(bk);
+const S=el('div','sc');const cell=t=>{const d=el('div');d.append(el('span','',t.team.name||t.team.abbreviation),el('b','',t.score||''));return d};S.append(cell(o[0]),el('span','',s.shortDetail||s.description),cell(o[1]));W.append(S);
+const tb=o.map(t=>P.find(p=>p.team.id==t.team.id&&p.statistics[0]&&p.statistics[0].athletes.length));
+if(!tb[0]||!tb[1])W.append(el('p','','No box score yet. It shows up at tipoff.'));else{const N=el('div','tabs');o.forEach((t,i)=>{const b=el('button','',t.team.name||t.team.abbreviation);b.type='button';b.setAttribute('aria-pressed',i==side);b.onclick=()=>{side=i;draw()};N.append(b)});W.append(N);
+const D=el('div','two');tb.forEach((t,i)=>{const d=el('div','tm'+(i==side?'':' off'));d.append(el('h2','cap',o[i].team.name||''),team(t));D.append(d)});W.append(D)}
+$('box').replaceChildren(W)}
+async function game(first){const g=gid;try{const j=await(await fetch(API+'summary?event='+g)).json();if(g!=gid)return;data=j;draw()}catch(e){if(first&&g==gid)$('box').replaceChildren(el('p','','ESPN is not answering. Try again in a minute.'))}}
+let conf=0;
+async function standings(){const W=$('std');if(!W.firstChild)W.append(el('p','','Getting the standings...'));let j;try{j=await(await fetch('https://site.api.espn.com/apis/v2/sports/basketball/nba/standings?level=2')).json()}catch(e){W.replaceChildren(el('p','','ESPN is not answering. Try again in a minute.'));return}
+const go=()=>{const N=el('div','tabs2 tabs');N.style.display='grid';j.children.forEach((c,i)=>{const b=el('button','',c.name.replace(' Conference',''));b.type='button';b.setAttribute('aria-pressed',i==conf);b.onclick=()=>{conf=i;go()};N.append(b)});
+const T=el('table','st'),h=T.createTHead().insertRow();['Team','W','L','GB','L10','Home','Road','Strk'].forEach(x=>h.append(el('th','',x)));const B=T.createTBody();
+j.children[conf].standings.entries.map(e=>({t:e.team,s:Object.fromEntries(e.stats.map(x=>[x.name,x.displayValue]))})).sort((a,b)=>a.s.playoffSeed-b.s.playoffSeed).forEach((e,i)=>{const r=B.insertRow();if(i==6||i==10)r.className='ln';[(i+1)+' '+(e.t.shortDisplayName||e.t.abbreviation),e.s.wins,e.s.losses,e.s.gamesBehind,e.s['Last Ten Games'],e.s.Home,e.s.Road,e.s.streak].forEach(x=>r.insertCell().textContent=x??'')});
+W.replaceChildren(N,T,el('p','nt','Top six are in. Seven through ten are in the play-in. These include any games that finished tonight.'))};go()}
+async function plog(T,id){const W=$('log');W.replaceChildren(el('p','','Getting his log...'));let j;try{j=await(await fetch('log/'+T+'.json')).json()}catch(e){W.replaceChildren(el('p','','No log for him yet.'));return}
+const bk=el('button','','‹ Back');bk.type='button';bk.id='bk';bk.onclick=()=>history.length>1?history.back():location.hash='';const p=j.p[id];if(!p){W.replaceChildren(bk,el('p','','No log for him yet.'));return}
+const on=p.g.filter(g=>Array.isArray(g[4])),ft=on.reduce((a,g)=>{const[m,n]=g[4][6].split('-').map(Number);return[a[0]+m,a[1]+n]},[0,0]);
+const S=el('div','sm');[[on.length,'played'],[p.g.length-on.length,'missed'],[ft[1]?(100*ft[0]/ft[1]).toFixed(1)+'%':'none','free throws']].forEach(([a,b])=>{const d=el('div');d.append(el('b','',a),b);S.append(d)});
+const X=el('table','lg2'),h=X.createTHead().insertRow();['Newest first','PTS','REB','AST','STL','BLK','FT','3P','+/-'].forEach((x,i)=>h.append(el('th',i==6||i==7?'w':'',x)));const B=X.createTBody();
+p.g.forEach(([d,o,res,cup,s])=>{const r=B.insertRow(),c=r.insertCell();c.append(d+' '+o,el('small','',res+(cup?' Cup final':'')));if(!Array.isArray(s)){r.className='no';const x=r.insertCell();x.colSpan=8;x.textContent='Did not play'+(s=='Out'||s=='Did not play'?'':': '+s);return}
+s.slice(1).forEach((v,i)=>{const x=r.insertCell();x.textContent=v;if(i==0)x.className='p';if(i==5||i==6)x.className='lp';if(i==5){const[m,n]=v.split('-').map(Number);if(n>=4&&m==n)x.classList.add('good');else if(n>=5&&m/n<.5)x.classList.add('bad')}})});
+const t=j.through;W.replaceChildren(bk,el('h2','',p.n),S,X,el('p','nt','Every game his team played, whether he did or not. Through '+(+t.slice(4,6))+'/'+(+t.slice(6))+'. The Cup final does not count in the official stats.'))}
+function route(){const H=location.hash,m=H.match(/^#g(\d+)$/),q=H.match(/^#p(\d+)-(\d+)$/),S=H=='#standings';gid=m?m[1]:null;
+$('list').hidden=!!(gid||q||S);$('box').hidden=!gid;$('std').hidden=!S;$('log').hidden=!q;document.body.className=gid||q||S?'in':'';$('nS').setAttribute('aria-pressed',S);$('nG').setAttribute('aria-pressed',!S);
+if(gid){side=0;sort='';$('box').replaceChildren(el('p','','Getting the box...'));ev('open');game(1);scrollTo(0,0)}else if(q){ev('log');plog(q[1],q[2]);scrollTo(0,0)}else if(S){ev('standings');standings()}else list()}
+$('nG').onclick=()=>{location.hash=''};$('nS').onclick=()=>{location.hash='standings'};
+$('pv').onclick=()=>{day.setDate(day.getDate()-1);list()};$('nx').onclick=()=>{day.setDate(day.getDate()+1);list()};
+$('hide').onclick=()=>{show=!show;try{localStorage.boxShow=show?'1':'0'}catch(e){}list()};
+addEventListener('hashchange',route);route();
+setInterval(()=>{if(document.hidden)return;if(gid){if(!data||data.header.competitions[0].status.type.state!='post')game()}else if(!$('list').hidden)list()},30000);
+}</script><script data-goatcounter="https://bigbanonos.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script></body></html>
