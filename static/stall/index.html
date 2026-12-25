@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nine Minutes in the Stall: Look Up Any NBA Player's Free Throws | BigBanonos</title><meta name="description" content="Nine minutes in a museum café stall with a bathroom attendant. Answer his group texts and look up any NBA player's free throws, half-birthday and next game."><link rel="canonical" href="https://bigbanonos.com/stall/">
+
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Covered+By+Your+Grace&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--door:#2f6b5e;--deep:#1d463d;--tile:#e9e4d6;--ink:#14211d;--red:#d4372c;--paper:#fffdf4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--door);color:#fff;font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Special Elite",Courier,monospace;font-weight:400;line-height:1.08;margin:0}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+.w{max-width:760px;margin:auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{background:linear-gradient(#367868,var(--door));border-bottom:10px solid var(--deep);padding:22px 0 18px}
+.hm{display:inline-block;padding:8px 0 14px;color:#fff;font-weight:800}.top h1{font-size:clamp(32px,8.5vw,50px)}.top p{margin:10px 0 0;max-width:58ch}
+.lap{display:flex;gap:14px;align-items:center;margin-top:16px;background:var(--deep);padding:12px 14px;border-radius:6px}
+.lap svg{width:74px;flex:none}.lap b{font:400 34px/1 "Special Elite",monospace;display:block;font-variant-numeric:tabular-nums}.lap span{font-size:15px}
+</style>
+<header class="top"><div class="w"><a class="hm" href="/links/">&larr; Leave the bathroom</a>
+<h1>Nine minutes in the stall</h1>
+<p>His day off. The museum café made the coffee too strong. He cleared his pipes ten minutes before he left the house, and here he is anyway. The laptop is still on the table.</p>
+<div class="lap"><svg viewBox="0 0 74 50" aria-hidden="true"><rect x="13" y="4" width="48" height="32" rx="3" fill="#14211d"/><rect x="17" y="8" width="40" height="24" fill="#8fd0bd"/><path d="M4 38h66l-4 7H8z" fill="#c9cfcb"/><path d="M58 38c0-9 10-9 10 0z" fill="#fffdf4"/><path d="M60 24c3-4-2-5 1-9m4 9c3-4-2-5 1-9" stroke="#fff" fill="none" stroke-width="1.6"/></svg>
+<div><b id="clock">9:00</b><span id="lapmsg">until somebody takes the table</span></div></div>
+</div></header>
+
+<style>
+nav{position:sticky;top:0;z-index:3;background:var(--deep)}nav .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding-top:6px}
+nav button{min-height:48px;border:0;background:#2b5c50;color:#fff;font-weight:600;border-radius:6px 6px 0 0;font-size:15px;padding:4px}
+nav button[aria-selected=true]{background:var(--tile);color:var(--ink)}
+main{background:var(--tile);color:var(--ink);padding:18px 0 30px;min-height:460px}
+section[hidden]{display:none}h2{font-size:27px;margin-bottom:10px}
+.you{margin:0 0 12px}.you b{white-space:nowrap}.thr{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px}.thr button{flex:none;min-height:44px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:22px;padding:0 14px;font-weight:600}
+.thr button[aria-pressed=true]{background:var(--ink);color:#fff}.thr .un::after{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-left:7px}
+.ph{background:#fff;border:10px solid #14211d;border-radius:26px;padding:14px 12px;max-width:480px;margin:auto}
+#msgs{display:flex;flex-direction:column;gap:8px;min-height:200px}
+.b{max-width:84%;padding:9px 13px;border-radius:18px;background:#e8e8ea;align-self:flex-start}.b small{display:block;font-size:13px;color:#555;font-weight:600}
+#msgs{white-space:pre-line}.b.me{background:#1769d6;color:#fff;align-self:flex-end}
+#opts{display:grid;gap:7px;margin:14px 0 10px}#opts .c{min-height:44px!important;border:0!important;background:#dfeaf9!important}#opts button{text-align:left;min-height:46px;padding:9px 13px;border:2px dashed #1769d6;background:#eef5ff;color:#0d3f86;border-radius:12px}
+form{display:flex;gap:8px}form input{flex:1;font-size:16px;min-height:46px;border:2px solid #777;border-radius:23px;padding:0 15px;background:#fff;color:#111}#snd.go{background:#0b7a3b;box-shadow:0 0 0 4px #b9ecc9}form button{min-height:46px;border:0;border-radius:23px;background:#1769d6;color:#fff;font-weight:800;padding:0 18px}
+.thr{position:sticky;top:54px;z-index:2;background:var(--tile);padding:8px 0 10px;margin-bottom:4px}#msgs{max-height:46vh;overflow-y:auto;overscroll-behavior:contain;scroll-behavior:smooth;padding-right:4px}
+</style>
+<nav aria-label="What he is looking at"><div class="w" role="tablist"><button role="tab" id="t-phone" data-s="phone" aria-selected="true">Phone</button><button role="tab" id="t-log" data-s="log" aria-selected="false">Watch log</button><button role="tab" id="t-day" data-s="day" aria-selected="false">Saturday</button><button role="tab" id="t-rate" data-s="rate" aria-selected="false">This stall</button></div></nav>
+<main><div class="w">
+<section id="phone"><p class="you">You are the bathroom attendant. These are your texts. <b id="cnt">0 texts sent</b></p><div class="thr" id="thr"></div><div class="ph"><div id="msgs" aria-live="polite"></div><div id="opts"></div><form id="f"><input id="say" autocomplete="off" aria-label="His reply" placeholder="Pick one, or type your own"><button id="snd">Send</button></form></div></section>
+
+<style>
+.srt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.srt button{min-height:44px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:22px;padding:0 14px;font-weight:600}.srt button[aria-pressed=true]{background:var(--ink);color:#fff}.pg{background:repeating-linear-gradient(var(--paper) 0 31px,#cfdcea 31px 32px);border-left:3px solid var(--red);padding:12px 16px 20px;font:23px/32px "Covered By Your Grace","Segoe Print","Bradley Hand",cursive;color:#1b2c63;box-shadow:0 5px 0 #c9c2ae}
+.pg p{margin:0}.pg h2{font:400 28px/32px "Covered By Your Grace","Segoe Print","Bradley Hand",cursive;margin:0;color:var(--ink)}.pg b{font-weight:400;background:#ffe98a}
+.pg .r{display:flex;gap:12px;justify-content:space-between;align-items:baseline}.pg .r i{font-style:normal;flex:none;color:var(--red)}
+</style>
+<section id="log" hidden><div class="srt"><button type="button" data-k="worst" aria-pressed="true">Worst first</button><button type="button" data-k="best" aria-pressed="false">Best first</button><button type="button" data-k="old">Oldest first</button></div><div class="pg"><h2>Everything I have finished</h2><p>110 movies. This took a lot of bathrooms.</p><div id="films"></div><p>&nbsp;</p><h2>In the queue</h2><p>The Beguiled. Unforgiven. The Limey. Sudden Impact. Scarface, the second half.</p><p>The club has a theater. It is mostly Truffaut. I lasted 50 minutes.</p><p>&nbsp;</p><p>Owe a grade: <i>Magnum Force</i> and <i>In the Line of Fire</i>. Clint is weird.</p><p>&nbsp;</p><p>Note to doctor: as long as I am logging, I am fine. If I stop logging, call.</p></div></section>
+
+<section id="day" hidden><div class="pg"><h2>Saturday, December 26</h2><p>All times Eastern.</p><div id="games"></div><p>&nbsp;</p><h2>Half-birthdays</h2><p>Derek Jeter, 52½. Rudy Gobert, 34½.</p><p>Duop Reath, 30½. Yang Hansen, 21½.</p><p><b>Buy envelopes.</b></p><p>&nbsp;</p><h2>Cannot make appointments during</h2><p>Australia. Mexico. Venezuela. Korea. The Cardinals. The trade deadline.</p></div></section>
+
+<style>
+.wall{background:var(--door);color:#fff;border:8px solid var(--deep);padding:18px;border-radius:4px}.wall p{margin:0 0 14px}
+.wall label{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2em;gap:10px;align-items:center;min-height:44px}.wall input{width:100%;accent-color:#ffd23f}.wall output{font:400 22px "Special Elite",monospace}
+.scr{font:400 19px/1.35 "Special Elite",monospace;color:#cfe7df;transform:rotate(-2deg);margin:18px 0 6px!important}
+#flush{display:block;width:100%;min-height:60px;margin-top:18px;border:0;border-bottom:6px solid #8d948f;border-radius:10px;background:linear-gradient(#f4f6f5,#c3cac6);color:var(--ink);font-weight:800;font-size:19px}#flush:active{border-bottom-width:2px;transform:translateY(4px)}
+</style>
+<section id="rate" hidden><div class="wall"><h2>Rate this bathroom</h2><p>He rates every one he visits. It's professional courtesy. Drag each one from 0 to 10, then flush.</p><div id="sl"></div><p id="verdict" aria-live="polite"></p><p class="scr">Somebody wrote on the door: "The mummies had it easier."</p><button id="flush">Flush and get out of here</button></div></section>
+</div></main>
+<style>
+#end{border:0;padding:0;background:var(--door);color:#fff;max-width:480px;width:calc(100% - 32px);border-radius:8px}#end::backdrop{background:rgba(10,25,21,.85)}#end div{padding:24px 20px}#end h2{font-size:34px}#end p{margin:12px 0;font-size:18px}
+#end a,#end button{display:block;width:100%;text-align:center;min-height:50px;padding:12px;margin-top:10px;border:0;border-radius:8px;background:#ffd23f;color:var(--ink);font-weight:800;text-decoration:none}#end button{background:#fff}
+</style><dialog id="end" aria-labelledby="eh"><div><h2 id="eh">Trip 14 of 39</h2><p id="e1"></p><p id="e2"></p><p id="e3"></p><a href="/watch/today-saturday-december-26-2026/">See his whole Saturday</a><a href="/links/">Everything else he does</a><button id="again" type="button">Go again. He will.</button></div></dialog>
+<style>footer{padding:16px 0 30px;font-size:14px;color:#dcece6}</style>
+<footer><div class="w"><p><a href="/hoops/" style="color:#fff">Look up hoops</a> &nbsp; <a href="/free-throws/" style="color:#fff">Free throw reports</a> &nbsp; <a href="/half-birthdays/" style="color:#fff">Half-birthdays</a> &nbsp; <a href="/tunes/" style="color:#fff">Music</a></p>Free throws are through December 23, added up from box scores, not counting the Cup final. The games, channels, half-birthdays and movie ratings are real. The people texting him are not.</div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+const T=[
+{n:'His notebook',ask:1,m:[['Notebook','Look something up. A player, a team, a movie, or who shoots the best free throws.']],o:[],c:['Jordan Poole','Alec Burleson','Top 20 free throws','Best movies','Pacino','Suns']},
+{n:'The guys',m:[['Ray','name a guy'],['Dutch','ricky proehl'],['Ray','jamal mashburn'],['Walt','horace grant. with the goggles'],['Ray',"your turn. who's your guy"]],
+ o:[['Bo Kimble. Shot the first one left-handed for his friend.',[['Walt','oh man'],['Ray','ok that is THE guy']],[['Now somebody name a guy worse at free throws than Gobert.',[['Dutch','me'],['Walt','confirmed. i was there']]],['I have to go. My laptop is alone.',[['Ray','alone WHERE'],['Walt','he is at the museum again']]]]],
+ ['Rick Barry. Underhand. Never apologized.',[['Dutch','my dad shot like that'],['Dutch','my dad was terrible']],[['Did he at least follow through?',[['Dutch','he followed through on nothing'],['Ray','whoa']]],['Rick Barry shot 90 percent, Dutch.',[['Dutch','my dad shot 9 percent'],['Dutch','same motion']]]]],
+ ["I'm in a meeting.",[['Ray','you are on the toilet'],['Ray','it is your day off']],[['It is a working lunch.',[['Walt','please never say that again']]],['The coffee here is too strong.',[['Ray','you say that everywhere'],['Dutch','maybe it is not the coffee']]]]]]},
+{n:'M. Piémont',m:[['M. Piémont','Forgive me. Where does one watch the Trail Blazers on Saturday?']],
+ o:[['League Pass, sir. 1 o\'clock, at Washington.',[['M. Piémont','You are a prince. What is League Pass?']],[['It is every game, sir. You pay once.',[['M. Piémont','Every game? Who has the time?'],['M. Piémont','Never mind. I remember who I am speaking to.']]],['I will come up and set it on your television.',[['M. Piémont','You did that in October.'],['M. Piémont','I believe it is still on.']]]]],
+ ['1 o\'clock, sir. And Yang Hansen turns 21½ that day.',[['M. Piémont','I must sit down.'],['M. Piémont','Is there a card?']],[['There is a card, sir. I need envelopes.',[['M. Piémont','I have envelopes. I have had them since 1988.']]],['Yes. Would you like to sign it?',[['M. Piémont','I would like to write a paragraph.'],['M. Piémont','Two, if there is room.']]]]],
+ ['Sir, how did you get this number?',[['M. Piémont','You gave it to me. At the sinks.']],[['I give everyone that number, sir.',[['M. Piémont','I had thought it was only me.']]],['Of course, sir. League Pass, 1 o\'clock.',[['M. Piémont','Until the sinks, then.']]]]]]},
+{n:'New member?',m:[['Prospective member','Hi! Quick question, is there parking near the club?']],
+ o:[['There is. Did you grow up in Kennewick, Washington?',[['Prospective member','...yes?'],['Prospective member','how did you know that']],[['It was on your card. I read the cards.',[['Prospective member','all of them??'],['Prospective member','ok honestly that is kind of nice']]],['Tyler Bilodeau of the Nets is from there.',[['Prospective member','WAIT. i know exactly who that is'],['Prospective member','forget the parking']]]]],
+ ['The Nets are home Saturday at 6. Tyler Bilodeau is from your hometown.',[['Prospective member','WAIT. i know exactly who that is'],['Prospective member','getting tickets. forget the parking']],[['Take the train. There is no parking there either.',[['Prospective member','you are very good at this']]],['Watch the T-shirt toss. It is the best part.',[['Prospective member','better than the basketball?'],['Prospective member','ok i looked up their record. yes']]]]],
+ ['No.',[['Prospective member','ok thank you for being honest']],[['The bathrooms are excellent, though.',[['Prospective member','that was my second question']]]]]]},
+{n:'Doctor',m:[['Dr. Office','Can we do Tuesday at 7 p.m. for a check-in?']],
+ o:[["I can't. Mexico is playing.",[['Dr. Office','You said that last week.'],['Dr. Office','Who is winning?']],[['I will send you the link.',[['Dr. Office','This does not count as a session.'],['Dr. Office','Send the link.']]],['Wednesday is Venezuela.',[['Dr. Office','And Thursday?'],['Dr. Office','Do not say Australia.']]]]],
+ ['In place of talking, may I submit my notes?',[['Dr. Office','How many pages?'],['Dr. Office','Never mind. Yes.']],[['There is a chart.',[['Dr. Office','Of course there is.']]],['Some of it is about Clint Eastwood.',[['Dr. Office','How much of it?'],['Dr. Office','I see. We should talk.']]]]],
+ ['I only went twice last night.',[['Dr. Office','Your notes say six.']],[['Two of those were for the same coffee.',[['Dr. Office','That is not how it works.']]],['You read the notes?',[['Dr. Office','I look forward to the notes.']]]]]]},
+{n:'Dutch is wrong',m:[['Dutch','magic johnson is overrated. there i said it'],['Walt','here we go'],['Ray','somebody wake up the bathroom guy']],
+ o:[['He was a rookie. Kareem got hurt, so Magic played center in the last game of the Finals. He made all 14 free throws.',[['Dutch','...'],['Walt','goodnight everybody']],[['He also had 42 points that night, Dutch.',[['Dutch','42'],['Dutch','ok. he was fine']]],['Take your time.',[['Dutch','ok but what about his jump shot'],['Ray','let it go man']]]]],
+ ['Dutch, what did you shoot in high school?',[['Dutch','that is not relevant'],['Walt','he was the manager']],[['It is an honorable job.',[['Dutch','thank you'],['Dutch','i did the towels']]],['I respect the towels.',[['Dutch','finally somebody does']]]]],
+ ["I'm not doing this from here.",[['Ray','from where'],['Ray','oh no']],[['The museum.',[['Walt','which floor'],['Ray','WHY does that matter']]]]]]}];
+T.forEach(t=>t.start=t.o);
+let cur=0,sent=0,left=540;T.forEach((t,i)=>t.un=i>1);const count=()=>$('cnt').textContent=sent+(sent==1?' text sent':' texts sent');
+const bub=(who,txt,me)=>{const d=document.createElement('div');d.className='b'+(me?' me':'');if(!me){const s=document.createElement('small');s.textContent=who;d.append(s)}d.append(txt);return d};
+function draw(){const t=T[cur];$('thr').replaceChildren(...T.map((x,i)=>{const b=document.createElement('button');b.type='button';b.textContent=x.n;b.setAttribute('aria-pressed',i==cur);if(x.un)b.className='un';b.onclick=()=>{cur=i;x.un=false;$('say').value='';draw()};return b}));
+$('msgs').replaceChildren(...t.m.map(a=>bub(a[0],a[1],a[2])));$('msgs').scrollTop=1e6;const on=$('thr').children[cur];$('thr').scrollLeft=on.offsetLeft-$('thr').offsetLeft-60;
+$('opts').replaceChildren(...t.o.map((o,i)=>{const b=document.createElement('button');b.type='button';b.textContent=o[0];b.onclick=()=>{$('say').value=o[0];$('snd').classList.add('go');$('f').scrollIntoView({block:'nearest'})};return b}),...(!t.o.length&&!t.ask&&!t.c&&t.done?[nextB()]:[]),...(t.c||[]).map(q=>{const b=document.createElement('button');b.type='button';b.className='c';b.textContent=q;b.onclick=()=>say(q);return b}));
+$('say').placeholder=t.ask?'Type any name':'Pick one, or type your own'}
+$('f').onsubmit=e=>{e.preventDefault();say($('say').value.trim())};
+function nextB(){const k=T.findIndex((x,i)=>i&&!x.done);const b=document.createElement('button');b.type='button';b.className='c';b.textContent=k>0?'Next text: '+T[k].n:'Everybody is answered. Wrap it up.';b.onclick=()=>{if(k>0){cur=k;T[k].un=false;draw();$('phone').scrollIntoView()}else $('t-rate').click()};return b}
+const hit_=p=>{try{window.goatcounter&&goatcounter.count({path:'stall-'+p,title:'Stall: '+p,event:true})}catch(e){}};
+function say(v){if(v)hit_(T[cur].ask?'lookup':'text');$('snd').classList.remove('go');if(!v)return;const t=T[cur],k=t.o.findIndex(o=>o[0]==v);$('say').value='';t.m.push(['',v,1]);if(!t.ask){sent++;count()}
+const hit=k<0&&look(v,t);t.c=hit?hit.c:t.ask?t.c:null;const w=t.ask?'Notebook':t.m.findLast(a=>!a[2])[0];let nx=null;const o=k>=0?t.o[k]:null;if(o){nx=o[2]||[];t.o=[]}
+const small=/^(yes|yeah|yep|sure|ok|okay|of course)\b/i.test(v)?'yes':/^(no|nope|nah)\b/i.test(v)?'no':/^(hi|hey|hello|yo|sup)\b/i.test(v)?'hi':/^(thanks|thank you|thx)\b/i.test(v)?'ty':/^(lol|haha|ha)/i.test(v)?'lol':'';
+const S1={yes:['good. good','I knew it','perfect, sir'],no:['fair enough','that is what I was afraid of'],hi:['oh good, you are alive','there he is'],ty:['no, thank YOU','of course'],lol:['I am serious','it is not funny. ok it is a little funny']};
+const N1={yes:'Yes what? Give me a name.',no:'Fine. The notebook is patient.',hi:'Hello. Give me a name. A player, a team or a movie.',ty:'You are welcome. That is what the notebook is for.',lol:'The notebook does not laugh. It takes notes.'};
+const back=o?o[1]:hit?hit.a.map(x=>[w,x]):t.ask?[['Notebook',N1[small]||(D?'Not in here. I have current NBA and MLB players, NBA teams, and my movies.':'Give me a second. The signal is bad in here.')]]:[[w,small?S1[small][sent%S1[small].length]:['did you mean to send that','are you ok in there','I will need a minute with that','that is the most you thing you have ever said'][sent%4]]];
+if(o&&!nx.length)t.done=true;draw();
+back.forEach((r,i)=>setTimeout(()=>{t.m.push(r);if(T[cur]!=t)t.un=true;if(nx&&i==back.length-1)t.o=nx;draw()},700*(i+1)))}
+
+let D=null;fetch('data.json').then(x=>x.json()).then(j=>{D=j;const q=j.nba.filter(p=>p[6]>=60).sort((a,b)=>b[5]/b[6]-a[5]/a[6]);q.forEach((p,i)=>p.rk=i+1);j.top=q;films('worst')}).catch(()=>{});
+const nm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/\b(the|jr|ii|iii)\b/g,'').replace(/\s+/g,' ').trim();
+const MO=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const half=d=>{let[y,m,k]=d.split('-').map(Number);m=(m+5)%12+1;const last=[31,28,31,30,31,30,31,31,30,31,30,31][m-1];return MO[m-1]+' '+Math.min(k,last)};
+const next=d=>{const[y]=d.split('-').map(Number),h=half(d),n=new Date(),m=MO.indexOf(h.split(' ')[0]),k=+h.split(' ')[1];let Y=n.getFullYear();const t=new Date(Y,m,k),td=new Date(n.getFullYear(),n.getMonth(),n.getDate());if(+t==+td)return `He is ${age(d,Y,m)}½ TODAY.`;if(t<td)Y++;return `He turns ${age(d,Y,m)}½ on ${h}, ${Y}.`};
+const age=(d,Y,m)=>{const[y,bm]=d.split('-').map(Number);return Y-y-(m<bm-1?1:0)};
+const bd=d=>{const[y,m,k]=d.split('-').map(Number);return MO[m-1]+' '+k+', '+y};
+const pc=p=>(100*p[5]/p[6]).toFixed(1)+'%',ln=p=>`${p[5]}-for-${p[6]}`;
+const game=t=>{const g=D.games.find(g=>g[0]==t||g[1]==t);return g?`${g[0]} at ${g[1]}, ${g[2]} Eastern on Saturday. ${g[3]}.`:`The ${t} are off Saturday. So am I, in theory.`};
+let who=null;
+const used={},seen=[];
+const back2=()=>seen.filter(x=>x!=(who&&who[0])).slice(-3).reverse().map(x=>'Back to '+x);
+const chips=p=>{used[p[0]]??=p.length>6?{'free throws':1}:{};if(!seen.includes(p[0]))seen.push(p[0]);const L=['Free throws?','Half-birthday?','Where is he from?',p.length>6?'On TV Saturday?':'Is he playing?'].filter(x=>!used[p[0]][nm(x)]);return[...L,...back2(),...(L.length?[]:p.length>6?D.nba.filter(z=>z[1]==p[1]&&z[0]!=p[0]&&z[6]>40).slice(0,3).map(z=>z[0]):D.mlb.filter(z=>z[1]==p[1]&&z[0]!=p[0]&&z[2]!='P').slice(0,3).map(z=>z[0])),'Look up somebody else']};
+function nba(p){who=p;const a=[`${p[0]}, ${p[1]}. ${p[8]} points a game.`];a.push(p[6]?`${ln(p)} at the line, ${pc(p)}.`+(p.rk&&p.rk<=20?` That is No. ${p.rk} in the league. Top 20. I would let him in the pool.`:p[6]>=10&&p[5]/p[6]<.5?' That is a bathroom emergency.':p[6]>=10&&p[5]/p[6]<.7?' Clogged.':''):'He has not shot a free throw yet. I worry about him.');return{a,c:chips(p)}}
+function mlb(p){who=p;return{a:[`${p[0]}, ${p[1]}, ${p[2]}.`,p[5]?`First game: ${bd(p[5])}.`:'No big league games yet.'],c:chips(p)}}
+const film=m=>`${m[0]} (${m[1]}), ${m[2]}`;
+function look(v,t){if(!D)return null;if(v=='Look up somebody else'){who=null;return{a:['Go ahead. The notebook is open.'],c:['Top 20 free throws','Best movies','Suns',...back2()]}}
+if(v.startsWith('Back to '))v=v.slice(8);const q=nm(v);if(!q)return null;
+if(who&&/^(free throws|half ?birthday|where is he from|on tv saturday|is he playing)$/.test(q)){const p=who,n=p.length>6;(used[p[0]]??={})[q]=1;return{a:[/^free/.test(q)?(n?`${ln(p)}, ${pc(p)}, through Wednesday.`+(p.rk?` No. ${p.rk} of ${D.top.length} guys with 60 or more.`:' Not enough attempts to rank.'):'Baseball. No free throws. It is their one flaw. The closest I have is Albert Pujols, who played in the 2023 NBA celebrity game.'):/^half/.test(q)?`Born ${bd(p[3])}. ${next(p[3])} I will make a card.`:/from$/.test(q)?`${p[4]||'I do not have it written down'}.`:n?game(p[1]):'No MLB until the lockout ends. There is winter ball tonight, though.'],c:chips(p)}}
+if(/free throw|top ?20|\bft\b/.test(q)){return{a:['Top 20, 60 attempts or more, through Wednesday:',D.top.slice(0,20).map(p=>`${p.rk}. ${p[0]}, ${pc(p)}`).join('\n')],c:D.top.slice(0,5).map(p=>p[0])}}
+if(/best movie|top movie|favorite movie|^movies?$/.test(q)){const b=[...D.mov].sort((a,b)=>b[2]-a[2]).slice(0,10);return{a:['My ten best:',b.map(film).join('\n')],c:['Pacino','De Niro','Clint Eastwood','Hackman']}}
+if(/tomorrow|tonight|saturday|schedule|games|on tv/.test(q))return{a:['Saturday, all Eastern:',D.games.map(g=>`${g[0]} at ${g[1]}, ${g[2]}`).join('\n')],c:['Suns','Nets','Blazers']};
+const LG={'michael jordan':[83.5],'magic johnson':[84.8],'larry bird':[88.6],'shaquille oneal':[52.7],'shaq':[52.7],'wilt chamberlain':[51.1],'kareem abduljabbar':[72.1],'kobe bryant':[83.7],'reggie miller':[88.8],'steve nash':[90.4],'mark price':[90.4],'dirk nowitzki':[87.9],'ben wallace':[41.4]};
+if(q=='albert pujols'||q=='pujols')return{a:['Retired. 703 home runs, first base, the Cardinals twice.','He played in the 2023 NBA celebrity game. I do not have his free throws written down, and it bothers me.'],c:['Alec Burleson','Cardinals',...back2()]};
+if(LG[q]){const x=LG[q][0];return{a:['He is retired. I only do current players.',`But since you asked, ${x}% for his career.`+(x>=88?' Royalty.':x<55?' We do not discuss it at the sinks.':'')],c:['Top 20 free throws','Jordan Poole']}}
+const ex=[...D.nba.map(p=>[p,nba]),...D.mlb.map(p=>[p,mlb])].filter(z=>nm(z[0][0])==q);if(ex.length)return ex[0][1](ex[0][0]);
+const hits=(L,f)=>{const s=' '+q+' ';let e=L.filter(p=>s.includes(' '+nm(p[0])+' '));if(!e.length){e=L.filter(p=>nm(p[0]).split(' ').slice(1).join(' ')==q||nm(p[0]).split(' ').pop()==q);if(!e.length&&q.length>3)e=L.filter(p=>q.split(' ').some(w=>w.length>4&&nm(p[0]).split(' ').pop()==w))}return e};
+const mv=D.mov.filter(m=>nm(m[0])==q);if(mv.length)return{a:[`${film(mv[0])}. Directed by ${mv[0][3]}.`,mv[0][2]>=9.5?'Do not pause that one.':mv[0][2]>=9?'I only paused it twice.':mv[0][2]>=8?'I paused it plenty.':'I watched it at double speed.'],c:[mv[0][3],mv[0][4].split(', ')[0]]};
+const tm=[...new Set(D.nba.map(p=>p[1]))].find(x=>q.split(' ').some(w=>nm(x).split(' ').pop()==w||w=='mavs'&&x=='Mavericks'||w=='wolves'&&x=='Timberwolves'||w=='sixers'&&x=='76ers'));
+const n=hits(D.nba),b=hits(D.mlb),all=[...n,...b];
+if(all.length==1||(all.length>1&&nm(all[0][0])==q))return n.length?nba(n[0]):mlb(b[0]);
+const pp=D.mov.filter(m=>nm(m[3]+' '+m[4]).includes(q)&&q.length>3).sort((a,b)=>b[2]-a[2]);if(pp.length&&!all.length)return{a:[pp.length+' in the log. Best first:',pp.slice(0,8).map(film).join('\n')],c:pp.slice(0,3).map(m=>m[0])};
+if(tm&&!all.length){const f=D.nba.filter(p=>p[1]==tm&&p[6]>=30).sort((a,b)=>b[5]/b[6]-a[5]/a[6]);return{a:[game(tm),`Best at the line: ${f[0][0]}, ${pc(f[0])}. Worst: ${f.at(-1)[0]}, ${pc(f.at(-1))}.`],c:f.slice(0,3).map(p=>p[0])}}
+if(all.length)return{a:[q.includes(' ')?`I do not have ${v}. I only do current players. I do have these:`:'Which one?'],c:all.slice(0,8).map(p=>p[0])};
+const bt=[...new Set(D.mlb.map(p=>p[1]))].find(x=>nm(x).endsWith(q)&&q.length>3);if(bt){const f=D.mlb.filter(p=>p[1]==bt);return{a:[`${bt}. No MLB until the lockout ends.`,`${f.length} on the roster I have. Ask me about one.`],c:f.filter(p=>p[2]!='P').slice(0,6).map(p=>p[0])}}
+return null}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>{const on=x==b;x.setAttribute('aria-selected',on);$(x.dataset.s).hidden=!on})});
+const row=(a,b)=>`<p class="r"><span>${a}</span><i>${b}</i></p>`;
+function films(k){if(!D)return;const f=[...D.mov].sort((a,b)=>k=='old'?a[1]-b[1]:k=='worst'?a[2]-b[2]:b[2]-a[2]);$('films').innerHTML=f.map(m=>row(m[0]+', '+m[1],m[2].toFixed(1))+(m[0]=='Killers of the Flower Moon'?'<p>I liked it. I will never watch it again.</p>':'')).join('')}
+document.querySelectorAll('.srt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.srt button').forEach(x=>x.setAttribute('aria-pressed',x==b));films(b.dataset.k)});
+$('games').innerHTML=[['Sydney at Brisbane','3 a.m.'],['Blazers at Wizards','1 p.m.'],['Hornets at Hawks','3:30'],['Pacers at Jazz','5:00'],['Pelicans at Nets','6:00'],['Raptors at Magic','7:00'],['Pistons at Bulls','8:00'],['Suns at Mavs, NBA TV','8:00'],['Grizzlies at Clippers','10:30']].map(a=>row(...a)).join('');
+const S=['Quiet','Paper','Lighting','Door gap'];
+$('sl').innerHTML=S.map((s,i)=>`<label for="s${i}"><span>${s}</span><input type="range" id="s${i}" min="0" max="10" value="${[9,6,8,2][i]}"><output id="o${i}"></output></label>`).join('');
+function rate(){const v=S.map((s,i)=>{const n=+$('s'+i).value;$('o'+i).textContent=n;return n}),a=v.reduce((x,y)=>x+y)/4;$('verdict').textContent=a.toFixed(1)+(a>=9?'. Royal flush. Tell the curator.':a>=7?'. Would return. Probably today.':a>=4?'. Respectable. Better than the coffee.':'. Bathroom emergency.')}
+S.forEach((s,i)=>$('s'+i).oninput=rate);rate();
+$('flush').onclick=()=>{const u=540-left,a=S.reduce((x,_,i)=>x+ +$('s'+i).value,0)/4;
+$('e1').textContent=`In and out in ${u<60?'':Math.floor(u/60)+(u<120?' minute and ':' minutes and ')}${u%60} seconds.`+(u<120?' A professional.':u<540?' Respectable.':' They sent someone to check on him.');
+$('e2').textContent=(sent?`${sent} text${sent==1?'':'s'} sent. `:'You answered nobody. Ray is worried. ')+`Bathroom: ${a.toFixed(1)} out of 10.`;
+$('e3').textContent=left>240?'The laptop is still there. So is the coffee. He should not finish it.':left>0?'The laptop is still there. A family of four is sitting around it.':'The table is gone. The laptop is with security. They are watching his movie.';
+$('end').showModal();hit_('flush')};
+$('again').onclick=()=>location.reload();
+setInterval(()=>{if(left>0)left--;$('clock').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');$('lapmsg').textContent=left>420?'until somebody takes the table':left>240?'A woman is looking at the laptop':left>60?'A family of four is circling':left>0?'Somebody has put a coat on the chair':'The table is gone. The laptop is with security.'},1000);
+draw();
+if(location.hash=='#log')$('t-log').click();
+}</script><script data-goatcounter="https://bigbanonos.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script></body></html>
