@@ -9,6 +9,7 @@ born: "June 26, 1974, New Jersey"
 video: "/half-birthdays/derek-jeter.mp4"
 card: "/half-birthdays/derek-jeter.jpg"
 alt: "Derek Jeter turns 52 and a half. Half-birthday graphic, posing for fans at Yankee Stadium as a rookie in May 1996."
+instagram: "https://www.instagram.com/p/DhbE3yIoR4_/"
 credit: "Photo: Y2kcrazyjoker4 / CC BY-SA 4.0, via Wikimedia Commons (cropped)"
 sources:
   - {name: "Wikipedia", url: "https://en.wikipedia.org/wiki/Derek_Jeter"}

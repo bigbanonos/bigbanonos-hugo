@@ -9,6 +9,7 @@ born: "June 26, 2005, Zibo, China"
 video: "/half-birthdays/yang-hansen.mp4"
 card: "/half-birthdays/yang-hansen.jpg"
 alt: "Yang Hansen turns 21 and a half. Half-birthday graphic, passing to a cutting Micah Potter against the Nets in Brooklyn on December 21, 2026."
+instagram: "https://www.instagram.com/p/Dha_EOooa_J/"
 credit: "Photo: BigBanonos"
 sources:
   - {name: "FIBA", url: "https://www.fiba.basketball/en/players/322220"}
