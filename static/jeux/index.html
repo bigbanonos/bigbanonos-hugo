@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les Jeux: Spin the NBA Wheel, Guess the Salary, Spell the Name | BigBanonos</title>
+<meta name="description" content="Four NBA games with real stats. Spin the wheel for a player to follow all week, guess what he makes, spell the mystery name, and answer in the form of a question.">
+<link rel="canonical" href="https://bigbanonos.com/jeux/">
+<link rel="icon" href="/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#0a0a0a;--paper:#fff8ec;--bleu:#1e3fae;--rouge:#e0213f;--acid:#c6ff3d}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.k,button.b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05}
+h1,h2,h3{margin:0;text-wrap:balance}button{font:inherit;color:inherit;cursor:pointer}[hidden]{display:none!important}
+a{color:var(--bleu)}:focus-visible{outline:4px solid #ff9d00;outline-offset:2px}
+.w{max-width:980px;margin:auto;padding:0 18px}
+.top{background:linear-gradient(90deg,var(--bleu) 0 33.33%,#fff 0 66.66%,var(--rouge) 0);border-bottom:4px solid var(--ink)}
+.top .in{max-width:980px;margin:auto;padding:20px 18px;display:flex;align-items:end;justify-content:center;min-height:230px}
+.sign{background:var(--paper);border:4px solid var(--ink);padding:18px 22px;text-align:center;max-width:560px}
+.sign h1{font-size:clamp(46px,11vw,92px);letter-spacing:-.03em}.sign p{margin:8px 0 0}
+.bar{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;align-items:center;padding:12px 0;font-size:16px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:8px 0 22px}
+.tabs button{border:4px solid var(--ink);border-radius:14px;background:#fff;padding:14px 12px;text-align:left;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.tabs b{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:21px;line-height:1.05}.tabs span{font-size:15px;line-height:1.3}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--acid)}
+.say{border-left:10px solid var(--rouge);background:#fff;padding:14px 16px;margin:0 0 20px;font-size:18px;font-weight:600;min-height:58px}
+.b{border:4px solid var(--ink);border-radius:14px;background:var(--acid);padding:14px 22px;font-size:20px;min-height:56px}.b.w2{background:#fff}.b:disabled{opacity:.45;cursor:default}
+.roue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:center}
+.wh{position:relative;max-width:460px;width:100%;margin:auto;padding-top:30px}.wh svg{display:block;width:100%;height:auto}.wh .ptr{position:absolute;top:0;left:50%;transform:translateX(-50%);width:36px;height:42px;z-index:2}
+#rot{transform-origin:200px 200px;transition:transform 4.6s cubic-bezier(.12,.72,.08,1)}
+.mlle{max-width:230px;display:block;margin:0 auto 10px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.card{border:4px solid var(--ink);border-radius:16px;background:#fff;overflow:hidden;margin:22px 0}.card .hd{background:var(--c,#0a0a0a);color:#fff;padding:18px 20px}.card .hd h2{font-size:clamp(30px,6vw,48px)}.card .hd p{margin:4px 0 0;font-weight:600}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}.st div{padding:14px 18px;border-top:3px solid var(--ink)}.st .k{font-size:26px}.st span{display:block;font-size:15px;color:#444}
+.card .bd{padding:16px 20px;border-top:3px solid var(--ink)}.card ul{list-style:none;margin:8px 0 0;padding:0}.card li{padding:8px 0;border-top:1px solid #ddd3c0;display:flex;justify-content:space-between;gap:12px}.card li span{text-align:right;color:#444;font-size:16px}
+.big{font-size:clamp(34px,8vw,64px);font-family:"Archivo Black",sans-serif;line-height:1;margin:10px 0}
+input[type=range]{width:100%;height:44px;accent-color:var(--rouge);margin:0}
+.nom{display:flex;flex-wrap:wrap;gap:14px 22px;margin:18px 0}.nom div{display:flex;flex-wrap:wrap;gap:5px}.nom i{font:400 clamp(22px,5.4vw,40px)/1.25 "Archivo Black",sans-serif;font-style:normal;width:1.28em;text-align:center;background:#fff;border:3px solid var(--ink);border-radius:8px}.nom i.e{background:var(--bleu)}.nom i.x{border:0;background:none;width:.5em}
+.kb{display:grid;gap:6px;max-width:640px}.kb div{display:flex;gap:6px;justify-content:center}.kb button{flex:1 1 0;max-width:60px;min-height:50px;border:3px solid var(--ink);border-radius:9px;background:#fff;font-weight:800;padding:0;font-size:18px}.kb button:disabled{opacity:.28}.kb button.ok{background:var(--acid);opacity:1}
+.bag{max-width:520px;width:100%;height:auto;display:block;margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.grid h3{background:var(--bleu);color:#fff;padding:12px 6px;text-align:center;font-size:clamp(12px,2.3vw,19px);display:grid;place-items:center;min-height:74px;hyphens:manual}.grid button{background:var(--bleu);color:#ffd84a;border:0;font:400 clamp(22px,5vw,40px)/1 "Archivo Black",sans-serif;min-height:78px}.grid button:disabled{background:#d9d0bd;color:#7a7263;font-size:clamp(14px,2.6vw,20px)}
+.q{background:var(--bleu);color:#fff;padding:26px 22px;border-radius:14px;margin:0 0 14px}.q p{margin:0;font-size:clamp(22px,4.6vw,34px);font-weight:800;line-height:1.2}.q small{display:block;font-size:16px;margin-bottom:10px;color:#ffd84a;font-weight:700}
+.op{display:grid;grid-template-columns:1fr 1fr;gap:10px}.op button{border:4px solid var(--ink);border-radius:12px;background:#fff;padding:14px;text-align:left;font-weight:800;min-height:60px}.op button.y{background:var(--acid)}.op button.n{background:#ffc9cf}
+.nxt{position:sticky;bottom:0;z-index:20;display:grid;grid-template-columns:auto 1fr 1fr;gap:8px;max-width:980px;margin:34px auto 0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:4px solid var(--ink);font-family:"Archivo Black",sans-serif}.nxt a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:6px 10px;border:3px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);text-decoration:none;font-size:14px;text-align:center;line-height:1.15}.nxt .h{background:var(--ink);color:var(--acid)}.nxt .n{background:var(--acid)}
+.fine{font-size:15px;color:#444}
+@media(max-width:720px){.tabs{grid-template-columns:1fr 1fr}.tabs button{min-height:92px}.roue{grid-template-columns:1fr}.op{grid-template-columns:1fr}.top .in{min-height:190px}.mlle{max-width:150px}}
+@media(prefers-reduced-motion:reduce){#rot{transition:none}}
+</style></head><body>
+<header class="top"><div class="in"><div class="sign"><h1>Les Jeux</h1><p>Four NBA games. Real stats. The French is only decoration.</p></div></div></header>
+<main class="w">
+<div class="bar"><span><b id="pts">0</b> points this visit</span><span>French players count double. <a href="/#bathroom">Spend points in the bathroom</a></span></div>
+<div class="tabs" id="tabs">
+<button type="button" data-g="roue" aria-pressed="true"><b>La Roue</b><span>Spin for a team, then a player to follow all week</span></button>
+<button type="button" data-g="combien" aria-pressed="false"><b>Combien?</b><span>Guess what he makes. Don't go over</span></button>
+<button type="button" data-g="nom" aria-pressed="false"><b>Le Nom Mystère</b><span>Spell his name before the baguette's gone</span></button>
+<button type="button" data-g="qui" aria-pressed="false"><b>Qui Est?</b><span>I give the answer. You ask the question</span></button>
+</div>
+<p class="say" id="say" aria-live="polite">Pull up a chair. I'm not supposed to have a favorite team. It's France.</p>
+
+<section id="g-roue"><div class="roue"><div class="wh"><svg class="ptr" viewBox="0 0 44 52" aria-hidden="true"><path d="M4 3h36L22 48z" fill="#e0213f" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"/></svg><svg viewBox="0 0 400 400" role="img" aria-label="The wheel"><g id="rot"></g><circle cx="200" cy="200" r="34" fill="#fff8ec" stroke="#0a0a0a" stroke-width="5"/><text x="200" y="207" text-anchor="middle" font-family="Archivo Black,sans-serif" font-size="19">BB</text></svg></div>
+<div><svg class="mlle" viewBox="0 0 240 250" role="img" aria-label="Mademoiselle Danger, in a wide black hat"><rect width="240" height="250" rx="16" fill="#e0213f"/><path d="M34 250c4-44 34-60 64-66h44c30 6 60 22 64 66z" fill="#0a0a0a"/><path d="M103 140h34v40c0 20-34 20-34 0z" fill="#f1c9a8"/><path d="M98 184c10 22 34 22 44 0l6 3c-10 34-46 34-56 0z" fill="#f1c9a8"/><path d="M78 96c0 40 20 66 42 66s42-26 42-66z" fill="#f1c9a8"/><path d="M72 92c-10 34-6 66 14 78 2-26-2-50 4-78zM168 92c10 34 6 66-14 78-2-26 2-50-4-78z" fill="#0a0a0a"/><path d="M8 100c26-34 70-30 90-34C102 34 112 22 134 24c22 2 28 20 30 44 28 2 54 10 68 34-40 14-70 4-112 12-44 8-78 8-112-14z" fill="#0a0a0a"/><path d="M97 72c22 8 46 8 67-2l1 12c-24 8-46 8-69 2z" fill="#c6ff3d"/><path d="M106 140c5-6 10-6 14-3 4-3 9-3 14 3-8 11-20 11-28 0z" fill="#a80e28"/><circle cx="76" cy="150" r="5" fill="#ffd84a"/><circle cx="164" cy="150" r="5" fill="#ffd84a"/></svg>
+<p style="text-align:center;margin:0 0 8px"><b>Mademoiselle Danger</b> runs the wheel. Nobody knows who hired her.</p>
+<div class="act" style="justify-content:center"><button class="b" id="spin" type="button">Spin for a team</button></div><p id="wk" style="text-align:center"></p></div></div><div id="hw"></div></section>
+
+<section id="g-combien" hidden><div id="cb"></div></section>
+<section id="g-nom" hidden><div id="nm"></div></section>
+<section id="g-qui" hidden><div id="qu"></div></section>
+<p class="fine" id="src" style="margin-top:30px"></p>
+</main>
+<nav class="nxt" aria-label="Keep going"><a class="h" href="/">Home</a><a href="/hoops/">NBA Guess Who</a><a class="n" href="/nba/">My team today →</a></nav>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},D,TM={},pts=0,G='roue',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function say(t){$('say').textContent=t}
+function rnd(n){return Math.floor(Math.random()*n)}function pick(a){return a[rnd(a.length)]}
+function mix(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=rnd(i+1),t=a[i];a[i]=a[j];a[j]=t}return a}
+function fr(p){return p.k==='France'||p.n==='Zaccharie Risacher'}
+function give(n){pts+=n;$('pts').textContent=pts;try{var o=JSON.parse(localStorage.getItem('bbBathroom')||'{}');o.p=(+o.p||0)+n;localStorage.setItem('bbBathroom',JSON.stringify(o))}catch(e){}}
+function money(n){return '$'+(n/1e6).toFixed(1)+' million'}
+function av(p){return p.pt+' points, '+p.r+' rebounds, '+p.as+' assists'}
+function T(p){return TM[p.t]}
+function lum(h){return parseInt(h.slice(1,3),16)*.299+parseInt(h.slice(3,5),16)*.587+parseInt(h.slice(5,7),16)*.114}
+
+/* wheel */
+var ang=0,stage='team',list=[],team=null;
+function wheel(items){list=items;var n=items.length,a=360/n,h='';items.forEach(function(x,i){var s=(i*a-a/2-90)*Math.PI/180,e=(i*a+a/2-90)*Math.PI/180,R=192;
+ h+='<path d="M200 200L'+(200+R*Math.cos(s)).toFixed(1)+' '+(200+R*Math.sin(s)).toFixed(1)+'A'+R+' '+R+' 0 0 1 '+(200+R*Math.cos(e)).toFixed(1)+' '+(200+R*Math.sin(e)).toFixed(1)+'Z" fill="'+x.c+'" stroke="#0a0a0a" stroke-width="2"/><text transform="rotate('+(i*a-90)+' 200 200)" x="384" y="200" text-anchor="end" dominant-baseline="central" font-family="Archivo Black,sans-serif" font-size="'+(n>20?12.5:Math.min(17,230/x.l.length))+'" fill="'+(lum(x.c)>150?'#0a0a0a':'#fff')+'">'+esc(x.l)+'</text>'});
+ var r=$('rot');r.style.transition='none';ang=0;r.style.transform='rotate(0deg)';r.innerHTML=h;r.getBoundingClientRect();r.style.transition=''}
+function spin(done){var n=list.length,i=rnd(n),a=360/n,to=360-i*a+(Math.random()-.5)*a*.7;ang=ang-ang%360+360*5+to;$('rot').style.transform='rotate('+ang+'deg)';$('spin').disabled=true;setTimeout(function(){$('spin').disabled=false;done(list[i])},calm?50:4700)}
+function teams(){stage='team';wheel(mix(D.teams).map(function(t){return{l:t.n,c:t.c,v:t}}));$('spin').textContent='Spin for a team'}
+function rot(t){return D.p.filter(function(p){return p.t===t.i&&p.g>=5}).sort(function(a,b){return b.m-a.m}).slice(0,10)}
+$('spin').onclick=function(){if(stage==='team'){say(pick(['She never looks at it. She already knows.','Round and round. Don\'t watch her. Watch the wheel.','If it lands on the Clippers, you still have to do it.']));spin(function(x){team=x.v;var c=['#1e3fae','#fff8ec','#e0213f'];stage='player';
+  say('The '+team.n+'. '+pick(['You\'ve got them for a week. Now you need a player.','It could be worse. It could be better. Spin again for the player.','No trading it in. Spin for your player.']));
+  var r=rot(team);wheel(r.map(function(p,i){return{l:p.n.split(' ').slice(1).join(' ')||p.n,c:c[i%3===0&&i===r.length-1?1:i%3],v:p}}));$('spin').textContent='Spin for a player'})}
+ else if(stage==='player')spin(function(x){home(x.v,'Your homework this week');say(x.v.n+'. '+(fr(x.v)?'A Frenchman. I didn\'t touch the wheel.':pick(['Watch him all week. Then tell somebody about him like you always knew.','Good. Learn his free throws. That\'s where you find out about a person.','You\'ll be surprised. That\'s why there\'s a wheel.'])));stage='done';$('spin').textContent='Start over'});
+ else{teams();$('hw').innerHTML='';say('Again? She\'s got all night.')}};
+function home(p,lab,quiet){var t=T(p);
+ $('hw').innerHTML='<article class="card" style="--c:'+t.c+'"><div class="hd"><p>'+esc(lab)+'</p><h2>'+esc(p.n)+'</h2><p>'+esc(t.n)+' · No. '+esc(p.j)+' · '+esc(p.h)+(p.c?' · '+esc(p.c)+', '+esc(p.k==='USA'?p.st:p.k):'')+'</p></div><div class="st">'+[[p.pt,'points'],[p.r,'rebounds'],[p.as,'assists'],[p.hi,'season high'],[p.f[0]+'-'+p.f[1],'free throws']].concat(p.s?[['$'+(p.s/1e6).toFixed(1)+'M','this season']]:[]).map(function(x){return '<div><b class="k">'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('')+'</div><div class="bd"><b>When to watch him</b><ul id="nx"><li>Loading his games</li></ul><div class="act"><button class="b" type="button" id="keep">He\'s my guy</button><a class="b w2" style="text-decoration:none;color:inherit;font-family:Archivo Black,sans-serif;line-height:1.1;display:inline-flex;align-items:center" href="/box/#p'+p.t+'-'+p.i+'">Every game he\'s played</a></div><p style="margin:0"><a href="/nba/'+t.s+'-game-today/">Who\'s out for the '+esc(t.n)+'</a></p></div></article>';
+ $('keep').onclick=function(){try{localStorage.setItem('bbGuy',JSON.stringify({i:p.i,d:Date.now()}))}catch(e){}this.textContent='He\'s your guy';this.disabled=true;say(p.n+' is your guy. He\'ll be here when you come back.')};
+ fetch('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/'+p.t+'/schedule').then(function(r){return r.json()}).then(function(d){var z='America/New_York',L=d.events.filter(function(e){return e.competitions[0].status.type.state==='pre'}).slice(0,4);
+  $('nx').innerHTML=L.map(function(e){var c=e.competitions[0],me,op;c.competitors.forEach(function(x){if(x.team.id===p.t)me=x;else op=x});var b=(c.broadcasts||[]).slice().sort(function(a,b){return (b.market.type==='National')-(a.market.type==='National')})[0],w=new Date(e.date);
+   return '<li><b>'+(me.homeAway==='home'?'vs. ':'at ')+esc((TM[op.team.id]||{n:op.team.displayName}).n)+'</b><span>'+w.toLocaleDateString('en-US',{timeZone:z,weekday:'short',month:'short',day:'numeric'})+', '+w.toLocaleTimeString('en-US',{timeZone:z,hour:'numeric',minute:'2-digit'}).replace(':00','').replace('AM','a.m.').replace('PM','p.m.')+' Eastern, '+esc(b?b.media.shortName:'NBA League Pass')+'</span></li>'}).join('')||'<li>No games left on the schedule</li>'}).catch(function(){$('nx').innerHTML='<li>His schedule didn\'t load. <a href="/nba/'+t.s+'-game-today/">Try his team\'s page</a></li>'});
+ if(!quiet)$('hw').scrollIntoView({behavior:calm?'auto':'smooth',block:'nearest'})}
+function week(){var et=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),w=Math.floor((Date.UTC(et.getFullYear(),et.getMonth(),et.getDate())/864e5+3)/7),L=D.p.filter(function(p){return p.g>=10&&p.m>=22}).sort(function(a,b){return a.i-b.i}),p=L[(w*7919+13)%L.length];
+ $('wk').innerHTML='<b>This week\'s player:</b> <a href="#g-roue" id="wkl">'+esc(p.n)+'</a>, '+esc(T(p).n)+'. Everybody gets the same one until Monday.';$('wkl').onclick=function(e){e.preventDefault();home(p,'This week\'s player');say('She picked '+p.n+' before you got here.')};
+ try{var o=JSON.parse(localStorage.getItem('bbGuy')||'null'),q=o&&D.p.filter(function(x){return x.i===o.i})[0];if(q){home(q,'Your guy',1);$('keep').hidden=true;say('Welcome back. '+q.n+' has been asking about you.')}}catch(e){}}
+
+/* salary */
+var C;
+function combien(){C={n:0,s:0,L:mix(D.p.filter(function(p){return p.s&&p.m>=16&&p.g>=8})).slice(0,5)};say('Five players. Guess what each one makes this season. If you go over, you get nothing.');cq()}
+function cq(){var p=C.L[C.n];if(!p){say(C.s>=35?'You should be somebody\'s agent.':C.s>=15?'Not bad. You\'d overpay, but who hasn\'t.':'Don\'t ever negotiate for me.');$('cb').innerHTML='<p class="big">'+C.s+' points</p><p>They\'re in your bathroom account.</p><button class="b" type="button" id="cn">Five more</button>';$('cn').onclick=combien;return}
+ $('cb').innerHTML='<article class="card" style="--c:'+T(p).c+'"><div class="hd"><p>Player '+(C.n+1)+' of 5</p><h2>'+esc(p.n)+'</h2><p>'+esc(T(p).n)+(p.ag?' · '+p.ag+' years old':'')+(p.y?' · NBA season No. '+p.y:'')+'</p></div><div class="bd"><p style="margin:0"><b>This season:</b> '+av(p)+'</p><p class="big" id="cv">$20.0 million</p><label for="cr">Your guess for this season\'s salary</label><input type="range" id="cr" min="1" max="65" step="0.5" value="20"><div class="act"><button class="b" type="button" id="cg">Lock it in</button></div><p id="cx" style="font-weight:600;min-height:52px;margin:0"></p></div></article>';
+ $('cr').oninput=function(){$('cv').textContent='$'+(+this.value).toFixed(1)+' million'};
+ $('cg').onclick=function(){if(C.done){C.done=0;C.n++;cq();return}var v=+$('cr').value*1e6,d=p.s-v,s=d<-5e4?0:d<=2e6?10:d<=5e6?6:d<=1e7?3:1,x=fr(p)&&s?2:1;s*=x;C.s+=s;if(s)give(s);$('cr').disabled=true;C.done=1;
+  $('cx').textContent=money(p.s)+'. '+(d<-5e4?'You went over by '+money(-d)+'. Nothing.':s+' point'+(s>1?'s':'')+(x>1?', doubled, because he\'s French':'')+'.');
+  say(d<-5e4?pick(['Too rich. It happens to owners, too.','You\'re generous. The members would love you.']):d<=2e6?pick(['How did you know that?','That\'s his number. Don\'t tell him I told you.']):pick(['Low. He\'d be hurt.','A little cheap, but you\'re still in it.']));this.textContent=C.n<4?'Next player':'See my score'}}
+
+/* name */
+var N;
+function clean(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase()}
+function nom(){var p=pick(D.p.filter(function(p){return p.m>=18&&p.g>=8&&p.n.length<=22}));N={p:p,w:clean(p.n),u:{},b:0,o:0};say('Seven bites in the baguette. Every wrong letter, somebody takes one. The keyboard\'s French. I\'m sorry about that.');nd()}
+function nd(){var p=N.p,left=0,h=N.w.split(' ').map(function(w){return '<div>'+w.split('').map(function(c){if(!/[A-Z]/.test(c))return '<i class="x">'+esc(c)+'</i>';var s=N.u[c]||N.o;if(!N.u[c])left++;return '<i class="'+(s?'':'e')+'">'+(s?c:'&nbsp;')+'</i>'}).join('')+'</div>'}).join('');
+ var win=!left,lose=N.b>=7,x=70*N.b;
+ $('nm').innerHTML='<p style="margin:0"><b>The clue:</b> '+esc(T(p).n)+', '+({G:'guard',F:'forward',C:'center'}[p.p]||'player')+'. '+(N.b>2||win||lose?av(p)+'. ':'')+(N.b>4||win||lose?(p.c?'Born in '+esc(p.c)+'. ':'He wears No. '+esc(p.j)+'.'):'')+'</p><div class="nom" role="img" aria-label="'+(win||lose?esc(p.n):N.w.replace(/[A-Z]/g,function(c){return N.u[c]?c:'blank '}))+'">'+h+'</div><svg class="bag" viewBox="0 0 520 76" role="img" aria-label="'+(7-N.b)+' bites of baguette left"><defs><clipPath id="bt"><path d="M0 0h'+(505-x)+'q-14 12 0 25t0 25t0 26H0z"/></clipPath></defs><g clip-path="url(#bt)"><rect x="8" y="14" width="500" height="50" rx="25" fill="#d8923a" stroke="#0a0a0a" stroke-width="4"/>'+[60,130,200,270,340,410].map(function(v){return '<path d="M'+v+' 24l26 28" stroke="#fbe3b3" stroke-width="9" stroke-linecap="round"/>'}).join('')+'</g></svg>'+(win||lose?'<div class="act"><button class="b" type="button" id="nn">Another name</button><button class="b w2" type="button" id="nh">Follow him this week</button></div>':'<div class="kb">'+['AZERTYUIOP','QSDFGHJKLM','WXCVBN'].map(function(r){return '<div>'+r.split('').map(function(c){return '<button type="button" data-c="'+c+'"'+(N.u[c]?' disabled class="'+(N.w.indexOf(c)>=0?'ok':'')+'"':'')+'>'+c+'</button>'}).join('')+'</div>'}).join('')+'</div>');
+ if((win||lose)&&!N.o){N.o=1;if(win){var s=(3+7-N.b)*(fr(p)?2:1);give(s);say(p.n+'. '+s+' points'+(fr(p)?', doubled. Vive la France.':'. '+pick(['There\'s still some bread left.','You can have the heel.'])))}else{say('It was '+p.n+'. The bread\'s gone and nobody\'s eating dinner.');nd()}}
+ if($('nn')){$('nn').onclick=nom;$('nh').onclick=function(){go('roue');home(p,'Your homework this week');say('He\'s yours for the week.')}}}
+function key(c){if(!N||N.o||N.u[c]||!/^[A-Z]$/.test(c))return;N.u[c]=1;if(N.w.indexOf(c)<0){N.b++;if(N.b<7)say(pick(['No '+c+'. Somebody took a bite.','No '+c+'. That was the butter end.','No '+c+'. Keep your voice down, they\'ll all want some.']))}else say(pick(['There\'s '+('AEFHILMNORSX'.indexOf(c)<0?'a ':'an ')+c+'.','Yes. '+c+'.','Good. '+c+'.']));nd();var k=document.querySelector('.kb button:not(:disabled)');if(k&&document.activeElement===document.body)k.focus({preventScroll:true})}
+$('nm').addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(b)key(b.dataset.c)});
+document.addEventListener('keydown',function(e){if(G==='nom'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&/^[a-z]$/i.test(e.key))key(e.key.toUpperCase())});
+
+/* question */
+var Q,CT=[['D\'où?','Where he\'s from',function(p){return p.c&&p.k&&'He was born in '+p.c+', '+(p.k==='USA'?p.st:p.k)+'.'},function(p){return p.c}],
+['La Saison','This season',function(p){return 'He averages '+av(p)+'.'},function(p){return p.pt+'|'+p.r}],
+['La Ligne','At the line',function(p){return p.f[1]>=30&&'He\'s '+p.f[0]+'-for-'+p.f[1]+' on free throws.'},function(p){return p.f.join()}],
+['L\'École','His college',function(p){return p.u&&'He went to '+p.u+' and plays for the '+T(p).n+'.'},function(p){return p.u+'|'+p.t}],
+['Le Numéro','His number',function(p){return p.j&&'He wears No. '+p.j+' for the '+T(p).n+'.'},function(p){return p.j+'|'+p.t}]];
+function tier(v){var L=D.p.filter(function(p){return p.g>=8});return v===10?L.filter(function(p){return p.pt>=21}):v===20?L.filter(function(p){return p.pt>=13&&p.pt<21}):L.filter(function(p){return p.pt>=6&&p.pt<13&&p.m>=17})}
+function qui(){Q={n:0,s:0,b:[],used:{}};[10,20,30].forEach(function(v){CT.forEach(function(c,ci){var pool=mix(tier(v)).filter(function(p){return c[2](p)&&!Q.used[p.i]}),p=pool[0];Q.used[p.i]=1;
+  var src=ci===4?mix(D.p.filter(function(o){return o.t===p.t&&o.g>=3&&o.i!==p.i&&o.j!==p.j})):mix(tier(v)).filter(function(o){return o.i!==p.i&&c[3](o)!==c[3](p)&&!(ci===0&&!o.c)});
+  Q.b.push({c:ci,v:v,p:p,o:mix(src.slice(0,3).concat([p]))})})});say('I\'ll give you the answer. You tell me who it is. Wrong costs you.');qb()}
+function qb(){$('qu').innerHTML='<p style="margin:0 0 10px"><b>'+Q.s+'</b> points on this board</p><div class="grid">'+CT.map(function(c){return '<h3>'+esc(c[0])+'</h3>'}).join('')+Q.b.map(function(b,i){return '<button type="button" data-i="'+i+'"'+(b.d?' disabled':'')+' aria-label="'+esc(CT[b.c][1])+' for '+b.v+'">'+(b.d?(b.d>0?'Oui':'Non'):b.v)+'</button>'}).join('')+'</div>'+(Q.n>=15?'<p class="big">'+Q.s+' points</p><button class="b" type="button" id="qn">New board</button>':'<p class="fine">Left to right: where he\'s from, his season, his free throws, his college, his number.</p>');
+ if($('qn'))$('qn').onclick=qui}
+$('qu').addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(b)ask(Q.b[+b.dataset.i])});
+function ask(b){var c=CT[b.c];$('qu').innerHTML='<div class="q"><small>'+esc(c[0])+' for '+b.v+'</small><p>'+esc(c[2](b.p))+'</p></div><div class="op">'+b.o.map(function(o,i){return '<button type="button" data-o="'+i+'">Qui est '+esc(o.n)+'?</button>'}).join('')+'</div><div class="act"><button class="b" type="button" id="qk" hidden>Back to the board</button></div>';
+ $('qu').querySelector('.op').onclick=function(e){var x=e.target.closest('[data-o]');if(!x||b.d)return;var o=b.o[+x.dataset.o],ok=o===b.p,v=b.v/10*(fr(b.p)?2:1);b.d=ok?1:-1;Q.n++;Q.s+=ok?v*10:-b.v;if(ok)give(v);
+  $('qu').querySelectorAll('[data-o]').forEach(function(y){var z=b.o[+y.dataset.o]===b.p;if(z)y.className='y';else if(y===x)y.className='n'});$('qk').hidden=false;$('qk').focus({preventScroll:true});
+  say(ok?(fr(b.p)?'Oui. And he\'s French, so it\'s double.':pick(['Oui.','Oui. You\'ve been studying.','Oui. I had to look that one up.'])):pick(['Non. It\'s ','Non. That\'s ','I\'m sorry. It\'s '])+b.p.n+'.')};
+ $('qk').onclick=qb}
+
+function go(g){G=g;['roue','combien','nom','qui'].forEach(function(x){$('g-'+x).hidden=x!==g});document.querySelectorAll('[data-g]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.g===g)});try{history.replaceState(null,'','#'+g)}catch(e){}
+ if(g==='combien'&&!C)combien();if(g==='nom'&&!N)nom();if(g==='qui'&&!Q)qui()}
+$('tabs').onclick=function(e){var b=e.target.closest('[data-g]');if(b&&D){go(b.dataset.g);if(b.dataset.g==='roue')say('Back to the wheel. She was waiting.')}};
+fetch('data.json').then(function(r){return r.json()}).then(function(d){D=d;d.teams.forEach(function(t){TM[t.i]=t});var s=d.through;$('src').textContent='Stats are from games through '+new Date(s.slice(0,4)+'-'+s.slice(4,6)+'-'+s.slice(6)+'T12:00Z').toLocaleDateString('en-US',{timeZone:'UTC',month:'long',day:'numeric',year:'numeric'})+'. Salaries are this season\'s, from ESPN.';teams();week();var h=location.hash.slice(1);if(/^(combien|nom|qui)$/.test(h))go(h)}).catch(function(){say('The players didn\'t show up. Refresh the page and I\'ll go get them.')});
+})();
+</script></body></html>
