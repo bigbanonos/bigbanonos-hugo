@@ -131,9 +131,11 @@
     <button class="br-b" type="button" data-a="ask" style="background:#c4b1ff">❓ Ask a question<small>+10 points</small></button>
     <button class="br-b" type="button" data-a="song" style="background:#c6ff3d">🎵 Ask for a song<small>+10 points</small></button>
     <button class="br-b" type="button" data-a="hoop" style="background:#ff7a1a">🏀 Shoot 10 free throws<small>costs 10 points</small></button>
+    <a class="br-b br-wide" href="/jeux/" style="background:#1e3fae;color:#fff;text-decoration:none;text-align:center;display:block">🎡 Go upstairs to Les Jeux<small>win points with the French</small></a>
     <button class="br-b br-wide" type="button" data-a="clock" style="background:#0a0a0a;color:#c6ff3d">⏱️ 60-second shootout<small>costs 25 points</small></button>
     <button class="br-b br-wide" type="button" data-a="member" style="background:#0e4a40;color:#fff8ec">🎩 Become a member<small>100 points, you keep the points</small></button>
   </div>
+  <a class="br-back" href="/games/">🎮 The Game Room: every game</a>
   <a class="br-back" href="#scene" data-peekto="cmd">👀 Back to the command center</a>
   <div class="br-foot"><span id="brBest">Best trip to the line: none yet</span><span><button type="button" id="brShare" hidden>Send my score to a friend</button> &nbsp; <button type="button" id="brMute" aria-pressed="false">Sound: on</button></span></div>
 </section>
@@ -205,7 +207,9 @@ var ACT={
   var f=document.createElement("iframe");f.src="https://open.spotify.com/embed/track/"+s[0];f.allow="encrypted-media; autoplay; clipboard-write";f.title=s[1]+" by "+s[2];$("brSong").appendChild(f);$("brSong").hidden=false},
  hoop:function(){if(S.dirty)return say("Not with those hands. That's my basketball.");timed=0;if(S.p<10)return say("Ten points for ten shots. You're "+(10-S.p)+" short. Use the bathroom, take a shower, ask me something.");add(-10);game()}
 };
-[].forEach.call(document.querySelectorAll(".br-b"),function(b){b.addEventListener("click",function(){if(busy)return;fresh();shut();room({shower:"brSpa",steam:"brSpa",bath:"brSpa",pool:"brPool",trunks:"brPool"}[b.dataset.a]);ACT[b.dataset.a]()})});
+function sync(){try{var o=JSON.parse(localStorage.getItem("bbBathroom")||"null");if(o&&+o.p!==S.p){S.p=+o.p||0;if(o.mem)S.mem=o.mem;draw()}}catch(e){}}
+addEventListener("storage",function(e){if(e.key==="bbBathroom")sync()});addEventListener("pageshow",function(e){if(e.persisted)sync()});
+[].forEach.call(document.querySelectorAll("button.br-b"),function(b){b.addEventListener("click",function(){if(busy)return;fresh();shut();room({shower:"brSpa",steam:"brSpa",bath:"brSpa",pool:"brPool",trunks:"brPool"}[b.dataset.a]);ACT[b.dataset.a]()})});
 /* questions: answers are written ahead of time, nothing typed here is sent anywhere */
 var QA=[
 [/\b(suicid\w*|kill myself|hurt myself|want to die|self.?harm|end my life)\b/i,"That's bigger than this bathroom, and I'm glad you said it. Please talk to someone right now. In the U.S. you can call or text 988, any time.","Get help now","https://988lifeline.org/"],
