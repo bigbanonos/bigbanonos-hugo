@@ -58,6 +58,7 @@ html,body{background:var(--paper);color:var(--ink);}
   {{ if .Params.profile }}
   <div class="art-links"></div>
   <div class="art-body">{{ .Content }}</div>
+  {{ partial "samepeople.html" . }}
   {{ else }}
   {{- $g := $d.g | default (first 3 (.Params.genre | default slice)) }}
   <p class="art-meta">{{ with len $ids }}{{ . }} good {{ if eq . 1 }}song{{ else }}songs{{ end }}{{ end }}{{ if and $ids $g }} · {{ end }}{{ delimit $g " · " }}</p>
@@ -77,6 +78,7 @@ html,body{background:var(--paper);color:var(--ink);}
   <h2>Watch</h2>
   <div class="yt">{{ $ti := .Title }}{{ range $yts }}<a href="https://www.youtube.com/watch?v={{ . }}" data-y="{{ . }}" aria-label="Play {{ $ti }} video"><img src="https://i.ytimg.com/vi/{{ . }}/hqdefault.jpg" alt="{{ $ti }} video" loading="lazy" width="480" height="360"></a>{{ end }}</div>
   {{ end }}
+  {{ partial "samepeople.html" . }}
   {{ with $d.r }}
   <h2>If you like {{ $.Title }}</h2>
   <div class="art-rel">{{ range . }}<a href="{{ index . 1 }}">{{ index . 0 }}</a>{{ end }}</div>

@@ -1,0 +1,5 @@
+  {{ with index ((resources.Get "music/family.json") | transform.Unmarshal) .File.ContentBaseName }}
+  <section class="bb-fam"><h2>Same people</h2><div>{{ range . }}<a href="{{ .u }}"><b>{{ .n }}</b><span>{{ .r }}</span></a>{{ end }}</div></section>
+  <style>.bb-fam{margin:44px 0 0}.bb-fam h2{font-family:"Archivo Black",sans-serif;font-size:28px;margin:0 0 12px}.bb-fam div{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.bb-fam a{display:block;padding:14px 16px;border:3px solid #0a0a0a;background:#fff;color:#0a0a0a;text-decoration:none}.bb-fam a:hover,.bb-fam a:focus-visible{background:#c6ff3d}.bb-fam b{display:block;font-family:"Archivo Black",sans-serif;font-size:18px;line-height:1.15}.bb-fam span{display:block;font-size:15px;margin-top:4px}</style>
+  {{ end }}
+

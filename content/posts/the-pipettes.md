@@ -3,13 +3,15 @@ title: "The Pipettes"
 slug: "the-pipettes"
 date: 2025-02-10
 layout: post
+build:
+  render: never
+  list: never
 tags:
   - '@pipettes'
 last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
-aliases: ["/posts/the-pipettes/"]
 ---
 
 <!-- The Pipettes -->

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Les Jeux: Spin the NBA Wheel, Guess the Salary, Spell the Name | BigBanonos</title>
-<meta name="description" content="Four NBA games with real stats. Spin the wheel for a player to follow all week, guess what he makes, spell the mystery name, and answer in the form of a question.">
+<meta name="description" content="Five NBA games with real stats. Spin the wheel for a player to follow all week, guess what he makes, spell the mystery name, rip a pack of cards, and answer in the form of a question.">
 <link rel="canonical" href="https://bigbanonos.com/jeux/">
 <link rel="icon" href="/favicon.ico">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
@@ -17,7 +17,10 @@ a{color:var(--bleu)}:focus-visible{outline:4px solid #ff9d00;outline-offset:2px}
 .sign{background:var(--paper);border:4px solid var(--ink);padding:18px 22px;text-align:center;max-width:560px}
 .sign h1{font-size:clamp(46px,11vw,92px);letter-spacing:-.03em}.sign p{margin:8px 0 0}
 .bar{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;align-items:center;padding:12px 0;font-size:16px}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:8px 0 22px}
+.pk{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.pc{border:4px solid var(--ink);border-radius:14px;padding:0;overflow:hidden;background:#fff;text-align:left;display:flex;flex-direction:column;min-height:236px}.pc .t{background:var(--c);color:var(--f);padding:10px 12px 12px;flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:8px}.pc .j{font:400 54px/.9 "Archivo Black",sans-serif;opacity:.95}.pc .nm{font:400 19px/1.08 "Archivo Black",sans-serif;overflow-wrap:anywhere}.pc .u{padding:9px 12px;font-size:15px;font-weight:700;line-height:1.35}button.pc:hover{transform:translateY(-5px)}.pc.off{opacity:.35}.pc.me{outline:6px solid var(--acid)}.pc.hm{outline:6px solid var(--rouge)}.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.vs ol{margin:0;padding-left:22px}.vs li{padding:5px 0}
+.wrap5{width:min(300px,80%);aspect-ratio:3/4;margin:6px auto 20px;display:grid;place-items:center;text-align:center;border:4px solid var(--ink);background:linear-gradient(90deg,var(--bleu) 0 33.3%,#fff 0 66.6%,var(--rouge) 0);padding:0}.wrap5 span{background:var(--paper);border:4px solid var(--ink);padding:12px 14px;font:400 24px/1.05 "Archivo Black",sans-serif}
+@media(max-width:720px){.pk{grid-template-columns:1fr 1fr}.pc{min-height:190px}.pk .pc:last-child:nth-child(odd){grid-column:1/-1;min-height:140px}}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:8px 0 22px}
 .tabs button{border:4px solid var(--ink);border-radius:14px;background:#fff;padding:14px 12px;text-align:left;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
 .tabs b{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:21px;line-height:1.05}.tabs span{font-size:15px;line-height:1.3}
 .tabs button[aria-pressed=true]{background:var(--ink);color:var(--acid)}
@@ -41,10 +44,10 @@ input[type=range]{width:100%;height:44px;accent-color:var(--rouge);margin:0}
 .op{display:grid;grid-template-columns:1fr 1fr;gap:10px}.op button{border:4px solid var(--ink);border-radius:12px;background:#fff;padding:14px;text-align:left;font-weight:800;min-height:60px}.op button.y{background:var(--acid)}.op button.n{background:#ffc9cf}
 .nxt{position:sticky;bottom:0;z-index:20;display:grid;grid-template-columns:auto 1fr 1fr;gap:8px;max-width:980px;margin:34px auto 0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:4px solid var(--ink);font-family:"Archivo Black",sans-serif}.nxt a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:6px 10px;border:3px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);text-decoration:none;font-size:14px;text-align:center;line-height:1.15}.nxt .h{background:var(--ink);color:var(--acid)}.nxt .n{background:var(--acid)}
 .fine{font-size:15px;color:#444}
-@media(max-width:720px){.tabs{grid-template-columns:1fr 1fr}.tabs button{min-height:92px}.roue{grid-template-columns:1fr}.op{grid-template-columns:1fr}.top .in{min-height:190px}.mlle{max-width:150px}}
+@media(max-width:900px){.tabs{grid-template-columns:1fr 1fr}.tabs button:last-child{grid-column:1/-1;min-height:70px}}@media(max-width:720px){.tabs button{min-height:92px}.roue{grid-template-columns:1fr}.op{grid-template-columns:1fr}.top .in{min-height:190px}.mlle{max-width:150px}}
 @media(prefers-reduced-motion:reduce){#rot{transition:none}}
 </style></head><body>
-<header class="top"><div class="in"><div class="sign"><h1>Les Jeux</h1><p>Four NBA games. Real stats. The French is only decoration.</p></div></div></header>
+<header class="top"><div class="in"><div class="sign"><h1>Les Jeux</h1><p>Five NBA games. Real stats. The French is only decoration.</p></div></div></header>
 <main class="w">
 <div class="bar"><span><b id="pts">0</b> points this visit</span><span>French players count double. <a href="/#bathroom">Spend points in the bathroom</a></span></div>
 <div class="tabs" id="tabs">
@@ -52,17 +55,19 @@ input[type=range]{width:100%;height:44px;accent-color:var(--rouge);margin:0}
 <button type="button" data-g="combien" aria-pressed="false"><b>Combien?</b><span>Guess what he makes. Don't go over</span></button>
 <button type="button" data-g="nom" aria-pressed="false"><b>Le Nom Mystère</b><span>Spell his name before the baguette's gone</span></button>
 <button type="button" data-g="qui" aria-pressed="false"><b>Qui Est?</b><span>I give the answer. You ask the question</span></button>
+<button type="button" data-g="paquet" aria-pressed="false"><b>Le Paquet</b><span>Rip a pack. Keep one. I get what you leave</span></button>
 </div>
 <p class="say" id="say" aria-live="polite">Pull up a chair. I'm not supposed to have a favorite team. It's France.</p>
 
 <section id="g-roue"><div class="roue"><div class="wh"><svg class="ptr" viewBox="0 0 44 52" aria-hidden="true"><path d="M4 3h36L22 48z" fill="#e0213f" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"/></svg><svg viewBox="0 0 400 400" role="img" aria-label="The wheel"><g id="rot"></g><circle cx="200" cy="200" r="34" fill="#fff8ec" stroke="#0a0a0a" stroke-width="5"/><text x="200" y="207" text-anchor="middle" font-family="Archivo Black,sans-serif" font-size="19">BB</text></svg></div>
 <div><svg class="mlle" viewBox="0 0 240 250" role="img" aria-label="Mademoiselle Danger, in a wide black hat"><rect width="240" height="250" rx="16" fill="#e0213f"/><path d="M34 250c4-44 34-60 64-66h44c30 6 60 22 64 66z" fill="#0a0a0a"/><path d="M103 140h34v40c0 20-34 20-34 0z" fill="#f1c9a8"/><path d="M98 184c10 22 34 22 44 0l6 3c-10 34-46 34-56 0z" fill="#f1c9a8"/><path d="M78 96c0 40 20 66 42 66s42-26 42-66z" fill="#f1c9a8"/><path d="M72 92c-10 34-6 66 14 78 2-26-2-50 4-78zM168 92c10 34 6 66-14 78-2-26 2-50-4-78z" fill="#0a0a0a"/><path d="M8 100c26-34 70-30 90-34C102 34 112 22 134 24c22 2 28 20 30 44 28 2 54 10 68 34-40 14-70 4-112 12-44 8-78 8-112-14z" fill="#0a0a0a"/><path d="M97 72c22 8 46 8 67-2l1 12c-24 8-46 8-69 2z" fill="#c6ff3d"/><path d="M106 140c5-6 10-6 14-3 4-3 9-3 14 3-8 11-20 11-28 0z" fill="#a80e28"/><circle cx="76" cy="150" r="5" fill="#ffd84a"/><circle cx="164" cy="150" r="5" fill="#ffd84a"/></svg>
 <p style="text-align:center;margin:0 0 8px"><b>Mademoiselle Danger</b> runs the wheel. Nobody knows who hired her.</p>
-<div class="act" style="justify-content:center"><button class="b" id="spin" type="button">Spin for a team</button></div><p id="wk" style="text-align:center"></p></div></div><div id="hw"></div></section>
+<div class="act" style="justify-content:center"><button class="b" id="spin" type="button">Spin for a team</button><button class="b w2" id="kid" type="button">Rookies only</button></div><p id="wk" style="text-align:center"></p></div></div><div id="hw"></div></section>
 
 <section id="g-combien" hidden><div id="cb"></div></section>
 <section id="g-nom" hidden><div id="nm"></div></section>
 <section id="g-qui" hidden><div id="qu"></div></section>
+<section id="g-paquet" hidden><div id="pq"></div></section>
 <p class="fine" id="src" style="margin-top:30px"></p>
 </main>
 <nav class="nxt" aria-label="Keep going"><a class="h" href="/">Home</a><a href="/hoops/">NBA Guess Who</a><a class="n" href="/nba/">My team today →</a></nav>
@@ -70,7 +75,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--rouge);margin:0}
 (function(){
 var $=function(i){return document.getElementById(i)},D,TM={},pts=0,G='roue',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function say(t){$('say').textContent=t}
+function say(t){$('say').textContent=t.replace(/\.\.(?=\s|$)/g,'.')}
 function rnd(n){return Math.floor(Math.random()*n)}function pick(a){return a[rnd(a.length)]}
 function mix(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=rnd(i+1),t=a[i];a[i]=a[j];a[j]=t}return a}
 function fr(p){return p.k==='France'||p.n==='Zaccharie Risacher'}
@@ -93,6 +98,7 @@ $('spin').onclick=function(){if(stage==='team'){say(pick(['She never looks at it
   var r=rot(team);wheel(r.map(function(p,i){return{l:p.n.split(' ').slice(1).join(' ')||p.n,c:c[i%3===0&&i===r.length-1?1:i%3],v:p}}));$('spin').textContent='Spin for a player'})}
  else if(stage==='player')spin(function(x){home(x.v,'Your homework this week');say(x.v.n+'. '+(fr(x.v)?'A Frenchman. I didn\'t touch the wheel.':pick(['Watch him all week. Then tell somebody about him like you always knew.','Good. Learn his free throws. That\'s where you find out about a person.','You\'ll be surprised. That\'s why there\'s a wheel.'])));stage='done';$('spin').textContent='Start over'});
  else{teams();$('hw').innerHTML='';say('Again? She\'s got all night.')}};
+$('kid').onclick=function(){if($('spin').disabled)return;var c=['#1e3fae','#fff8ec','#e0213f'],R=mix(D.p.filter(function(p){return (p.y||0)===0&&p.g>=8&&p.m>=10})).slice(0,12);stage='player';wheel(R.map(function(p,i){return{l:p.n.split(' ').slice(1).join(' ')||p.n,c:c[i%3],v:p}}));say('Twelve rookies. One of them\'s yours.');$('hw').innerHTML='';$('spin').onclick()};
 function home(p,lab,quiet){var t=T(p);
  $('hw').innerHTML='<article class="card" style="--c:'+t.c+'"><div class="hd"><p>'+esc(lab)+'</p><h2>'+esc(p.n)+'</h2><p>'+esc(t.n)+' · No. '+esc(p.j)+' · '+esc(p.h)+(p.c?' · '+esc(p.c)+', '+esc(p.k==='USA'?p.st:p.k):'')+'</p></div><div class="st">'+[[p.pt,'points'],[p.r,'rebounds'],[p.as,'assists'],[p.hi,'season high'],[p.f[0]+'-'+p.f[1],'free throws']].concat(p.s?[['$'+(p.s/1e6).toFixed(1)+'M','this season']]:[]).map(function(x){return '<div><b class="k">'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('')+'</div><div class="bd"><b>When to watch him</b><ul id="nx"><li>Loading his games</li></ul><div class="act"><button class="b" type="button" id="keep">He\'s my guy</button><a class="b w2" style="text-decoration:none;color:inherit;font-family:Archivo Black,sans-serif;line-height:1.1;display:inline-flex;align-items:center" href="/box/#p'+p.t+'-'+p.i+'">Every game he\'s played</a></div><p style="margin:0"><a href="/nba/'+t.s+'-game-today/">Who\'s out for the '+esc(t.n)+'</a></p></div></article>';
  $('keep').onclick=function(){try{localStorage.setItem('bbGuy',JSON.stringify({i:p.i,d:Date.now()}))}catch(e){}this.textContent='He\'s your guy';this.disabled=true;say(p.n+' is your guy. He\'ll be here when you come back.')};
@@ -108,7 +114,7 @@ function week(){var et=new Date(new Date().toLocaleString('en-US',{timeZone:'Ame
 var C;
 function combien(){C={n:0,s:0,L:mix(D.p.filter(function(p){return p.s&&p.m>=16&&p.g>=8})).slice(0,5)};say('Five players. Guess what each one makes this season. If you go over, you get nothing.');cq()}
 function cq(){var p=C.L[C.n];if(!p){say(C.s>=35?'You should be somebody\'s agent.':C.s>=15?'Not bad. You\'d overpay, but who hasn\'t.':'Don\'t ever negotiate for me.');$('cb').innerHTML='<p class="big">'+C.s+' points</p><p>They\'re in your bathroom account.</p><button class="b" type="button" id="cn">Five more</button>';$('cn').onclick=combien;return}
- $('cb').innerHTML='<article class="card" style="--c:'+T(p).c+'"><div class="hd"><p>Player '+(C.n+1)+' of 5</p><h2>'+esc(p.n)+'</h2><p>'+esc(T(p).n)+(p.ag?' · '+p.ag+' years old':'')+(p.y?' · NBA season No. '+p.y:'')+'</p></div><div class="bd"><p style="margin:0"><b>This season:</b> '+av(p)+'</p><p class="big" id="cv">$20.0 million</p><label for="cr">Your guess for this season\'s salary</label><input type="range" id="cr" min="1" max="65" step="0.5" value="20"><div class="act"><button class="b" type="button" id="cg">Lock it in</button></div><p id="cx" style="font-weight:600;min-height:52px;margin:0"></p></div></article>';
+ $('cb').innerHTML='<article class="card" style="--c:'+T(p).c+'"><div class="hd"><p>Player '+(C.n+1)+' of 5</p><h2>'+esc(p.n)+'</h2><p>'+esc(T(p).n)+(p.ag?' · '+p.ag+' years old':'')+' · '+(p.y?'NBA season No. '+p.y:'Rookie')+'</p></div><div class="bd"><p style="margin:0"><b>This season:</b> '+av(p)+'</p><p class="big" id="cv">$20.0 million</p><label for="cr">Your guess for this season\'s salary</label><input type="range" id="cr" min="1" max="65" step="0.5" value="20"><div class="act"><button class="b" type="button" id="cg">Lock it in</button></div><p id="cx" style="font-weight:600;min-height:52px;margin:0"></p></div></article>';
  $('cr').oninput=function(){$('cv').textContent='$'+(+this.value).toFixed(1)+' million'};
  $('cg').onclick=function(){if(C.done){C.done=0;C.n++;cq();return}var v=+$('cr').value*1e6,d=p.s-v,s=d<-5e4?0:d<=2e6?10:d<=5e6?6:d<=1e7?3:1,x=fr(p)&&s?2:1;s*=x;C.s+=s;if(s)give(s);$('cr').disabled=true;C.done=1;
   $('cx').textContent=money(p.s)+'. '+(d<-5e4?'You went over by '+money(-d)+'. Nothing.':s+' point'+(s>1?'s':'')+(x>1?', doubled, because he\'s French':'')+'.');
@@ -146,9 +152,23 @@ function ask(b){var c=CT[b.c];$('qu').innerHTML='<div class="q"><small>'+esc(c[0
   say(ok?(fr(b.p)?'Oui. And he\'s French, so it\'s double.':pick(['Oui.','Oui. You\'ve been studying.','Oui. I had to look that one up.'])):pick(['Non. It\'s ','Non. That\'s ','I\'m sorry. It\'s '])+b.p.n+'.')};
  $('qk').onclick=qb}
 
-function go(g){G=g;['roue','combien','nom','qui'].forEach(function(x){$('g-'+x).hidden=x!==g});document.querySelectorAll('[data-g]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.g===g)});try{history.replaceState(null,'','#'+g)}catch(e){}
- if(g==='combien'&&!C)combien();if(g==='nom'&&!N)nom();if(g==='qui'&&!Q)qui()}
+/* packs */
+var K;
+function card(p,tag,cls,i){var c=T(p).c,f=lum(c)>150?'#0a0a0a':'#fff';return '<'+tag+' class="pc '+(cls||'')+'"'+(tag==='button'?' type="button" data-k="'+i+'"':'')+' style="--c:'+c+';--f:'+f+'"><div class="t"><span class="j">'+esc(p.j)+'</span><span class="nm">'+esc(p.n)+'</span></div><div class="u">'+p.pt+' pts, '+p.r+' reb, '+p.as+' ast</div></'+tag+'>'}
+function tot(L){return Math.round(L.reduce(function(a,p){return a+p.pt+p.r+p.as},0)*10)/10}
+function paquet(){K={n:0,me:[],he:[],used:{}};say('Five packs. You keep one card, I take one of the ones you left, and the rest are gone. If there\'s a Frenchman, I\'m taking him.');sealed()}
+function sealed(){$('pq').innerHTML='<button type="button" class="wrap5" id="rip" aria-label="Rip open pack '+(K.n+1)+'"><span>Pack '+(K.n+1)+' of 5<br>Rip it</span></button>'+mine();$('rip').onclick=rip}
+function mine(){return K.me.length?'<div class="vs"><div><h3>You</h3><ol>'+K.me.map(function(p){return '<li>'+esc(p.n)+'</li>'}).join('')+'</ol></div><div><h3>Me</h3><ol>'+K.he.map(function(p){return '<li>'+esc(p.n)+'</li>'}).join('')+'</ol></div></div>':''}
+function rip(){var P=mix(D.p.filter(function(p){return p.g>=8&&p.m>=14&&!K.used[p.i]})),L=P.slice(0,5);if(!L.some(fr)&&Math.random()<.3){var x=P.slice(5).filter(fr)[0];if(x)L[4]=x}L=mix(L);L.forEach(function(p){K.used[p.i]=1});K.L=L;K.got=0;
+ $('pq').innerHTML='<p style="margin:0 0 10px"><b>Pack '+(K.n+1)+' of 5.</b> Keep one.</p><div class="pk">'+L.map(function(p,i){return card(p,'button','',i)}).join('')+'</div><div class="act"><button class="b" type="button" id="kn" hidden></button></div>';say(pick(['Take your time. No, don\'t.','Don\'t bend them.','I can see them from here.']))}
+$('pq').addEventListener('click',function(e){var b=e.target.closest('[data-k]');if(!b||K.got)return;K.got=1;var p=K.L[+b.dataset.k],R=K.L.filter(function(q){return q!==p}),F=R.filter(fr),h=(F.length?F:R).sort(function(a,b){return tot([b])-tot([a])})[0];K.me.push(p);K.he.push(h);
+ $('pq').querySelectorAll('[data-k]').forEach(function(x){var q=K.L[+x.dataset.k];x.classList.add(q===p?'me':q===h?'hm':'off');x.disabled=true});say('You took '+p.n+'. I\'ll take '+h.n+(fr(h)?'. He\'s French.':'.'));K.n++;var k=$('kn');k.hidden=false;k.textContent=K.n<5?'Next pack':'Who won?';k.onclick=K.n<5?sealed:fin;k.focus({preventScroll:true})});
+function fin(){var a=tot(K.me),b=tot(K.he),w=a>b,x=w?10*(K.me.some(fr)?2:1):0;if(x)give(x);say(w?'You win, '+a+' to '+b+'. '+(x>10?'Double, because you kept a Frenchman.':'I was being nice.'):a===b?'A tie. Nobody\'s happy.':'I win, '+b+' to '+a+'. I\'d do it again.');
+ $('pq').innerHTML='<p class="big">'+(w?'You win':a===b?'A tie':'I win')+'</p><p>Points, rebounds and assists, added up: you have '+a+', I have '+b+'.</p>'+mine()+'<div class="act"><button class="b" type="button" id="kr">Five more packs</button></div>';$('kr').onclick=paquet}
+
+function go(g){G=g;['roue','combien','nom','qui','paquet'].forEach(function(x){$('g-'+x).hidden=x!==g});document.querySelectorAll('[data-g]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.g===g)});try{history.replaceState(null,'','#'+g)}catch(e){}
+ if(g==='combien'&&!C)combien();if(g==='nom'&&!N)nom();if(g==='qui'&&!Q)qui();if(g==='paquet'&&!K)paquet()}
 $('tabs').onclick=function(e){var b=e.target.closest('[data-g]');if(b&&D){go(b.dataset.g);if(b.dataset.g==='roue')say('Back to the wheel. She was waiting.')}};
-fetch('data.json').then(function(r){return r.json()}).then(function(d){D=d;d.teams.forEach(function(t){TM[t.i]=t});var s=d.through;$('src').textContent='Stats are from games through '+new Date(s.slice(0,4)+'-'+s.slice(4,6)+'-'+s.slice(6)+'T12:00Z').toLocaleDateString('en-US',{timeZone:'UTC',month:'long',day:'numeric',year:'numeric'})+'. Salaries are this season\'s, from ESPN.';teams();week();var h=location.hash.slice(1);if(/^(combien|nom|qui)$/.test(h))go(h)}).catch(function(){say('The players didn\'t show up. Refresh the page and I\'ll go get them.')});
+fetch('data.json').then(function(r){return r.json()}).then(function(d){D=d;d.teams.forEach(function(t){TM[t.i]=t});var s=d.through;$('src').textContent='Stats are from games through '+new Date(s.slice(0,4)+'-'+s.slice(4,6)+'-'+s.slice(6)+'T12:00Z').toLocaleDateString('en-US',{timeZone:'UTC',month:'long',day:'numeric',year:'numeric'})+'. Salaries are this season\'s, from ESPN.';teams();week();var h=location.hash.slice(1);if(/^(combien|nom|qui|paquet)$/.test(h))go(h)}).catch(function(){say('The players didn\'t show up. Refresh the page and I\'ll go get them.')});
 })();
 </script></body></html>
