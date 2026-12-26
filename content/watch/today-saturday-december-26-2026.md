@@ -1,12 +1,14 @@
 ---
 title: "Where to Watch Every NBA Game Today (Sat., Dec. 26), Plus Winter Baseball: The Attendant's Diary"
 date: 2026-12-25T14:30:00-05:00
-lastmod: 2026-12-25T14:45:00-05:00
+lastmod: 2026-12-26T11:15:00-05:00
 description: "All eight NBA games on Saturday, Dec. 26, 2026, and every winter baseball game from Mexico, Puerto Rico, Venezuela and Australia, with the channel for each and live rain delay updates. As written down by a bathroom attendant."
 tags: ["hoops", "tonight", "baseball"]
 ---
 
 **Eight NBA games and 15 baseball games in four countries, midnight to midnight.** Suns at Mavericks (8 p.m.) is the one on NBA TV. All times **Eastern**.
+
+**Read first:** [Wemby went 19-of-22 on Christmas](/free-throws/nba-free-throws-december-25-2026/). Half-birthdays today: [Derek Jeter](/half-birthdays/derek-jeter-52-and-a-half/), [Rudy Gobert](/half-birthdays/rudy-gobert-34-and-a-half/), [Yang Hansen](/half-birthdays/yang-hansen-21-and-a-half/), [Duop Reath](/half-birthdays/duop-reath-30-and-a-half/), [Aubrey Plaza](/half-birthdays/aubrey-plaza-42-and-a-half/), [Mick Jones](/half-birthdays/mick-jones-71-and-a-half/) and [Paul Thomas Anderson](/half-birthdays/paul-thomas-anderson-56-and-a-half/).
 
 *This is the diary of a bathroom attendant. The names have been changed. He is a day ahead, and we don't know why.*
 
