@@ -21,7 +21,7 @@
 .br-ask{display:flex;gap:10px;padding:16px 16px 0}
 .br-ask input{flex:1;min-width:0;font:600 16px Inter,system-ui,sans-serif;padding:12px;border:4px solid #0a0a0a;border-radius:12px;background:#fff;color:#0a0a0a}
 .br-ask button,.br-shoot button{font-family:"Archivo Black",sans-serif;font-size:16px;padding:12px 18px;border:4px solid #0a0a0a;border-radius:12px;background:#c6ff3d;color:#0a0a0a;cursor:pointer;touch-action:manipulation}
-.br-shoot{padding:16px 16px 22px}
+.br-shoot{padding:16px 16px 22px}.br-shoot #brQuit{margin-top:14px;font-size:16px;min-height:50px;background:#fff;box-shadow:none}.br-how{margin:0;padding:12px 18px;font-size:15px;line-height:1.4;background:#c6ff3d;color:#0a0a0a;border-bottom:4px solid #0a0a0a}.br-mem{display:grid;gap:10px;padding:16px 16px 0}.br-mem canvas{width:100%;height:auto;border:4px solid #0a0a0a;border-radius:14px}.br-mem form{display:flex;gap:10px;flex-wrap:wrap}.br-mem input{flex:1 1 160px;min-width:0;font:600 16px Inter,system-ui,sans-serif;padding:12px;border:4px solid #0a0a0a;border-radius:12px;background:#fff;color:#0a0a0a}.br-mem button{font-family:"Archivo Black",sans-serif;font-size:15px;padding:12px 16px;border:4px solid #0a0a0a;border-radius:12px;background:#c6ff3d;color:#0a0a0a;cursor:pointer}
 .br-shoot button{width:100%;font-size:24px;min-height:72px;background:#ff7a1a;box-shadow:0 6px 0 #0a0a0a}
 .br-shoot button:active{transform:translateY(5px);box-shadow:0 1px 0 #0a0a0a}
 .br-song{padding:16px 16px 0}.br-song iframe{border:0;width:100%;height:80px;border-radius:12px;display:block}
@@ -109,15 +109,19 @@
       <text x="138" y="54" text-anchor="middle" style="font:16px 'Archivo Black',sans-serif" fill="#c8102e">POOL RULES</text><text x="138" y="77" text-anchor="middle" style="font:13px 'Archivo Black',sans-serif" fill="#0a0a0a">SHOWER FIRST</text><text x="138" y="97" text-anchor="middle" style="font:13px 'Archivo Black',sans-serif" fill="#0a0a0a">TRUNKS ON</text><text x="138" y="117" text-anchor="middle" style="font:13px 'Archivo Black',sans-serif" fill="#0a0a0a">NO CANNONBALLS</text>
     </svg>
   </div>
+  <p class="br-how"><b>What points get you:</b> 5 borrows my trunks. 10 buys ten free throws. 25 buys the shootout. <b>Get to 100 and you're a member,</b> with a card.</p>
   <p class="br-say" id="brSay" aria-live="polite">Stall's open. Go ahead, I'm not looking.</p>
   <form class="br-ask" id="brAsk" hidden><label for="brQ" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Your question</label><input id="brQ" maxlength="140" autocomplete="off" placeholder="Ask me anything"><button type="submit">Ask</button></form>
   <div class="br-pick" id="brPick" hidden></div>
   <div class="br-song" id="brSong" hidden></div>
-  <div class="br-shoot" id="brShoot" hidden><button type="button" id="brFire">SHOOT</button></div>
+  <div class="br-mem" id="brMem" hidden><form id="brMemF"><label for="brMemN" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Name for your card</label><input id="brMemN" maxlength="22" autocomplete="off" placeholder="Name for your card"><button type="submit">Make my card</button></form><canvas id="brMemC" width="1050" height="600" role="img" aria-label="Your membership card" hidden></canvas><button type="button" id="brMemS" hidden>Save my card</button></div>
+  <div class="br-shoot" id="brShoot" hidden><button type="button" id="brFire">SHOOT</button><button type="button" id="brQuit">← Back to the bathroom</button></div>
   <div class="br-btns" id="brBtns">
     <button class="br-b" type="button" data-a="pee" style="background:#ffe45c">💧 Go pee<small>+1 point</small></button>
     <button class="br-b" type="button" data-a="poo" style="background:#d8a062">💩 Take a dump<small>+2 points</small></button>
     <button class="br-b" type="button" data-a="wash" style="background:#9fd3f0">🧼 Wash your hands<small>+5 points</small></button>
+    <button class="br-b" type="button" data-a="bidet" style="background:#d9f5ee">⛲ Use the bidet<small>+8 points</small></button>
+    <button class="br-b" type="button" data-a="shave" style="background:#ffe9d1">🪒 Get a shave<small>+8 points</small></button>
     <button class="br-b" type="button" data-a="shower" style="background:#bfeaf8">🚿 Take a shower<small>+10 points</small></button>
     <button class="br-b" type="button" data-a="steam" style="background:#e5e7eb">♨️ Steam room<small>+10 points</small></button>
     <button class="br-b" type="button" data-a="bath" style="background:#ffd1dc">🛁 Take a bath<small>+15 points</small></button>
@@ -128,6 +132,7 @@
     <button class="br-b" type="button" data-a="song" style="background:#c6ff3d">🎵 Ask for a song<small>+10 points</small></button>
     <button class="br-b" type="button" data-a="hoop" style="background:#ff7a1a">🏀 Shoot 10 free throws<small>costs 10 points</small></button>
     <button class="br-b br-wide" type="button" data-a="clock" style="background:#0a0a0a;color:#c6ff3d">⏱️ 60-second shootout<small>costs 25 points</small></button>
+    <button class="br-b br-wide" type="button" data-a="member" style="background:#0e4a40;color:#fff8ec">🎩 Become a member<small>100 points, you keep the points</small></button>
   </div>
   <a class="br-back" href="#scene" data-peekto="cmd">👀 Back to the command center</a>
   <div class="br-foot"><span id="brBest">Best trip to the line: none yet</span><span><button type="button" id="brShare" hidden>Send my score to a friend</button> &nbsp; <button type="button" id="brMute" aria-pressed="false">Sound: on</button></span></div>
@@ -138,18 +143,18 @@ var SONGS={{ (resources.Get "music/bathroom.json" | transform.Unmarshal) | jsoni
 {{ $h := slice }}{{ range first 60 (where site.RegularPages "Section" "half-birthdays").ByDate.Reverse }}{{ if and .Params.player .Params.age }}{{ $h = $h | append (dict "d" (.Date.Format "2006-01-02") "n" .Params.player "a" .Params.age "u" .RelPermalink "w" (in .Title "would be")) }}{{ end }}{{ end }}
 var HB={{ $h | jsonify | safeJS }};
 var $=function(i){return document.getElementById(i)},K="bbBathroom",now=Date.now;
-var S={p:0,best:-1,mute:0,t:0,pee:0,poo:0,dirty:0,ask:0,song:0,shower:0,steam:0,bath:0,pool:0,trunks:0,hbd:0,rush:0};
+var S={p:0,best:-1,mute:0,t:0,pee:0,poo:0,dirty:0,ask:0,song:0,shower:0,steam:0,bath:0,pool:0,trunks:0,hbd:0,rush:0,rushA:0,bidet:0,shave:0,mem:0};
 try{var o=JSON.parse(localStorage.getItem(K)||"{}");for(var k in S)if(typeof o[k]==="number"&&isFinite(o[k]))S[k]=o[k]}catch(e){}
 function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
 var busy=false,mode="room";
-function fresh(){if(S.t&&now()-S.t>45*6e4){S.t=0;S.pee=S.poo=S.dirty=S.ask=S.song=S.shower=S.steam=S.bath=S.pool=S.trunks=0}}
+function fresh(){if(S.t&&now()-S.t>45*6e4){S.t=0;S.pee=S.poo=S.dirty=S.ask=S.song=S.shower=S.steam=S.bath=S.pool=S.trunks=S.bidet=S.shave=0}}
 function mins(){return Math.max(1,Math.ceil((45*6e4-(now()-S.t))/6e4))}
 function start(){if(!S.t)S.t=now()}
 function draw(){$("brN").textContent=S.p;$("brPts").lastChild.textContent=S.p===1?"point":"points";$("brMute").textContent="Sound: "+(S.mute?"off":"on");$("brMute").setAttribute("aria-pressed",S.mute?"true":"false");
- $("brBest").textContent=S.best<0?"Best trip to the line: none yet":"Best trip to the line: "+S.best+"-of-10";if(S.rush)$("brBest").textContent+=" · Shootout: "+S.rush+" makes";$("brShare").hidden=S.best<0&&!S.rush}
-function add(n){S.p+=n;save();draw();var e=$("brPts");e.classList.remove("up");void e.offsetWidth;e.classList.add("up")}
+ $("brBest").textContent=S.best<0?"Best trip to the line: none yet":"Best trip to the line: "+S.best+"-of-10";if(S.rush)$("brBest").textContent+=" · Shootout: "+S.rush+(S.rushA?"-for-"+S.rushA+", "+Math.round(100*S.rush/S.rushA)+"%":" makes");$("brShare").hidden=S.best<0&&!S.rush}
+function add(n){S.p+=n;if(S.p>=100&&!S.mem){S.mem=1;setTimeout(function(){$("brSay").appendChild(document.createTextNode(" That's 100 points. You're a member now. Hit the hat."))},900)}save();draw();var e=$("brPts");e.classList.remove("up");void e.offsetWidth;e.classList.add("up")}
 function say(t){$("brSay").textContent=t}
-function link(t,h){var a=document.createElement("a");a.href=h;a.textContent=t;$("brSay").appendChild(document.createTextNode(" "));$("brSay").appendChild(a)}
+function link(t,h){var a=document.createElement("a");a.href=h;a.textContent=t;if(/^https/.test(h)){a.target="_blank";a.rel="noopener"}$("brSay").appendChild(document.createTextNode(" "));$("brSay").appendChild(a)}
 function lock(b){busy=b;[].forEach.call(document.querySelectorAll(".br-b"),function(x){x.disabled=b})}
 /* sounds, all made on the spot */
 var ac;function A(){if(S.mute)return null;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();return ac}catch(e){return null}}
@@ -159,7 +164,7 @@ function flush(){noise(2.2,1400,180,.35,.7);tone(160,60,1.4,.08,.7)}
 function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
 function scene(id){["brRoom","brGym","brSpa","brPool"].forEach(function(x){$(x).removeAttribute("hidden");$(x).style.display=x===id?"":"none"})}
 function room(id){mode="room";clearInterval(clk);live=false;cancelAnimationFrame(raf);scene(id||"brRoom");$("brTrunk").setAttribute("opacity",S.trunks?0:1);$("brShoot").hidden=true;var r=$("bathroom").getBoundingClientRect().top;if(r<-70)$("bathroom").scrollIntoView({behavior:"smooth"})}
-function shut(){$("brAsk").hidden=true;$("brSong").hidden=true;$("brSong").textContent="";$("brPick").hidden=true;$("brPick").textContent=""}
+function shut(){$("brAsk").hidden=true;$("brSong").hidden=true;$("brSong").textContent="";$("brPick").hidden=true;$("brPick").textContent="";$("brMem").hidden=true}
 function sign(t,c){$("brSign").textContent=t;$("brSignB").setAttribute("fill",c)}
 async function go(two){
  lock(true);sign("OCCUPIED","#c8102e");$("brFeet").setAttribute("opacity",1);$("brPants").setAttribute("opacity",two?1:0);$("brLegs").setAttribute("opacity",two?0:1);
@@ -175,6 +180,9 @@ function list(a){a.forEach(function(x){link(x.n+", "+x.a,x.u);$("brSay").appendC
 function mix(a){a=a.slice();for(var i=a.length;i>1;){var j=Math.random()*i--|0,t=a[i];a[i]=a[j];a[j]=t}return a}
 var timed=0,endAt=0,clk=0;
 var ACT={
+ bidet:function(){if(S.bidet)return say("Once is hygiene. Twice is a hobby. Come back in "+mins()+" minutes.");if(!S.poo&&!S.pee)return say("You haven't gone yet. That's just a fountain.");noise(2.2,3000,4200,.14,1.4);soak("bidet","none",["brFeet"],"It's a French club. Of course there's a bidet. Hold the rail.",2400,8,"Eight points. You'll never be the same, and you'll never talk about it.")},
+ shave:function(){if(S.shave)return say("There's nothing left to shave. Give it "+mins()+" minutes. Some of us need less.");if(!S.shower)return say("Shower first. It softens the whiskers. My predecessor wrote that down.");[0,.35,.7,1.05,1.4].forEach(function(w){noise(.22,5200,3000,.1,1.2,w)});soak("shave","none",[],"Chin up. Don't talk. This is the only time you'll be quiet all day.",2200,8,"Eight points. Smooth. You've now done the full three, in the right order.")},
+ member:function(){if(S.p<100&&!S.mem)return say("It takes 100 points to join. You're "+(100-S.p)+" short. Take a bath. Ask for the pool.");S.mem=1;save();$("brMem").hidden=false;say("Welcome to the club. What name do you want on the card? It doesn't have to be yours.");$("brMemN").focus({preventScroll:true})},
  clock:function(){if(S.dirty)return say("Not with those hands. That's my basketball.");if(S.p<25)return say("Twenty-five points for sixty seconds. You're "+(25-S.p)+" short.");timed=1;add(-25);game()},
  shower:function(){if(S.shower)return say("You're clean. Any more and you'll prune.");noise(3,4200,3600,.16,.6);soak("shower","shower",["brShFeet"],"Hot's on the left. The other left.",3000,10,"Ten points. You smell like a hotel.")},
  steam:function(){if(S.steam)return say("You've had your steam. Drink some water. Come back in "+mins()+" minutes.");noise(2.6,6000,5200,.12,.5);soak("steam","steam",["brStmGuys"],"Two guys in there already. Nobody's going to talk to you. That's the best part.",3200,10,"Ten points. Those two have been in there since lunch. I should check on them.")},
@@ -249,13 +257,21 @@ $("brFire").addEventListener("click",async function(){if(!live)return;live=false
  if(timed){if(performance.now()>=endAt)return buzz();$("brSay").textContent=(ok?"Good. ":off>0?"Long. ":"Short. ")+m+"-for-"+shots.length+".";return next()}
  if(shots.length<10){say(ok?["Good.","Wet.","All net. All tile.","That's one for the book."][Math.random()*4|0]+" "+m+"-for-"+shots.length+".":(off>0?"Long. ":"Short. ")+m+"-for-"+shots.length+". The towels are fine.");next()}else done(m)});
 function makes(){return shots.reduce(function(a,b){return a+b},0)}
-function buzz(){clearInterval(clk);var m=makes(),n=shots.length,rec=m>S.rush;if(rec)S.rush=m;$("brBtns").hidden=false;$("brShoot").hidden=true;tone(150,140,.7,.2,0,"sawtooth");save();draw();
- say("Time. "+m+"-for-"+n+". "+(m===n&&n>9?"Royal flush, on the clock. I'm going to need a minute.":rec&&m?"That's your record.":m?"Your record is "+S.rush+".":"Let's not tell anybody."))}
+function buzz(){clearInterval(clk);var m=makes(),n=shots.length,rec=m>S.rush;if(rec){S.rush=m;S.rushA=n}$("brBtns").hidden=false;$("brShoot").hidden=true;tone(150,140,.7,.2,0,"sawtooth");save();draw();
+ say("Time. "+m+"-for-"+n+(n?", "+Math.round(100*m/n)+"%":"")+". "+(m===n&&n>9?"Royal flush, on the clock. I'm going to need a minute.":rec&&m?"That's your record.":m?"Your record is "+S.rush+(S.rushA?"-for-"+S.rushA:"")+".":"Let's not tell anybody."))}
 function done(m){$("brBtns").hidden=false;$("brShoot").hidden=true;if(m>S.best)S.best=m;save();draw();
  var r=m===10?"ROYAL FLUSH. 10-of-10. I've never seen that in here.":m===9?"Courtesy flush. 9-of-10. One miss, very polite.":m>=7?m+"-of-10. Regular. Regular is good.":m>=5?m+"-of-10. Clogged. I'll get the plunger.":m>0?m+"-of-10. That's a bathroom emergency.":"0-of-10. Out of order. I'll hang the sign.";
  if(m===10)flush();say(r+" Another 10 points gets you another 10 shots.")}
+$("brQuit").addEventListener("click",function(){live=false;cancelAnimationFrame(raf);clearInterval(clk);var m=makes(),n=shots.length,back=!n?(timed?25:10):0;shots=[];$("brBtns").hidden=false;room("brRoom");if(back)add(back);say(back?"You didn't take a shot, so here's your "+back+" points back.":"Walking off at "+m+"-for-"+n+". I didn't see anything.")});
+$("brMemF").addEventListener("submit",function(e){e.preventDefault();var n=($("brMemN").value.trim()||"A Gentleman").slice(0,22),c=$("brMemC"),x=c.getContext("2d");c.hidden=false;$("brMemS").hidden=false;
+ x.fillStyle="#0e4a40";x.fillRect(0,0,1050,600);x.strokeStyle="#e0b040";x.lineWidth=8;x.strokeRect(28,28,994,544);x.lineWidth=2;x.strokeRect(44,44,962,512);x.textBaseline="alphabetic";
+ x.fillStyle="#e0b040";x.font="26px 'Archivo Black',sans-serif";x.fillText("THE CLUB · LOWER LEVEL, SECOND DOOR",84,116);x.fillStyle="#fff8ec";x.font="italic 40px Georgia,serif";x.fillText("This member may use the bathroom.",84,196);
+ var z=96;do{x.font=z+"px 'Archivo Black',sans-serif";z-=4}while(x.measureText(n).width>880&&z>30);x.fillText(n,84,330);
+ x.fillStyle="#c6ff3d";x.font="30px 'Archivo Black',sans-serif";x.fillText(S.p+" POINTS"+(S.best<0?"":"   ·   "+S.best+"-OF-10 AT THE LINE"),84,412);if(S.rush)x.fillText("SHOOTOUT: "+S.rush+(S.rushA?"-FOR-"+S.rushA:""),84,456);
+ x.fillStyle="#fff8ec";x.font="24px Inter,system-ui,sans-serif";x.fillText("Wash your hands.  bigbanonos.com",84,524);say("There it is. Don't bend it. Hold it like you've always had it.")});
+$("brMemS").addEventListener("click",function(){$("brMemC").toBlob(function(b){if(!b)return;var f=new File([b],"bathroom-member.png",{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})&&/Mobi|Android|iPhone/i.test(navigator.userAgent))return navigator.share({files:[f]}).catch(function(){});var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="bathroom-member.png";a.click()})});
 $("brMute").addEventListener("click",function(){S.mute=S.mute?0:1;save();draw()});
-$("brShare").addEventListener("click",function(){var t=S.rush?"I made "+S.rush+" free throws in 60 seconds in BigBanonos' bathroom.":"I shot "+S.best+"-of-10 from the line in BigBanonos' bathroom.",u="https://bigbanonos.com/#bathroom";if(navigator.share)navigator.share({text:t,url:u}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(t+" "+u).then(function(){say("Copied. Paste it to somebody who can't shoot.")},function(){say(t+" "+u)});else say(t+" "+u)});
+$("brShare").addEventListener("click",function(){var t=S.rush?"I went "+S.rush+(S.rushA?"-for-"+S.rushA:"")+" at the line in 60 seconds in BigBanonos' bathroom.":"I shot "+S.best+"-of-10 from the line in BigBanonos' bathroom.",u="https://bigbanonos.com/#bathroom";if(navigator.share)navigator.share({text:t,url:u}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(t+" "+u).then(function(){say("Copied. Paste it to somebody who can't shoot.")},function(){say(t+" "+u)});else say(t+" "+u)});
 fresh();scene("brRoom");draw();
 if(S.p)say("Welcome back. "+S.p+" point"+(S.p===1?"":"s")+" on your tab.");
 })();

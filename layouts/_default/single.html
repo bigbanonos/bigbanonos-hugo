@@ -160,7 +160,7 @@
 
   <!-- BOTTOM NAV -->
   <div class="bb-bootnav">
-    <a class="home-btn" href="/#music">← Back to all artists</a>
+    {{ if eq .Section "watch" }}<a class="home-btn" href="/">Home</a><a href="/watch/">All where to watch</a><a href="/free-throws/">Free throw reports</a>{{ else }}<a class="home-btn" href="/#music">← Back to all artists</a>{{ end }}
     <div class="prev-next">
       {{ with .PrevInSection }}<a href="{{ .Permalink }}">← {{ .Title }}</a>{{ end }}
       {{ with .NextInSection }}<a href="{{ .Permalink }}">{{ .Title }} →</a>{{ end }}

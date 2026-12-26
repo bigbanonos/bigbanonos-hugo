@@ -44,7 +44,7 @@
 <a href="/free-throws/">All free throw reports</a><a href="/hoops/free-throws.html">Free Throw Hall</a><a href="/hoops/">NBA board</a>
 {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Date.Format "Jan. 2" }} →</a>{{ end }}
 </div>
-</article></main>
+</article>{{ partial "nextthing.html" (dict "p" . "all" "/free-throws/" "lab" "All reports") }}</main>
 {{ with $p.video }}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"VideoObject",
