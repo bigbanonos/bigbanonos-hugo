@@ -1,0 +1,10 @@
+{{ define "main" }}{{ partial "nbacss.html" . }}
+<main><article class="gt">
+<div class="crumb"><a href="/">Home</a> › NBA</div>
+<h1>Who's your team?</h1>
+<p>What time they play, what channel it's on, and who's out. The injuries load when you open the page, so you're not reading this morning's news.</p>
+<h2>Today's games</h2>
+<div class="bx"><ul id="gtDay"><li><b>Loading today's games</b></li></ul></div>
+<h2>All 30 teams</h2>
+<div class="grid">{{ range sort .RegularPages "Params.team" }}<a href="{{ .RelPermalink }}" data-t="{{ .Params.espn }}" style="--c:{{ .Params.color | safeCSS }}">{{ .Params.team }}</a>{{ end }}</div>
+</article></main><script src="/nba/today.js?v=1" defer></script>{{ end }}
