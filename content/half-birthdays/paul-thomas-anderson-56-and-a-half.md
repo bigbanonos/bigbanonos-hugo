@@ -9,6 +9,7 @@ born: "June 26, 1970, Studio City, Calif."
 video: "/half-birthdays/paul-thomas-anderson.mp4"
 card: "/half-birthdays/paul-thomas-anderson.jpg"
 alt: "Paul Thomas Anderson turns 56 and a half. Half-birthday graphic, in New York in December 2007."
+instagram: "https://www.instagram.com/p/DhbhHyBIqeh/"
 credit: "Photo: Jürgen Fauth, Filoump / CC BY-SA 2.0, via Wikimedia Commons (cropped)"
 related:
   - {name: "Haim", url: "/haim/"}

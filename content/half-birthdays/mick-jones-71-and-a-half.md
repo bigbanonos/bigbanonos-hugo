@@ -9,6 +9,7 @@ born: "June 26, 1955, London"
 video: "/half-birthdays/mick-jones.mp4"
 card: "/half-birthdays/mick-jones.jpg"
 alt: "Mick Jones turns 71 and a half. Half-birthday graphic, on stage with the Clash in Oslo on May 21, 1980."
+instagram: "https://www.instagram.com/p/DhbyJNhosdc/"
 credit: "Photo: Helge Øverås / CC BY-SA 4.0, via Wikimedia Commons (cropped)"
 song: "The Clash, \"Lost in the Supermarket\" (London Calling, 1979)"
 related:

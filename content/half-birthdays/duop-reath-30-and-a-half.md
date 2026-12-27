@@ -10,6 +10,7 @@ video: "/half-birthdays/duop-reath.mp4"
 card: "/half-birthdays/duop-reath.jpg"
 alt: "Duop Reath turns 30 and a half. Half-birthday graphic, warming up with the Trail Blazers in 2024."
 song: "Architecture in Helsinki, \"Neverevereverdid\" (In Case We Die, 2005)"
+instagram: "https://www.instagram.com/p/DhbSk_HITPF/"
 credit: "Photo: Frenchieinportland / CC BY 4.0, via Wikimedia Commons (cropped)"
 sources:
   - {name: "Australian Olympic Committee", url: "https://olympics.com.au/olympians/duop-reath"}

@@ -9,6 +9,8 @@ born: "June 26, 1984, Wilmington, Del."
 video: "/half-birthdays/aubrey-plaza.mp4"
 card: "/half-birthdays/aubrey-plaza.jpg"
 alt: "Aubrey Plaza turns 42 and a half. Half-birthday graphic, at the Cannes Film Festival in 2024."
+instagram: "https://www.instagram.com/p/DhbyqU4oAjU/"
+song: "Bread, \"Aubrey\" (Guitar Man, 1972)"
 credit: "Photo: Xfranksun, Danyele / CC BY-SA 4.0, via Wikimedia Commons (cropped)"
 sources:
   - {name: "Wikipedia", url: "https://en.wikipedia.org/wiki/Aubrey_Plaza"}
