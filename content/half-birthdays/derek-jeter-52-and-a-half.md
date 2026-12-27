@@ -10,6 +10,7 @@ video: "/half-birthdays/derek-jeter.mp4"
 card: "/half-birthdays/derek-jeter.jpg"
 alt: "Derek Jeter turns 52 and a half. Half-birthday graphic, posing for fans at Yankee Stadium as a rookie in May 1996."
 instagram: "https://www.instagram.com/p/DhbE3yIoR4_/"
+song: "Busy Signal, \"Stay So\" (Parts of the Puzzle, 2019)"
 credit: "Photo: Y2kcrazyjoker4 / CC BY-SA 4.0, via Wikimedia Commons (cropped)"
 sources:
   - {name: "Wikipedia", url: "https://en.wikipedia.org/wiki/Derek_Jeter"}

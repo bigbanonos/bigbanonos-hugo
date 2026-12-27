@@ -9,6 +9,7 @@ born: "June 26, 1992, Saint-Quentin, France"
 video: "/half-birthdays/rudy-gobert.mp4"
 card: "/half-birthdays/rudy-gobert.jpg"
 alt: "Rudy Gobert turns 34 and a half. Half-birthday graphic, at the free throw line for France in 2015."
+song: "The Clash, \"Rudie Can't Fail\" (London Calling, 1979)"
 credit: "Photo: jan fante / CC BY-SA 2.0, via Wikimedia Commons (cropped)"
 related:
   - {name: "Christmas free throw report", url: "/free-throws/nba-free-throws-december-25-2026/"}
