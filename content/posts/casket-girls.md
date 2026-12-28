@@ -11,7 +11,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
-aliases: ["/posts/casket-girls/"]
+aliases: ["/posts/casket-girls/", "/posts/the-casket-girls/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2AeCzIcf9Kh1MCdyfZ1UwA" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

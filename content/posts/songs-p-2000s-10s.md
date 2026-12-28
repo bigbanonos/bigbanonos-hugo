@@ -8,7 +8,7 @@ last_release: ''
 track_count: 77
 active: false
 bucket: 'ARTIFACT'
-aliases: ["/posts/songs-p-2000s-10s/"]
+aliases: ["/posts/songs-p-2000s-10s/", "/songs-p-2000s-10s/"]
 ---
 
 77 tracks.

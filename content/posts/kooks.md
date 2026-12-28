@@ -14,7 +14,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
-aliases: ["/posts/kooks/"]
+aliases: ["/posts/kooks/", "/posts/the-kooks/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/2RUhtNBh43RtSg0WBPPq3m" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

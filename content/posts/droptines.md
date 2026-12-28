@@ -11,7 +11,7 @@ last_release: '2023-03-03'
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
-aliases: ["/posts/droptines/"]
+aliases: ["/posts/droptines/", "/posts/the-droptines/"]
 ---
 
 <!-- BigBanonos voice goes here. -->

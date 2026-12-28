@@ -15,7 +15,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
-aliases: ["/posts/runaways/"]
+aliases: ["/posts/runaways/", "/posts/the-runaways/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/1TUjWhan1TkPnqw8gaHpl6" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>

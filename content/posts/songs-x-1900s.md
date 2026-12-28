@@ -8,7 +8,7 @@ last_release: ''
 track_count: 2
 active: false
 bucket: 'ARTIFACT'
-aliases: ["/posts/songs-x-1900s/"]
+aliases: ["/posts/songs-x-1900s/", "/songs-x-1900s/"]
 ---
 
 2 tracks.

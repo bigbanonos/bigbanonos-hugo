@@ -17,7 +17,7 @@ active: false
 bucket: 'ARTIFACT'
 seo_title: "Buffalo Tom Discography: Every Album in Order, Members and Best Songs | BigBanonos"
 description: "Buffalo Tom discography: all ten studio albums in order from 1988 to Jump Rope (2024), who's in the band, where the name comes from and where to start."
-lastmod: 2026-12-25
+lastmod: 2026-12-28
 profile: true
 origin: "Amherst and Boston, Massachusetts"
 formed: 1986
@@ -46,6 +46,10 @@ aliases: ["/posts/buffalo-tom/"]
 
 There's also a best-of, *Asides from Buffalo Tom* (2000).
 
+## Bill Janovitz outside the band
+
+The singer has made three solo albums. The first was *Lonesome Billy* (1997), with Joey Burns and John Convertino, the two guys from [Calexico](/calexico/). He also wrote a best-selling biography of Leon Russell.
+
 ## Quick answers
 
 **Who is in Buffalo Tom?** Bill Janovitz (guitar, most of the lead vocals), Chris Colbourn (bass, vocals) and Tom Maginnis (drums).
@@ -58,4 +62,4 @@ There's also a best-of, *Asides from Buffalo Tom* (2000).
 
 **Did Bill Janovitz write a book?** Yes, more than one, including a Leon Russell biography.
 
-*Last updated December 25, 2026.*
+*Last updated December 28, 2026.*

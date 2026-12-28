@@ -9,7 +9,7 @@ last_release: ''
 track_count: 0
 active: false
 bucket: 'ARTIFACT'
-aliases: ["/posts/howling-hex/"]
+aliases: ["/posts/howling-hex/", "/posts/the-howling-hex/"]
 ---
 
 <!-- Title of the Post -->

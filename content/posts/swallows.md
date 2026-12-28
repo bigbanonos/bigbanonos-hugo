@@ -16,7 +16,7 @@ last_release: ''
 track_count: 1
 active: false
 bucket: 'ARTIFACT'
-aliases: ["/posts/swallows/"]
+aliases: ["/posts/swallows/", "/posts/the-swallows/"]
 ---
 
 <iframe src="https://open.spotify.com/embed/track/7qK3GbFV77Sfoq1tLjAIfU" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
