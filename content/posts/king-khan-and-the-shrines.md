@@ -15,25 +15,45 @@ track_count: 3
 active: false
 bucket: 'ARTIFACT'
 aliases: ["/posts/king-khan-and-the-shrines/"]
+seo_title: "King Khan and the Shrines Albums in Order and Welfare Bread | BigBanonos"
+description: "King Khan and the Shrines discography: every studio album in order from 2000 to Idle No More (2013), plus Welfare Bread and where to start."
+lastmod: 2026-12-28
+profile: true
+origin: "Berlin, Germany"
+formed: 1999
 ---
 
-## King Khan and the Shrines
+<iframe src="https://open.spotify.com/embed/track/28GGwzfOfGB9YlfjjJbaiw" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
 
-_3 tracks, 2004 to 2019._
+**King Khan and the Shrines** are a big soul and garage rock band from Berlin, with a full horn section. **[King Khan](/king-khan/)** started them in 1999, when he was 22. Start with **"Welfare Bread,"** then play all of ***What Is?!*** (2007).
 
----
+<iframe src="https://open.spotify.com/embed/track/4gBkZW8VCt1ek4kjcIsPNA" width="100%" height="80" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
 
-**On a Brass Bed (In Paradise)** (feat. King Khan;The Shrines)
-*Mr. Supernatural* · 2004 · 3:57
+*"On a Brass Bed (In Paradise)," from Mr. Supernatural (2004).*
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4gBkZW8VCt1ek4kjcIsPNA" width="100%" height="152" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+## Every Shrines album in order
 
-**Welfare Bread**
-*What Is?!* · 2007 · 4:08
+| Year | Album |
+|---|---|
+| 2000 | *Spread Your Love Like Peanut Butter* |
+| 2001 | *Three Hairs and You're Mine* |
+| 2004 | *Mr. Supernatural* |
+| 2004 | *Billiards at Nine Thirty*, split with The Dirtbombs |
+| 2007 | *What Is?!* |
+| 2013 | *Idle No More* |
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/28GGwzfOfGB9YlfjjJbaiw" width="100%" height="152" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+There are two best-ofs: *Smash Hits* (2003) and *The Supreme Genius of King Khan and the Shrines* (2008). If you only want one record, *Supreme Genius* has "Welfare Bread" on it.
 
-**Bob Log Stomp (Uncensored)** (feat. The King Khan Experience)
-*Turkey Ride* · 2019 · 2:46
+## Quick answers
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0Wf4d4sH7NWaDI4yQcgGyd" width="100%" height="152" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+**What album is "Welfare Bread" on?** *What Is?!* (2007).
+
+**What album is "On a Brass Bed (In Paradise)" on?** *Mr. Supernatural* (2004).
+
+**Where are King Khan and the Shrines from?** Berlin. King Khan himself is from Montreal.
+
+**Who plays the organ?** Fredovitch. He joined a week before they recorded in London.
+
+**What is "So Wild" about?** It's in memory of [Jay Reatard](/jay-reatard/).
+
+*Last updated December 28, 2026.*
