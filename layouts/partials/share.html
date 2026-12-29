@@ -1,0 +1,4 @@
+{{- $img := .Params.share | default .Params.card | default .Params.image -}}
+{{- if and (not $img) (eq .Section "nba") }}{{ $img = "/nba/game-today.png" }}{{ end -}}
+{{- $wide := or .Params.share (not (or .Params.card .Params.image)) -}}
+<meta property="og:site_name" content="BigBanonos"><meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}"><meta property="og:url" content="{{ .Permalink }}"><meta property="og:title" content="{{ .Params.seo_title | default .Title | default "BigBanonos" }}">{{ with .Description }}<meta property="og:description" content="{{ . }}">{{ end }}<meta property="og:image" content="{{ ($img | default "/share.png") | absURL }}">{{ if $wide }}<meta name="twitter:card" content="summary_large_image">{{ else }}<meta name="twitter:card" content="summary">{{ end }}
