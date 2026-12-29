@@ -9,6 +9,7 @@ born: "June 28, 1993, St. Louis"
 video: "/half-birthdays/bradley-beal.mp4"
 card: "/half-birthdays/bradley-beal.jpg"
 alt: "Bradley Beal turns 33 and a half. Half-birthday graphic, warming up with Washington on December 3, 2019."
+instagram: "https://www.instagram.com/p/DhgULG4oOMj/"
 credit: "Photo: All-Pro Reels / CC BY-SA 2.0, via Flickr and Wikimedia Commons (cropped)"
 song: "Nelly, \"Air Force Ones\" (Nellyville, 2002)"
 related:

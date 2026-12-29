@@ -9,6 +9,8 @@ description: "Pete Maravich scored 68 points on the Knicks on February 25, 1977,
 card: "/free-throws/pistol-pete-68.jpg"
 share: "/free-throws/pistol-pete-share.jpg"
 alt: "A cartoon bathroom attendant next to a chalkboard: Pistol Pete's 68, February 25, 1977, the Superdome. 17 points in the first quarter, 14 in the second, 17 in the third, 20 in the fourth. 26-of-43 from the floor, 16-of-19 at the line. Final: Jazz 124, Knicks 107."
+song: "Peter Gabriel, \"Solsbury Hill\" (Peter Gabriel, 1977)"
+instagram: "https://www.instagram.com/p/DhhOTkiIgW0/"
 credit: "Card: BigBanonos."
 facts:
   - {k: "Points", v: "68"}

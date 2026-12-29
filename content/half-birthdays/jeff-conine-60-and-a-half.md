@@ -9,6 +9,7 @@ born: "June 27, 1966, Tacoma, Wash."
 video: "/half-birthdays/jeff-conine.mp4"
 card: "/half-birthdays/jeff-conine.jpg"
 alt: "Jeff Conine turns 60 and a half. Half-birthday graphic, in a Marlins jersey at Marlins Park in July 2019."
+instagram: "https://www.instagram.com/p/DheppSjovHC/"
 credit: "Photo: Rabbethan, via Wikimedia Commons (cropped)"
 song: "Pixies, \"Space (I Believe In)\" (Trompe le Monde, 1991)"
 related:

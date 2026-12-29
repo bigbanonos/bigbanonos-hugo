@@ -9,6 +9,7 @@ born: "June 27, 1970, Fullerton, Calif."
 video: "/half-birthdays/jim-edmonds.mp4"
 card: "/half-birthdays/jim-edmonds.jpg"
 alt: "Jim Edmonds turns 56 and a half. Half-birthday graphic, giving his Cardinals Hall of Fame speech in a red jacket on August 16, 2014."
+instagram: "https://www.instagram.com/p/DheL_WpiuIO/"
 credit: "Photo: Johnmaxmena2, via Wikimedia Commons (cropped)"
 song: "Pearl Jam, \"Corduroy\" (Vitalogy, 1994)"
 sources:

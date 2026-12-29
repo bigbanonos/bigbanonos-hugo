@@ -9,6 +9,7 @@ born: "June 28, 1926, Brooklyn"
 video: "/half-birthdays/mel-brooks.mp4"
 card: "/half-birthdays/mel-brooks.jpg"
 alt: "Mel Brooks turns 100 and a half. Half-birthday graphic, in a jacket and tie in February 1984."
+instagram: "https://www.instagram.com/p/DhgU59yor58/"
 credit: "Photo: Towpilot / CC BY-SA 3.0, via Wikimedia Commons (cropped)"
 song: "Mel Brooks, \"It's Good to Be the King\" (single, 1981)"
 related:

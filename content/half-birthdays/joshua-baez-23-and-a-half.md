@@ -9,6 +9,7 @@ born: "June 28, 2003, Boston"
 video: "/half-birthdays/joshua-baez.mp4"
 card: "/half-birthdays/joshua-baez.jpg"
 alt: "Joshua Baez turns 23 and a half. Half-birthday graphic, rounding the bases for the Memphis Redbirds on May 26, 2026."
+instagram: "https://www.instagram.com/p/DhgVp0hoO4E/"
 credit: "Photo: Minda Haas Kuhlmann / CC BY 4.0, via Flickr and Wikimedia Commons (cropped)"
 song: "Tego Calderón, \"Pa' Que Retozen\" (El Abayarde, 2002)"
 related:

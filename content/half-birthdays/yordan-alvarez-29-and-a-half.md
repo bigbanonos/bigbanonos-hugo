@@ -9,6 +9,7 @@ born: "June 27, 1997, Las Tunas, Cuba"
 video: "/half-birthdays/yordan-alvarez.mp4"
 card: "/half-birthdays/yordan-alvarez.jpg"
 alt: "Yordan Alvarez turns 29 and a half. Half-birthday graphic, at the All-Star Futures Game in Washington in July 2018."
+instagram: "https://www.instagram.com/p/DheqJK7I60M/"
 credit: "Photo: David B. King, via Flickr and Wikimedia Commons (cropped)"
 song: "Gente de Zona, \"Demasiado\" (Demasiado, 2024)"
 related:
