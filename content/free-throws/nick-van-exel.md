@@ -20,6 +20,7 @@ sources:
   - {name: "Basketball Reference", url: "https://www.basketball-reference.com/players/v/vanexni01.html"}
   - {name: "Basketball Network", url: "https://www.basketballnetwork.net/old-school/nick-van-exel-explains-why-he-shot-free-throws-from-so-far-back"}
   - {name: "ESPN, 2001", url: "https://assets.espn.com/nba/2001/20010228/recap/lalden.html"}
+  - {name: "NBA.com on Hal Greer", url: "https://www.nba.com/news/archive-75-hal-greer"}
 ---
 
 **Watch his feet.** Most guys get as close to the free throw line as they can. Nick Van Exel stood a couple of feet behind it.
@@ -48,8 +49,18 @@ The Kings didn't have Chris Webber, who got hurt in Game 2. Mike Bibby fouled ou
 
 Maybe they should have backed up.
 
+## Does anybody do it now?
+
+**Bub Carrington** of the Wizards does. He was 10-for-12 at the line this season going into Wednesday's game in Toronto.
+
+## Who else did something weird?
+
+**Hal Greer** jumped. The Hall of Famer from the 76ers took a jump shot at the free throw line, because he practiced it all the time anyway. He made 80% of them for his career.
+
+**Pistol Pete** [walked into his](/pistol-pete/).
+
 ## One more
 
 On February 28, 2001, the Lakers came to Denver. Van Exel made eight straight free throws at the end to beat his old team, 107-101. Kobe Bryant had 38.
 
-If you like watching people's feet, Pistol Pete [walked into his](/pistol-pete/). We also do [a free throw report](/free-throws/) after every night of NBA games.
+We do [a free throw report](/free-throws/) after every night of NBA games.
