@@ -1,0 +1,60 @@
+{{ define "main" }}
+<style>
+body{margin:0;background:#14100f}
+.mq{max-width:860px;margin:0 auto;padding:18px 16px 60px;color:#fff4dc;font:17px/1.5 system-ui,sans-serif}
+.mq a{color:#ffcf4a}.mq nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-weight:700}.mq nav a{padding:10px 0}
+.mq h1{font-family:"Archivo Black",sans-serif;font-size:clamp(20px,4vw,28px);margin:14px 0 18px;line-height:1.15}
+.sg{position:relative;padding:18px;background:#b3202c;border-radius:14px;box-shadow:0 0 0 4px #3b0d10,0 18px 40px #000}
+.sg:before{content:"";position:absolute;inset:5px;border:7px dotted #ffe08a;border-radius:10px;pointer-events:none}
+.nm{text-align:center;font-family:"Archivo Black",sans-serif;font-size:clamp(24px,7vw,54px);letter-spacing:.02em;line-height:1;padding:10px 6px 14px;color:#fff4dc}
+.nm small{display:block;font:700 13px system-ui,sans-serif;letter-spacing:.06em;margin-top:7px}
+.bd{background:#fffbea;color:#17120f;padding:8px 10px 12px;border:5px solid #17120f;background-image:repeating-linear-gradient(#fffbea 0 43px,#cfc6ad 43px 45px)}
+.ln{min-height:45px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;font:800 clamp(17px,5.3vw,33px)/45px "Archivo Black",Impact,sans-serif;text-transform:uppercase;text-align:center;gap:0 .32em}
+.ln.r{color:#b3202c}.ln i{display:inline-block;font-style:normal;transform:rotate(180deg)}
+.td{text-align:center;margin:16px 0 26px;font-style:italic}
+.sh{background:#241c1a;border:3px solid #ffcf4a;border-radius:10px;padding:16px;margin-bottom:18px}
+.sh h2{font-family:"Archivo Black",sans-serif;font-size:24px;line-height:1.1;margin:2px 0 6px}.sh .k{font:700 14px system-ui;color:#ffcf4a;margin:0}.sh p{margin:0 0 12px}
+.sh button,.sh .go{display:inline-block;min-height:48px;font:800 17px system-ui,sans-serif;background:#ffcf4a;color:#17120f!important;border:0;border-radius:8px;padding:12px 18px;cursor:pointer;text-decoration:none}
+.sh .go{box-sizing:border-box;line-height:24px;height:48px;min-height:0;padding:12px 18px;margin:0}.sh iframe{width:100%;aspect-ratio:4/3;border:0;display:block;background:#000}
+.wk{list-style:none;padding:0;margin:0}.wk li{padding:9px 0;border-top:1px solid #54443f}.wk b{color:#ffcf4a}
+</style>
+<main class="mq">
+<nav><a href="/">Home</a><a href="/watch/">Where to watch</a><a href="/free-throws/">Free throws</a><a href="/#bathroom">Use the bathroom</a></nav>
+<h1>Two showings tonight. A free movie and a classic NBA game.</h1>
+<div class="sg"><div class="nm">THE FOURTH FLOOR<small>Members' lounge. Everybody's a member.</small></div>
+<div class="bd" id="bd" aria-label="Tonight's marquee"></div></div>
+<p class="td" id="td"></p>
+<div class="sh"><p class="k" id="mk">7 p.m., the movie</p><h2 id="mt"></h2><p id="mn"></p><div id="mp"><button type="button" id="mb">Roll it</button></div></div>
+<div class="sh"><p class="k">9 p.m., the game</p><h2 id="gt"></h2><p id="gn"></p><a class="go" id="gl" target="_blank" rel="noopener">Watch it on NBA.com</a></div>
+<div class="sh"><h2>Coming up</h2><ul class="wk" id="wk"></ul></div>
+<p>The movies are in the public domain and play from the Internet Archive. The games play on NBA.com, and you may need a free account there. The showtimes are when the attendant gets the TV to work. You can start whenever you want.</p>
+<noscript>The marquee needs JavaScript. Tonight there's always <a href="https://archive.org/details/MyManGodfrey1936">My Man Godfrey</a>.</noscript>
+</main>
+<script>
+(function(){
+var M=[['My Man Godfrey','1936','MyManGodfrey1936','William Powell gets hired as a butler by a family that should not have a butler. The attendant takes notes.',['MY MAN GODFREY','POWELL + LOMBARD']],
+['Sherlock Jr.','1924','sherlock-jr_202506','Buster Keaton is a projectionist who falls asleep and walks into the movie. Silent. Under an hour.',['SHERLOCK JR','BUSTER KEATON']],
+['His Girl Friday','1940','HisGirlFriday-1940','Cary Grant and Rosalind Russell run a newspaper and never stop talking.',['HIS GIRL FRIDAY','GRANT + RUSSELL']],
+['The General','1926','The_General_Buster_Keaton','Somebody stole Buster Keaton\'s train. He goes and gets it. Silent.',['THE GENERAL','KEATON + A TRAIN']],
+['Night of the Living Dead','1968','night-of-the-living-dead_1968','George Romero started the whole zombie thing with this one. Not for kids.',['NIGHT OF THE LIVING DEAD','NOT FOR KIDS']]];
+var V='https://www.nba.com/watch/video/',G=[
+['Mavericks at Kings, 2003','https://www.nba.com/watch/list/collection/classic-mavs-games','Nick Van Exel scores 40 off the bench in double overtime. NBA.com calls it Game 2. It\'s Game 3. Watch his feet at the line.',['MAVS AT KINGS 2003','NICK VAN EXEL 40']],
+['Bulls vs. Lakers, 1991 Finals, Game 1',V+'1991-finals-gm-1-perkins-shot-clinches-classic','Michael Jordan\'s first Finals game. He scores 36. Sam Perkins has other plans.',['1991 FINALS GAME 1','JORDAN VS MAGIC']],
+['Pacers vs. Lakers, 2000 Finals, Game 2',V+'game-2-shaquille-oneal-goes-for-40-and-24-boards-as-the-lakers-up-2-0','Shaq shoots 39 free throws and makes 18. Bring a snack.',['SHAQ SHOOTS 39','FREE THROWS']],
+['Lakers at Pacers, 2000 Finals, Game 4',V+'game-4-kobe-bryant-takes-over-in-ot-as-the-lakers-secure-3-1-edge','Kobe takes over in overtime.',['2000 FINALS GAME 4','KOBE IN OVERTIME']],
+['Pacers vs. Lakers, 2000 Finals, Game 6',V+'game-6-shaquille-oneal-scores-41-and-earns-mvp-as-the-lakers-win-title','Shaq scores 41 and the Lakers win the title.',['2000 FINALS GAME 6','SHAQ 41']]];
+var X=['He\'s been on the ladder since four. He hates the ladder.','A member asked if it could be louder. It\'s a sign.','He changed the letters himself. Please don\'t point out the spacing.','It takes nine minutes to change the sign. He timed it.'];
+var $=function(i){return document.getElementById(i)},ET=function(n,o){o.timeZone='America/New_York';return new Intl.DateTimeFormat(o.year?'en-CA':'en-US',o).format(new Date(Date.now()+n*864e5))};
+function num(n){return Math.round(Date.parse(ET(n,{year:'numeric',month:'2-digit',day:'2-digit'})+'T00:00:00Z')/864e5)-20817}
+function pr(n){var d=((num(n)%25)+25)%25;return[M[d%5],G[(d+Math.floor(d/5))%5]]}
+function line(t,c){return '<div class="ln '+(c||'')+'">'+t.split(' ').map(function(w){return '<span>'+w.replace(/W/g,'<i>M</i>')+'</span>'}).join('')+'</div>'}
+var t=pr(0),m=t[0],g=t[1];
+$('bd').innerHTML=line('7 PM','r')+m[4].map(function(x){return line(x)}).join('')+line('9 PM','r')+g[3].map(function(x){return line(x)}).join('');
+$('bd').setAttribute('aria-label','7 p.m.: '+m[0]+'. 9 p.m.: '+g[0]);$('bd').setAttribute('role','img');
+$('td').textContent=ET(0,{weekday:'long',month:'long',day:'numeric'})+'. '+(/W/.test(m[4].join('')+g[3].join(''))&&num(0)%2===0?'He ran out of W\'s, so he turned an M over.':X[((num(0)%X.length)+X.length)%X.length]);
+$('mt').textContent=m[0]+' ('+m[1]+')';$('mn').textContent=m[3];$('gt').textContent=g[0];$('gn').textContent=g[2];$('gl').href=g[1];
+$('mb').onclick=function(){$('mp').innerHTML='<iframe src="https://archive.org/embed/'+m[2]+'" title="'+m[0]+'" allowfullscreen allow="fullscreen"></iframe><p style="margin-top:8px"><a target="_blank" rel="noopener" href="https://archive.org/details/'+m[2]+'">Open it at the Internet Archive</a></p>'};
+var w='';for(var i=1;i<7;i++){var p=pr(i);w+='<li><b>'+ET(i,{weekday:'long'})+'</b> '+p[0][0]+', then '+p[1][0]+'</li>'}$('wk').innerHTML=w;
+})();
+</script>
+{{ end }}
