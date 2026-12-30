@@ -1,8 +1,8 @@
 ---
-title: "Danny Wolf vs. Deni Avdija, the Rematch: How to Watch Nets at Trail Blazers Tonight (Tue., Dec. 29)"
+title: "Is Damian Lillard Playing Tonight? Nets at Trail Blazers, and Danny Wolf vs. Deni Avdija, the Rematch (Tue., Dec. 29)"
 date: 2026-12-29T11:00:00-05:00
-lastmod: 2026-12-29T11:00:00-05:00
-description: "Nets at Trail Blazers, 10 p.m. ET Tuesday, Dec. 29. Where to watch, who is out, and what happened when Deni Avdija and Danny Wolf met in Brooklyn last week."
+lastmod: 2026-12-29T15:30:00-05:00
+description: "Damian Lillard plans to play tonight. Nets at Trail Blazers, 10 p.m. ET Tuesday, Dec. 29: where to watch, who is out, and what happened when Deni Avdija and Danny Wolf met in Brooklyn last week."
 tags: ["hoops", "tonight"]
 ---
 
@@ -13,6 +13,10 @@ tags: ["hoops", "tonight"]
 - **Everywhere else:** NBA League Pass
 
 It isn't on Peacock tonight.
+
+## Is Damian Lillard playing tonight?
+
+**Yes, that's the plan.** He's been cleared, and he said Tuesday that he's playing. He's missed 14 games with a calf problem and hasn't played since November 25. The Blazers are 12-6 with him and 5-9 without him.
 
 ## The leaflet is getting bigger
 
@@ -45,7 +49,6 @@ Wolf is 25-of-35, 71%. He's also making 43.8% of his threes. We keep track of [e
 **Portland (17-15):**
 - Shaedon Sharpe (knee)
 - Vít Krejčí (ankle)
-- Damian Lillard (calf): ESPN has him out, other lists say questionable
 - Donovan Clingan (ankle) is questionable
 
 **Brooklyn (12-20):**
@@ -59,4 +62,4 @@ The Blazers have lost four in a row.
 
 More: [Nets game today](/nba/nets-game-today/) · [Trail Blazers game today](/nba/trail-blazers-game-today/)
 
-Injuries as of 11 a.m. ET. Check again before tip.
+Injuries as of 3:30 p.m. ET. Check again before tip.

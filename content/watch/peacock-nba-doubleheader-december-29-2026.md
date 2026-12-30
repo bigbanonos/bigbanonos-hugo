@@ -1,7 +1,7 @@
 ---
 title: "Is Luka Playing Tonight? Rockets vs. Lakers and Heat vs. Mavericks on Peacock and NBC (Tue., Dec. 29)"
 date: 2026-12-29T11:00:00-05:00
-lastmod: 2026-12-29T11:00:00-05:00
+lastmod: 2026-12-29T15:30:00-05:00
 description: "Tuesday's Peacock and NBC games: Heat at Mavericks at 8 p.m. ET, Rockets at Lakers at 10:30 p.m. ET. Luka Doncic is questionable. Injuries, times and what Peacock costs."
 tags: ["hoops", "tonight"]
 ---
@@ -17,7 +17,7 @@ If your local NBC station is showing it, an antenna gets it for free.
 
 ## Is Luka Dončić playing tonight?
 
-**He's questionable** with a bruised right quad. He's missed the last two games. He was ruled out ahead of Sunday's game, so questionable is an upgrade.
+**He's still questionable** as of 3:30 p.m. ET, with a bruised right quad. He's missed the last two games. He was ruled out ahead of Sunday's game, so questionable is an upgrade.
 
 He's averaging **36.0 points**, the most in the league. Without him on Sunday, **Austin Reaves** scored 40 and the Lakers beat the Grizzlies.
 
@@ -51,4 +51,4 @@ You need **Peacock Premium**, $12.99 a month. The $8.99 Select plan doesn't have
 
 More: [Lakers game today](/nba/lakers-game-today/) · [Rockets game today](/nba/rockets-game-today/) · [Mavericks game today](/nba/mavericks-game-today/) · [Heat game today](/nba/heat-game-today/)
 
-Injuries as of 11 a.m. ET. Check again before tip.
+Injuries as of 3:30 p.m. ET. Check again before tip.

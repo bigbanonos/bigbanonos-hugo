@@ -39,6 +39,7 @@
 <div class="card"><img src="{{ replace $p.card ".jpg" "-640.webp" }}" srcset="{{ replace $p.card ".jpg" "-480.webp" }} 480w, {{ replace $p.card ".jpg" "-640.webp" }} 640w, {{ replace $p.card ".jpg" "-800.webp" }} 800w, {{ replace $p.card ".jpg" ".webp" }} 1080w" sizes="(max-width:760px) calc(100vw - 36px), 724px" alt="{{ $p.alt }}" loading="lazy" decoding="async" width="1080" height="1350"></div>
 <p class="credit">{{ $p.credit }}</p>
 {{ with $p.sources }}<p class="credit">Sources: {{ range $i, $s := . }}{{ if $i }} · {{ end }}<a href="{{ $s.url }}" rel="noopener">{{ $s.name }}</a>{{ end }}</p>{{ end }}
+<div class="bbsign" style="margin:24px auto;padding:16px 18px;max-width:420px;background:#0f4a3c;color:#fff8ec;border:4px solid #0a0a0a;outline:3px solid #e0b040;outline-offset:-11px;border-radius:12px;text-align:center;line-height:1.4"><p style="margin:6px 0;color:#fff8ec;font:20px/1.2 'Archivo Black',sans-serif">No gifts or tips, please.</p><p style="margin:6px 0;color:#fff8ec">The last thing I need is more money.&trade;</p><p style="margin:6px 0;color:#fff8ec">Wash your hands, and don't forget to follow through.</p></div>
 <div class="more">
 {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Date.Format "Jan. 2" }}</a>{{ end }}
 <a href="/free-throws/">All free throw reports</a><a href="/hoops/free-throws.html">Free Throw Hall</a><a href="/hoops/">NBA board</a>
