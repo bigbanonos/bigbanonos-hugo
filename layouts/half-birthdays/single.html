@@ -19,14 +19,15 @@
 <main><article class="hb">
 <div class="crumb"><a href="/">Home</a> › <a href="/half-birthdays/">Half-birthdays</a> › {{ $p.player }}</div>
 <h1>{{ .Title }}</h1>
-<p class="sub">{{ $p.team }} · born {{ $p.born }} · half-birthday {{ .Date.Format "January 2, 2006" }}</p>
+<p class="sub">{{ $p.team }} · born {{ $p.born }} · {{ if $p.real }}birthday{{ else }}half-birthday{{ end }} {{ .Date.Format "January 2, 2006" }}</p>
 {{ with index ((resources.Get "music/people.json") | transform.Unmarshal) (string $p.player) }}<p style="margin:0 0 18px"><a href="https://www.instagram.com/{{ . }}/" target="_blank" rel="noopener" style="display:inline-block;font-weight:700;background:#ff2d55;color:#fff;border:3px solid #0a0a0a;border-radius:999px;padding:8px 16px;text-decoration:none">Instagram: @{{ . }}</a></p>{{ end }}
 {{ with $p.video }}
 <video controls playsinline preload="none" width="1080" height="1920" poster="{{ replace $p.card ".jpg" "-poster.webp" }}"><source src="{{ . }}" type="video/mp4"></video>
-<div class="vcap">Half-birthday reel: {{ $p.player }} turns {{ $p.age }}{{ with $p.instagram }} · <a href="{{ . }}" target="_blank" rel="noopener">▶ Watch with the music on Instagram</a>{{ end }}</div>
+<div class="vcap">{{ if $p.real }}Birthday{{ else }}Half-birthday{{ end }} reel: {{ $p.player }} turns {{ $p.age }}{{ with $p.instagram }} · <a href="{{ . }}" target="_blank" rel="noopener">▶ Watch with the music on Instagram</a>{{ end }}</div>
 {{ end }}
 {{ with $p.song }}<div class="song">🎵 {{ . }}</div>{{ end }}
 {{ with $p.related }}<div class="rel">On BigBanonos: {{ range $i, $r := . }}{{ if $i }} · {{ end }}<a href="{{ $r.url }}">{{ $r.name }}</a>{{ end }}</div>{{ end }}
+{{ with $p.birthdays }}<div class="rel" style="margin-top:0">🎂 {{ if $p.real }}Also born today{{ else }}Real birthdays today{{ end }}: {{ range $i, $r := . }}{{ if $i }} · {{ end }}{{ with $r.url }}<a href="{{ . }}">{{ $r.name }}</a>{{ else }}{{ $r.name }}{{ end }}{{ end }}</div>{{ end }}
 {{ with $p.facts }}<dl>{{ range . }}<div><dt>{{ .k }}</dt><dd>{{ .v }}</dd></div>{{ end }}</dl>{{ end }}
 {{ .Content }}
 {{ with $p.instagram }}<blockquote class="instagram-media" data-instgrm-permalink="{{ . }}" data-instgrm-version="14" style="max-width:420px;margin:24px auto"><a href="{{ . }}">See this post on Instagram</a></blockquote><script>(function(){var b=document.querySelector(".instagram-media");if(!b||!("IntersectionObserver" in window))return;var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();var s=document.createElement("script");s.src="https://www.instagram.com/embed.js";s.async=1;document.body.appendChild(s)}},{rootMargin:"200px"});o.observe(b)})();</script>{{ end }}
