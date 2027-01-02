@@ -17,7 +17,7 @@ description: "Every dancehall and reggae birthday we could confirm in January 20
 
 | January | Who | Turns | Start here |
 |---|---|---|---|
-| 1 | [10Tik](/half-birthdays/10tik-33/) | 33 | "Gangsta." Used to be a firefighter |
+| 1 | [10Tik](/half-birthdays/10tik-33/) | 33 | "Best In Trees." Used to be a firefighter |
 | 1 | [Vershon](/vershon-one-time-music/) | 36 | "Used to Hungry" |
 | 2 | [Sister Nancy](/sister-nancy/) | 65 | "Bam Bam." First woman to deejay in dancehall. One of 15 kids |
 | 3 | [Pretti Kitti](/pretti-kitti/) | 37 | |

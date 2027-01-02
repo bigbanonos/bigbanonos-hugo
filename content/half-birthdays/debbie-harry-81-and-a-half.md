@@ -24,7 +24,6 @@ sources:
 birthdays:
   - {name: "10Tik, 33", url: "/half-birthdays/10tik-33/"}
   - {name: "Vershon, 36"}
-  - {name: "Grandmaster Flash, 69"}
 facts:
   - {k: "Band name", v: "Truckers yelled it at her"}
   - {k: "\"Rapture\"", v: "First U.S. No. 1 with a rap in it, 1981"}

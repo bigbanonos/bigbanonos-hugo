@@ -23,7 +23,6 @@ sources:
 birthdays:
   - {name: "10Tik, 33", url: "/half-birthdays/10tik-33/"}
   - {name: "Vershon, 36"}
-  - {name: "Grandmaster Flash, 69"}
 facts:
   - {k: "Discovered at", v: "Philadelphia International Records"}
   - {k: "\"Shame\"", v: "No. 9 on the Hot 100"}

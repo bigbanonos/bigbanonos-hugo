@@ -24,7 +24,6 @@ sources:
 birthdays:
   - {name: "10Tik, 33", url: "/half-birthdays/10tik-33/"}
   - {name: "Vershon, 36"}
-  - {name: "Grandmaster Flash, 69"}
 facts:
   - {k: "Supa Dupa Fly", v: "Made with Timbaland in about a week"}
   - {k: "Rock & Roll Hall of Fame", v: "2023, the first woman rapper"}

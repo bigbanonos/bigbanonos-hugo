@@ -23,7 +23,6 @@ sources:
 birthdays:
   - {name: "10Tik, 33", url: "/half-birthdays/10tik-33/"}
   - {name: "Vershon, 36"}
-  - {name: "Grandmaster Flash, 69"}
 facts:
   - {k: "Say it", v: "SOOF-yahn"}
   - {k: "Albums promised", v: "50, one for each state"}

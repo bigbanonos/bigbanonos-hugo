@@ -23,7 +23,6 @@ sources:
 birthdays:
   - {name: "10Tik, 33", url: "/half-birthdays/10tik-33/"}
   - {name: "Vershon, 36"}
-  - {name: "Grandmaster Flash, 69"}
 facts:
   - {k: "Sept. 24, 2013", v: "No-hitter until two outs in the 9th"}
   - {k: "Oct. 7, 2013", v: "No-hitter until one out in the 8th. Won 2-1"}
