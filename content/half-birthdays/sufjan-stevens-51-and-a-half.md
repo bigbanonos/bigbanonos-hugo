@@ -10,7 +10,8 @@ video: "/half-birthdays/sufjan-stevens.mp4"
 card: "/half-birthdays/sufjan-stevens.jpg"
 alt: "Sufjan Stevens turns 51 and a half. Half-birthday graphic, playing the banjo in Providence, Rhode Island, on December 13, 2012."
 credit: "Photo: Elizabeth Goodspeed / CC BY-SA 4.0, via Wikimedia Commons (cropped)"
-song: "Sufjan Stevens, \"Casimir Pulaski Day\" (Illinois, 2005)"
+song: "Sufjan Stevens and Angelo De Augustine, \"It's Your Own Body and Mind\" (A Beginner's Mind, 2021)"
+instagram: "https://www.instagram.com/p/DhrTRvAIkI9/"
 related:
   - {name: "Sufjan Stevens songs", url: "/sufjan-stevens/"}
   - {name: "Michael Wacha turns 35½, same birthday", url: "/half-birthdays/michael-wacha-35-and-a-half/"}
@@ -18,6 +19,7 @@ related:
   - {name: "Missy Elliott turns 55½, same birthday", url: "/half-birthdays/missy-elliott-55-and-a-half/"}
   - {name: "Evelyn Champagne King turns 66½, same birthday", url: "/half-birthdays/evelyn-champagne-king-66-and-a-half/"}
 sources:
+  - {name: "A Beginner's Mind, Bandcamp", url: "https://angelodeaugustine.bandcamp.com/album/a-beginners-mind"}
   - {name: "Wikipedia", url: "https://en.wikipedia.org/wiki/Sufjan_Stevens"}
   - {name: "Illinois, Wikipedia", url: "https://en.wikipedia.org/wiki/Illinois_(Sufjan_Stevens_album)"}
 birthdays:
@@ -37,4 +39,4 @@ That leaves 48. He did make a whole album about the BQE, which takes about as lo
 
 He used to fold laundry for a living, and he says he can fold a fitted sheet.
 
-**The song:** "Casimir Pulaski Day." Don't play it at a party. The rest are on [his page](/sufjan-stevens/).
+**The song:** He and Angelo De Augustine went to a cabin upstate, watched movies and wrote songs about them. This one is about *She's Gotta Have It*, Spike Lee's first big movie, and it lives in Brooklyn, like the BQE. Also try "Casimir Pulaski Day," but not at a party. More on [his page](/sufjan-stevens/).

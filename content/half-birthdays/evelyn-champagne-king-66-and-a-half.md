@@ -11,6 +11,7 @@ card: "/half-birthdays/evelyn-king.jpg"
 alt: "Evelyn Champagne King turns 66 and a half. Half-birthday graphic smiling in Honolulu on August 15, 2008."
 credit: "Photo: Michi Moore Images / CC BY 2.0, via Flickr and Wikimedia Commons (cropped)"
 song: "Evelyn \"Champagne\" King, \"Love Come Down\" (Get Loose, 1982)"
+instagram: "https://www.instagram.com/p/Dhqx2yCIbyg/"
 related:
   - {name: "Evelyn Champagne King songs", url: "/evelyn-champagne-king/"}
   - {name: "Michael Wacha turns 35½, same birthday", url: "/half-birthdays/michael-wacha-35-and-a-half/"}

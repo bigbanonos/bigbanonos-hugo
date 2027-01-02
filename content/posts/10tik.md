@@ -52,6 +52,7 @@ faq:
 | **Old job** | Firefighter, Jamaica Fire Brigade |
 | **Label** | 10TikCity Inc. |
 | **Big song** | "Roll Deep" (2021) |
+| **Instagram** | [@10tik_action](https://www.instagram.com/10tik_action/) |
 | **Newest** | *Endless* (EP, December 4, 2026) |
 
 **On this page:** [Early life](#early-life) · [Firefighter](#firefighter) · [Roll Deep](#roll-deep) · [Gwallaz](#gwallaz) · [Albums](#albums) · [Endless](#endless-and-the-rest-of-2026) · [10 songs](#10-songs-to-start-with) · [Questions](#questions)
@@ -184,7 +185,7 @@ All of them in one place:
 
 **What is 10Tik's real name?** Carlton Nembhard.
 
-**How old is 10Tik?** He was born on January 1, 1994, in Kingston, Jamaica. He turned 33 on January 1, 2027. [We made him a card.](/half-birthdays/10tik-33/)
+**How old is 10Tik?** He was born on January 1, 1994, in Kingston, Jamaica. He turned 33 on January 1, 2027. [We made him a card](/half-birthdays/10tik-33/) and [a reel with our ten songs](https://www.instagram.com/p/DhrGvb8IkBf/).
 
 **Was 10Tik really a firefighter?** Yes. He worked for the Jamaica Fire Brigade for five years before he did music full time.
 

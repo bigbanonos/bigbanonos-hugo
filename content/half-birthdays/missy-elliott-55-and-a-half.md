@@ -11,6 +11,7 @@ card: "/half-birthdays/missy-elliott.jpg"
 alt: "Missy Elliott turns 55 and a half. Half-birthday graphic, on stage on February 3, 2006."
 credit: "Photo: Romana Pierzga / CC BY-SA 2.0, via Flickr and Wikimedia Commons (cropped)"
 song: "Missy Elliott with Jay-Z, \"Back in the Day\" (Under Construction, 2002)"
+instagram: "https://www.instagram.com/p/Dhq2O1tINRh/"
 related:
   - {name: "Missy Elliott songs", url: "/missy-elliott/"}
   - {name: "Michael Wacha turns 35½, same birthday", url: "/half-birthdays/michael-wacha-35-and-a-half/"}
